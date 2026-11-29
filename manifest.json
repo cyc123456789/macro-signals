@@ -2,6 +2,15 @@
   "updated": "2026-11-30",
   "reports": [
     {
+      "file": "reports/2026-11-30-weekly.json",
+      "kind": "weekly",
+      "date": "2026-11-30",
+      "title": {
+        "zh": "否決權搬到了資產負債表上：凍結可以用多數決，動用不行——Euroclear帳上2,040億歐元對約89億歐元CET1，而莫斯科的判決是那筆資本的28倍",
+        "en": "The veto moved onto a balance sheet: immobilisation passes by majority vote, using the money does not — €204bn sits on Euroclear against roughly €8.9bn of CET1, and the Moscow judgment is 28x that capital"
+      }
+    },
+    {
       "file": "reports/2026-11-30-brief.json",
       "kind": "brief",
       "date": "2026-11-30",

@@ -4510,6 +4510,160 @@
       },
       "category": "geo",
       "first_seen": "2026-11-30"
+    },
+    {
+      "term": "CSD",
+      "zh": "中央證券保管機構",
+      "expansion": "Central Securities Depository",
+      "def": {
+        "zh": "為證券發行與結算提供最終登錄與保管的基礎設施機構；國際型CSD（如Euroclear、Clearstream）同時為各國央行保管外匯存底證券，因此成為金融制裁實際執行的瓶頸節點。",
+        "en": "Infrastructure institution providing final registration, settlement and safekeeping for securities. International CSDs such as Euroclear and Clearstream also custody reserve securities for central banks, which makes them the practical chokepoint where financial sanctions are enforced."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "Clearstream",
+      "zh": "明訊銀行",
+      "expansion": "Clearstream Banking S.A.",
+      "def": {
+        "zh": "盧森堡的國際中央證券保管機構，為德意志交易所集團子公司；與Euroclear並列歐洲兩大ICSD，分析指其擁有約70家央行客戶，亦持有部分受制裁俄國資產。",
+        "en": "Luxembourg-based international central securities depository, a Deutsche Boerse Group subsidiary. With Euroclear it is one of Europe's two ICSDs; analysts put its central bank client count near 70, and it also holds some sanctioned Russian assets."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "CET1",
+      "zh": "普通股權益第一類資本",
+      "expansion": "Common Equity Tier 1",
+      "def": {
+        "zh": "巴塞爾資本架構中品質最高的一層銀行資本，主要由普通股與保留盈餘構成，用以吸收持續經營中的損失；CET1比率＝CET1資本÷風險加權資產(RWA)，是判斷一家機構能承受多大尾端風險的基準。",
+        "en": "The highest-quality layer of bank capital under the Basel framework, mainly common shares and retained earnings, meant to absorb going-concern losses. The CET1 ratio is CET1 capital divided by risk-weighted assets, and is the benchmark for how much tail risk an institution can actually carry."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "RWA",
+      "zh": "風險加權資產",
+      "expansion": "Risk-Weighted Assets",
+      "def": {
+        "zh": "依資產信用與市場風險給予不同權重後加總的金額，為資本比率的分母；同一筆曝險改變法律形態（例如由央行存款改為長天期債權）會改變其風險權重，進而改變機構的資本需求。",
+        "en": "The sum of a bank's assets after weighting each by credit and market risk, forming the denominator of capital ratios. Changing the legal form of one exposure — say from a central bank deposit to a long-dated claim — changes its risk weight and therefore the institution's capital requirement."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "COFER",
+      "zh": "官方外匯存底幣別構成",
+      "expansion": "Currency Composition of Official Foreign Exchange Reserves",
+      "def": {
+        "zh": "IMF按季發布的全球官方外匯存底幣別配置統計，是觀察美元、歐元等儲備貨幣地位的標準資料源；它只記錄幣別，不記錄資產存放於哪一家保管機構，因此無法用來檢驗託管風險的遷移。",
+        "en": "The IMF's quarterly statistics on the currency allocation of global official FX reserves, the standard source for tracking the standing of the dollar, euro and others. It records currency only, not which custodian holds the assets, so it cannot be used to test migration driven by custody risk."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "TFEU",
+      "zh": "歐盟運作條約",
+      "expansion": "Treaty on the Functioning of the European Union",
+      "def": {
+        "zh": "與《歐盟條約》並列為歐盟兩部基礎條約之一，規定歐盟各項政策的權限範圍、法律基礎與決策程序；選用哪一條作為法律基礎，直接決定該措施需要全體一致還是條件多數決。",
+        "en": "One of the EU's two founding treaties alongside the Treaty on European Union, setting out the Union's competences, legal bases and decision procedures. Which article is chosen as the legal base directly determines whether a measure needs unanimity or a qualified majority."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "Article 122 TFEU",
+      "zh": "歐盟運作條約第122條",
+      "expansion": "Article 122 of the Treaty on the Functioning of the European Union",
+      "def": {
+        "zh": "容許理事會在經濟情勢出現嚴重困難時，以條件多數決通過適當的經濟性措施；歐盟2025年12月以此條為法律基礎對俄羅斯央行資產實施無限期凍結，繞過外交政策措施所需的全體一致，該用法正被俄方在歐盟普通法院挑戰。",
+        "en": "Allows the Council to adopt appropriate economic measures by qualified majority where severe economic difficulties arise. The EU used it in December 2025 as the legal base for indefinite immobilisation of Russian central bank assets, bypassing the unanimity required for foreign-policy measures; that use is now under challenge by Russia at the EU General Court."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "Regulation 2025/2600",
+      "zh": "歐盟第2025/2600號規則",
+      "expansion": "Regulation (EU) 2025/2600",
+      "def": {
+        "zh": "歐盟2025年12月依TFEU第122條以條件多數決通過的規則，對俄羅斯央行資產實施無限期immobilisation並明文禁止返還；取消了此前每六個月全體一致續行的程序，第5條要求委員會年度檢討（首次期限2026/12/31），第6(2)條規定終止措施同樣須以條件多數決修法。",
+        "en": "The EU regulation adopted by qualified majority in December 2025 under Article 122 TFEU, imposing indefinite immobilisation on Central Bank of Russia assets with an express bar on returning them. It ends the previous six-month unanimous renewal cycle; Article 5 requires an annual Commission review, first due 31 December 2026, and Article 6(2) requires a qualified-majority amendment to lift the measures."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "QMV",
+      "zh": "條件多數決",
+      "expansion": "Qualified Majority Voting",
+      "def": {
+        "zh": "歐盟理事會的主要表決方式，一般需至少55%成員國（27國中的15國）且其人口合計達歐盟總人口65%以上；與全體一致相對，單一成員國無法行使否決權。",
+        "en": "The EU Council's main voting method, generally requiring at least 55% of member states — 15 of 27 — representing at least 65% of the Union's population. Unlike unanimity, it leaves no single member state with a veto."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "SAFE",
+      "zh": "國家外匯管理局",
+      "expansion": "State Administration of Foreign Exchange",
+      "def": {
+        "zh": "中國人民銀行下屬機構，負責管理中國逾3兆美元外匯存底的配置與投資；分析指其截至2026年5月持有Euroclear控股7.25%股權、為第六大股東。",
+        "en": "The arm of the People's Bank of China responsible for allocating and investing China's $3tn-plus of foreign exchange reserves. Analysts report it held 7.25% of Euroclear Holding as of May 2026, its sixth-largest shareholder."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "CBR",
+      "zh": "俄羅斯聯邦中央銀行",
+      "expansion": "Central Bank of the Russian Federation (Bank of Russia)",
+      "def": {
+        "zh": "俄羅斯央行；其海外外匯存底自2022年起遭G7與歐盟凍結，其中約2,040億歐元存放於比利時的Euroclear。該行一面在莫斯科對Euroclear取得鉅額賠償判決，一面在盧森堡的歐盟普通法院挑戰凍結規則的法律基礎。",
+        "en": "Russia's central bank. Its overseas reserves have been frozen by the G7 and EU since 2022, including roughly €204bn held at Belgium's Euroclear. It has simultaneously won a large damages judgment against Euroclear in Moscow and challenged the legal base of the freeze at the EU General Court in Luxembourg."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "Immobilisation",
+      "zh": "資產凍結／不動用化",
+      "expansion": "Immobilisation (of sovereign assets)",
+      "def": {
+        "zh": "禁止主權資產被動用或轉出、但不移轉其所有權的制裁手段；與沒收(confiscation)的法律性質截然不同——前者保留原持有人的請求權，後者消滅之。歐盟賠款貸款的全部法律工程，就是試圖在不跨過這條線的前提下使用本金。",
+        "en": "A sanctions measure barring sovereign assets from being moved or used without transferring title, legally distinct from confiscation: immobilisation preserves the owner's claim, confiscation extinguishes it. The entire legal engineering of the EU reparations loan is an attempt to use the principal without crossing that line."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "General Court",
+      "zh": "歐盟普通法院",
+      "expansion": "General Court of the European Union",
+      "def": {
+        "zh": "設於盧森堡的歐盟法院體系第一審法院，受理個人、企業與第三國實體對歐盟機構行為提起的撤銷之訴，包括對制裁措施的挑戰；判決可上訴至歐洲法院(CJEU)。",
+        "en": "The first-instance court of the EU judicial system, seated in Luxembourg, hearing annulment actions brought by individuals, companies and third-country entities against EU institutions, including challenges to sanctions. Its judgments can be appealed to the Court of Justice."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "WGC",
+      "zh": "世界黃金協會",
+      "expansion": "World Gold Council",
+      "def": {
+        "zh": "全球黃金產業的市場發展組織，按季發布《黃金需求趨勢》報告與年度央行儲備管理人調查，是追蹤各國央行購金行為最常被引用的資料源。",
+        "en": "The gold industry's market development organisation, publisher of the quarterly Gold Demand Trends report and an annual survey of central bank reserve managers; the most widely cited source for tracking official sector gold buying."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
     }
   ]
 }
