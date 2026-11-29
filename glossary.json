@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "terms": [
     {
       "term": "AsyncOS",
@@ -4488,6 +4488,28 @@
       },
       "category": "geo",
       "first_seen": "2026-11-28"
+    },
+    {
+      "term": "BONESAW",
+      "zh": "骨鋸工具",
+      "expansion": "BONESAW (Go-based exploitation and credential-theft utility)",
+      "def": {
+        "zh": "一套以Go語言撰寫的客製化攻擊工具，由中國關聯集團ARMORY CASTLE用於串接VMware vCenter的SRP-6a工作階段金鑰洩漏漏洞(CVE-2026-123890)：能竊取vCenter的LMDB身分資料庫、劫持SAML安全權杖服務(STS)並建立單一登入(SSO)管理員帳號，是2026年11月GTIG/Mandiant報告記錄的第二階段零時差利用鏈核心工具。",
+        "en": "A custom Go-language exploitation utility used by the China-linked actor ARMORY CASTLE to chain VMware vCenter's SRP-6a session-key-disclosure flaw (CVE-2026-123890): it exfiltrates vCenter's LMDB identity database, hijacks the SAML Security Token Service (STS), and creates SSO administrator accounts. It is the core tool in the second-stage zero-day exploitation chain documented in GTIG/Mandiant's November 2026 report."
+      },
+      "category": "cyber",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "term": "MFF",
+      "zh": "歐盟多年期財政框架",
+      "expansion": "Multiannual Financial Framework",
+      "def": {
+        "zh": "歐盟七年一期的中長期預算框架，規範各會員國分攤與各項支出類別的上限；2028-2034年度框架的談判與烏克蘭2027年後戰爭融資需求綁在同一輪歐洲理事會議程上，2026年11月的特別峰會即因此未能談成協議。",
+        "en": "The EU's seven-year medium-term budget framework, setting member-state contribution shares and spending-category ceilings; negotiations over the 2028-2034 framework have been bundled into the same European Council agenda as Ukraine's post-2027 war-financing needs, and the November 2026 extraordinary summit failed to reach agreement on it."
+      },
+      "category": "geo",
+      "first_seen": "2026-11-30"
     }
   ]
 }

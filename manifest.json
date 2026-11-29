@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "reports": [
+    {
+      "file": "reports/2026-11-30-brief.json",
+      "kind": "brief",
+      "date": "2026-11-30",
+      "title": {
+        "zh": "台灣核電公投11/28以743萬4,677票（61.99%）壓倒性過關，九合一六都僅台中一席翻盤、國民黨縣市長由14席退至11席——11/23週報「公投改不了地圖」判斷首度接受實測並站穩；歐洲理事會11/26-27特別峰會未談成2028-2034預算，僅24個成員國支持執委會450億歐元烏克蘭過渡貸款案、對比700億歐元缺口仍有缺口，比利時賠款貸款擔保要求依舊未解；Google GTIG與Mandiant 11/19報告揭露中國關聯ARMORY CASTLE在同一波入侵中串連第二個零時差——9月先打穿BeyondTrust Remote Support、再打進VMware vCenter的vmdird服務拿下虛擬化層管理員權限，10/26報告記錄的「潛伏七週」這次補上了潛伏期間在做什麼",
+        "en": "Taiwan's Nuclear Referendum Clears Its Threshold Decisively 11/28 With 7,434,677 \"Yes\" Votes (61.99%), While the Nine-in-One Vote Flips Only Taichung Among Six Special Municipalities and the KMT's Mayoral Count Falls From 14 to 11 — the First Real Test of the 11/23 Weekly's \"the Vote Can't Change the Map\" Judgment Holds Up; the European Council's 11/26-27 Extraordinary Summit Fails to Close the 2028-2034 Budget, With Only 24 Member States Backing a €45bn Commission Bridge Loan Against a Self-Estimated €70bn 2027 Gap, as Belgium's Guarantee Demand on the Reparations Loan Remains Unresolved; Google GTIG and Mandiant's 11/19 Report Discloses China-Linked ARMORY CASTLE Chaining a Second Zero-Day in the Same Campaign — Breaching BeyondTrust Remote Support in September, Then Pivoting Into VMware vCenter's vmdird Service to Seize Hypervisor-Level Administrator Access, Finally Filling in What the 10/26 Report's \"Seven-Week Dwell\" Was Actually Doing"
+      }
+    },
     {
       "file": "reports/2026-11-28-brief.json",
       "kind": "brief",
