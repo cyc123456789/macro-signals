@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "reports": [
+    {
+      "file": "reports/2026-12-02-brief.json",
+      "kind": "brief",
+      "date": "2026-12-02",
+      "title": {
+        "zh": "CloudSEK 11/29揭露Rhysida某分支以開源AI代理OpenCode做入侵偵察與跨案追蹤，但選目標、按加密鍵仍由人類保留——與11/28報告記錄的GTIG「全自動」exploit_agent站在自主光譜兩端；通用原子YFQ-42A 11/30在China Lake首度從機內彈艙發射AIM-120，成為繼Anduril YFQ-44A後第二款完成實彈測試的協同作戰飛機；NYT 11/9一篇本站此前未記錄的報導揭露，商務部對Megaspeed的調查是在Nvidia法務長以商務次長Kessler本人許可為由主動聯繫辦案探員後喊停、移交司法部，直接挑戰11/26報告「政策層完全不受治理層影響」的子論證；BIS「遠端存取規則」生效滿兩週，中國商務部11/17的反制揚言查核範圍內仍無落地措施，與H200晶片持續經審批流入字節跳動、騰訊同時發生",
+        "en": "CloudSEK's 11/29 Disclosure Shows a Rhysida Affiliate Used the Open-Source AI Agent OpenCode for Reconnaissance and Cross-Case Tracking, While a Human Still Picked Targets and Pulled the Encryption Trigger — the Opposite End of the Autonomy Spectrum From the 11/28 Report's \"Fully Autonomous\" GTIG exploit_agent; General Atomics' YFQ-42A Fires an AIM-120 From Its Internal Weapons Bay at China Lake on 11/30, the Second Collaborative Combat Aircraft to Complete a Live-Fire Test After Anduril's YFQ-44A; An NYT Report From 11/9 This Site Had Not Logged Reveals Commerce's Megaspeed Probe Was Halted and Handed to DOJ After Nvidia's General Counsel Contacted Investigators Citing Permission From Under Secretary Kessler Himself, Directly Challenging the 11/26 Report's Claim That \"the Policy Layer Is Untouched by the Governance Layer\"; Two Weeks After BIS's \"Remote Access Rule\" Took Effect, China's Commerce Ministry's 11/17 Retaliation Threat Still Shows No Concrete Measure, Even as H200 Chips Keep Flowing to ByteDance and Tencent Under Licence"
+      }
+    },
     {
       "file": "reports/2026-11-30-weekly.json",
       "kind": "weekly",

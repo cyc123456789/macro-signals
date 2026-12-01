@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "terms": [
     {
       "term": "AsyncOS",
@@ -4664,6 +4664,61 @@
       },
       "category": "geo",
       "first_seen": "2026-11-30"
+    },
+    {
+      "term": "Rhysida",
+      "zh": "Rhysida（勒索軟體即服務集團）",
+      "expansion": "Rhysida (Ransomware-as-a-Service operation)",
+      "def": {
+        "zh": "一個自2023年起活躍、以RaaS模式運作的勒索軟體集團，長期鎖定醫療、教育、政府與製造業。2026年11月，CloudSEK揭露其某分支首度使用開源AI程式碼代理OpenCode執行入侵偵察與多案追蹤，但選目標、按加密鍵等決策仍由人類操作者保留。",
+        "en": "A Ransomware-as-a-Service group active since 2023, long targeting healthcare, education, government and manufacturing. In November 2026, CloudSEK disclosed that one affiliate was the first documented user of the open-source AI coding agent OpenCode for intrusion reconnaissance and cross-case tracking, while decisions such as target selection and triggering encryption stayed with a human operator."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "term": "OpenCode",
+      "zh": "OpenCode（開源AI程式碼代理）",
+      "expansion": "OpenCode (open-source AI coding agent)",
+      "def": {
+        "zh": "一款開源、可本機部署的AI程式碼代理工具，設計上可接上大型語言模型自動執行程式撰寫、偵察與任務追蹤。2026年11月CloudSEK報告記錄一個Rhysida勒索軟體分支將其用於入侵偵察與跨案進度追蹤，透過交接檔案讓新開的代理工作階段接續先前進度。",
+        "en": "An open-source, self-hostable AI coding agent designed to chain to a large language model and automate code writing, reconnaissance and task tracking. A November 2026 CloudSEK report documents a Rhysida ransomware affiliate using it for intrusion reconnaissance and cross-case progress tracking, with handover files letting newly opened agent sessions resume earlier work."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "term": "CCA",
+      "zh": "協同作戰飛機",
+      "expansion": "Collaborative Combat Aircraft",
+      "def": {
+        "zh": "美國空軍的無人僚機計畫，設計由少量有人戰機（如F-35、F-47）指揮多架低成本自主僚機執行偵察、電戰甚至開火任務。Increment 1階段由通用原子的YFQ-42A Vengeance與Anduril的YFQ-44A Fury競爭量產決選，兩者已先後於2026年7月、11月完成實彈測試。",
+        "en": "A US Air Force program for low-cost, autonomous wingman drones, designed so a small number of crewed fighters (F-35, F-47) can direct multiple of them through reconnaissance, electronic warfare and even weapons-release tasks. Increment 1 pits General Atomics' YFQ-42A Vengeance against Anduril's YFQ-44A Fury for the production decision; both completed live-fire tests, in July and November 2026 respectively."
+      },
+      "category": "military",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "term": "AIM-120",
+      "zh": "AIM-120 先進中程空對空飛彈",
+      "expansion": "AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM)",
+      "def": {
+        "zh": "美國現役主力中程空對空飛彈，具備主動雷達導引能力，廣泛配備於美軍與盟邦戰機。2026年11月，通用原子YFQ-42A協同作戰飛機以其完成首次機內彈艙實彈發射測試。",
+        "en": "The US's primary active in-service medium-range air-to-air missile, with active radar homing, widely fielded on US and allied fighters. In November 2026, General Atomics' YFQ-42A Collaborative Combat Aircraft used it for its first internal-weapons-bay live-fire test."
+      },
+      "category": "military",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "term": "EMD-Lite",
+      "zh": "精簡版工程與製造發展合約",
+      "expansion": "Engineering and Manufacturing Development-Lite",
+      "def": {
+        "zh": "美國空軍為加速協同作戰飛機(CCA)等計畫而採用的精簡版「工程與製造發展」採購合約模式，相較傳統EMD流程縮短審查與決策週期。通用原子於2026年6月拿下YFQ-42A的EMD-Lite合約。",
+        "en": "A streamlined Engineering and Manufacturing Development contracting model the US Air Force uses to accelerate programs such as Collaborative Combat Aircraft, shortening review and decision cycles compared with the traditional EMD process. General Atomics was awarded the YFQ-42A's EMD-Lite contract in June 2026."
+      },
+      "category": "military",
+      "first_seen": "2026-12-02"
     }
   ]
 }
