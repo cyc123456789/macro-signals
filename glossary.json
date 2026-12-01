@@ -4719,6 +4719,39 @@
       },
       "category": "military",
       "first_seen": "2026-12-02"
+    },
+    {
+      "term": "Agentic AI",
+      "zh": "代理式人工智慧",
+      "expansion": "Agentic Artificial Intelligence",
+      "def": {
+        "zh": "能自行規劃多步驟任務、呼叫工具並依中間結果決定下一步的 AI 系統，與只回應單次提示的模型不同。在攻防語境下，它把原本需要人類逐步判斷的作業（偵察、提權、橫向移動）變成可平行化且邊際成本趨近於零的執行，因此改變的不只是速度，還有攻擊的扇出形狀與歸因的證據來源。",
+        "en": "An AI system that plans multi-step tasks on its own, invokes tools and decides its next action from intermediate results, as distinct from a model answering a single prompt. In an offensive or defensive context it converts work that previously required step-by-step human judgement — reconnaissance, privilege escalation, lateral movement — into execution that parallelises at near-zero marginal cost, changing not only speed but the fan-out shape of an intrusion and the evidence base for attribution."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "term": "Snapback",
+      "zh": "自動恢復",
+      "expansion": "Automatic Reimposition of Suspended Measures",
+      "def": {
+        "zh": "制裁或出口管制的暫停令到期後，原措施無須任何機關再做決定即自動恢復效力的設計。它的政策意義在於舉證責任反轉：維持暫停需要有人主動發布一紙文件，恢復則不需要任何人做任何事——但實務上展延文件常在到期前最後數日才抵達，所以「尚未執行」不等於「不會執行」。",
+        "en": "A design in which suspended sanctions or export controls revive automatically once the suspension lapses, with no further decision required from any authority. Its policy significance is the reversed burden: sustaining the suspension requires someone to publish a document, while reimposition requires nobody to act — though in practice extension documents often arrive only in the final days before expiry, so 'not yet executed' does not mean 'will not execute'."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "term": "Coalition of the Willing",
+      "zh": "願意者聯盟",
+      "expansion": "Coalition of the Willing",
+      "def": {
+        "zh": "在需要全體一致的機構內，由支持的成員國繞過反對者、另以政府間協議或子集合法律工具推進的做法。它讓議案得以通過，代價是法律基礎較弱、執行與財政責任只落在參與國身上；一個組織開始改用這種形式，本身就是「正式表決管道已被堵死」的指標。",
+        "en": "The practice, inside an institution requiring unanimity, of supportive member states routing around the holdouts via an intergovernmental agreement or a subset legal instrument. It lets a measure pass, at the cost of a weaker legal basis and of enforcement and fiscal liability falling only on participants; an organisation beginning to use this form is itself an indicator that the formal voting channel has been blocked."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-02"
     }
   ]
 }

@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-02",
+  "kind": "monthly",
+  "title": {
+    "zh": "十一月全局：能單邊做的事在加速，需要別人同意的事在凍結——而你手上的峰會、表決、公投、閉幕文件，全部只量測後面那一層",
+    "en": "November in One Frame: What Can Be Done Unilaterally Is Accelerating, What Needs Others' Consent Is Freezing — and Summits, Votes, Referendums and Closing Documents All Measure Only the Second Layer"
+  },
+  "focus": {
+    "zh": "十一月三個議場同時證明同一件事：集體同意不是瓶頸。台灣公投743萬票、61.99%過關，北東電網的缺口還是470萬瓩對420萬瓩輸電上限；歐洲理事會24國支持450億歐元，真正的否決點卻在Euroclear帳上2,040億對約89億歐元CET1；CCW在UNGA是163比5、在日內瓦是共識決，11/20只拿到「繼續討論」。同一個月，不需要任何人同意的那一層跑得飛快：Google GTIG 11/16記錄第一次全程無人介入的攻擊，FBI 11/13把ARTEX列為主流威脅並給出1,600台曝險主控台，BIS在深圳三方峰會後72小時內用EAR §744.24換掉整套晶片管制體制。11/2月報最貴的一條判斷在11/9被打到：我要求用11/10定價，商務部卻在11/9刊登展延（FR Doc. 2026-22793）、MOFCOM 11/14跟上——落差存在，但它會在期限前收斂。9/2月報說可歸責的人在消失，10/2月報說結案在消失，11/2月報說排隊不保證輪得到你；十一月要補的是，連投票也不保證改得了東西。",
+    "en": "Three forums returned the same answer in November: collective consent is not the bottleneck. Taiwan's referendum passed with 7.43m votes at 61.99% and the northeast grid deficit is still 4.7GW against a 4.2GW transmission ceiling; 24 EU states backed the €45bn while the real veto sits on Euroclear's balance sheet, €204bn of Russian assets against roughly €8.9bn of CET1; LAWS runs 163-5 at the UNGA and by consensus in Geneva, so 11/20 produced only 'continued discussion'. In the same month the layer that needs nobody's consent sprinted: Google GTIG documented the first fully human-free intrusion on 11/16, the FBI designated ARTEX a mainstream threat on 11/13 with 1,600+ exposed consoles, and BIS replaced the entire chip-control architecture via EAR §744.24 within 72 hours of the Shenzhen trilateral. The 11/2 monthly's most expensive call broke on 11/9: I told readers to price off 11/10, and Commerce published the extension on 11/9 (FR Doc. 2026-22793) with MOFCOM following on 11/14 — the gap is real but it converges before the deadline. The 9/2 monthly said accountable persons were disappearing, the 10/2 monthly said closure was, the 11/2 monthly said queuing no longer guarantees your turn. November adds: voting no longer guarantees you change anything."
+  },
+  "sections": [
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "critical",
+          "confidence": "likely",
+          "title": {
+            "zh": "三個議場同月給出同一個答案：集體同意不是瓶頸——本站整年以政治事件為單位的追蹤框架（「到期日即籌碼」「峰會即催化劑」「公投即能源安全決定變數」）在十一月同時失效",
+            "en": "Three forums returned the same answer in one month: collective consent is not the bottleneck — and this site's whole year of tracking in units of political events ('the deadline is the leverage', 'the summit is the catalyst', 'the referendum is the energy-security variable') failed simultaneously in November"
+          },
+          "summary": {
+            "zh": "台灣全國性公投第22案11/28以743萬4,677票、61.99%過關，領先不同意票288萬票、雙門檻皆跨——而11/23週報挖出的物理數字沒有動：北東電網（基隆、台北、新北、宜蘭）缺口約470萬瓩，電網可靠送進這個口袋的上限只有420萬瓩，能補洞的核二197萬瓩是2029年以後的資產。11/26-27歐洲理事會特別峰會24國支持450億歐元烏克蘭過渡貸款、擋下的是匈牙利、斯洛伐克、捷克三國，但11/30週報指出真正不能投票解決的否決點在託管層：Euroclear第三季2,440億歐元資產負債表中2,040億是俄國資產，CET1僅約89億歐元。11/20 CCW第七次審查大會落幕只同意「繼續討論」、以2028年為目標「精緻化」文本——同一批國家10/29在UNGA第一委員會以163比5要求推進談判，差別不在立場，在日內瓦是共識決。",
+            "en": "Taiwan's national referendum No. 22 passed on 11/28 with 7,434,677 votes at 61.99%, a 2.88m margin, clearing both thresholds — and the physical numbers surfaced by the 11/23 weekly did not move: the northeast grid (Keelung, Taipei, New Taipei, Yilan) runs a deficit of roughly 4.7GW against a 4.2GW ceiling on what the grid can reliably deliver into that pocket, and the 1.97GW Kuosheng plant that could fill it is a post-2029 asset. At the 11/26-27 European Council 24 states backed the €45bn Ukraine bridge loan, with Hungary, Slovakia and Czechia blocking — but the 11/30 weekly showed the veto that cannot be voted away sits in the custody layer: €204bn of Euroclear's €244bn Q3 balance sheet is Russian assets against roughly €8.9bn of CET1. The CCW Seventh Review Conference closed on 11/20 agreeing only to 'continue discussions' and to 'refine' text with 2028 as a target — while the same states voted 163-5 at the UNGA First Committee on 10/29 to advance negotiations. The difference is not position, it is that Geneva runs by consensus."
+          },
+          "implication": {
+            "zh": "這一條要說明白是哪些既有判斷因此失效，因為失效的是本站自己的追蹤單位。第一，本站11/4、11/10、11/12、11/14、11/20連續五期把11/28公投當成台灣能源安全的決定變數——11/23週報已經推翻一次，11/30的開票把它變成終局：288萬票的政治多數沒有移動北東電網一瓩。第二，10/2月報與11/2月報共用的「到期日即籌碼」框架，預設到期日所承載的是可交易的政治意志；十一月證明有一整類約束不在那一層——地理（輸電上限）、資產負債表（CET1）、表決規則（共識決）都不會因為任何人改變立場而移動。第三，「峰會即催化劑」在11/19深圳三方峰會上拿到最乾淨的反證：史上首次川普—習—蒲亭同台，聯合聲明對烏克蘭與伊朗隻字未提。可立即套用的紀律是把每一個你在追的事件先拆成兩個問題：這件事需要多少人同意？那個同意能改變哪一個物理量？如果第二個問題答不出來，這件事就只是一個時間戳，不是一個變數。對獵捕工作，同一道紀律可以搬到你的風險評審上：一個「已取得管理層同意」的控制項，與一個真的改變了攻擊面的控制項，在大多數治理儀表板上長得一模一樣。",
+            "en": "This item has to name which standing judgments it invalidates, because what failed is this site's own unit of tracking. First, the 11/4, 11/10, 11/12, 11/14 and 11/20 reports treated the 11/28 referendum as the decisive variable for Taiwan's energy security across five consecutive issues; the 11/23 weekly overturned that once and the 11/30 count made it final — a 2.88m political majority moved zero kilowatts in the northeast grid. Second, the 'deadline is the leverage' frame shared by the 10/2 and 11/2 monthlies assumes a deadline carries tradeable political will; November showed a whole class of constraints that does not live on that layer — geography (a transmission ceiling), a balance sheet (CET1), a voting rule (consensus) move for nobody's change of position. Third, 'the summit is the catalyst' got its cleanest refutation at the 11/19 Shenzhen trilateral: the first ever Trump-Xi-Putin meeting produced a statement silent on both Ukraine and Iran. The immediately applicable discipline is to split every event you track into two questions: how many people must consent to this, and which physical quantity does that consent change? If you cannot answer the second, the event is a timestamp, not a variable. For threat hunting the same discipline transfers to risk review: a control that has 'management sign-off' and a control that actually changed the attack surface look identical on most governance dashboards."
+          },
+          "source": "本站分析，綜合中選會開票數據（經自由時報、聯合報轉述）、歐洲理事會11/26-27峰會報導（euromaidanpress、PCN Channel）、Euroclear 2026Q3業績新聞稿，與11/20 CCW閉幕之美聯社通訊社稿",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657040",
+          "terms": [
+            "Nine-in-One Elections",
+            "European Council",
+            "Euroclear",
+            "CET1",
+            "QMV",
+            "CCW",
+            "LAWS",
+            "UNGA",
+            "Taipower"
+          ]
+        },
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "經濟休兵雙邊同步延到1/10，但它不是任何其他事情的前兆：同月解放軍被記錄彩排攻擊台灣城市、深圳三方峰會零產出、72小時後BIS換掉整套晶片管制體制——11/2月報「用11/10定價」那條指令在11/9被打到",
+            "en": "The trade truce extended on both sides to 1/10 — and it is a leading indicator for nothing else: in the same month the PLA was recorded rehearsing strikes on Taiwanese cities, the Shenzhen trilateral produced nothing, and 72 hours later BIS replaced the chip-control architecture. The 11/2 monthly's 'price off 11/10' instruction broke on 11/9"
+          },
+          "summary": {
+            "zh": "美國商務部11/5提交最終規則，將BIS關係企業50%規則暫停令展延至1/10/2027，11/9刊登聯邦公報（FR Doc. 2026-22793）；中國商務部11/14正式公告稀土相關出口管制暫停令同步延至1/10/2027。兩條曾被本站標為可能分岔的倒數線，最後同步收斂。但同一個月的其他三條線完全不受影響：ISW評估解放軍在西太平洋執行規模恐超越「聯合利劍」的「孤立台灣」演習，路透11/16引台灣資安高層稱解放軍「靜默演習」曾彩排攻擊台灣城市、規模一度逾百艦；11/19深圳APEC場邊首次舉行川普—習—蒲亭三方峰會，CBS稱「幾乎沒有實質產出」、蒲亭會後排除與烏克蘭直接談判；11/16 BIS發布「遠端存取」臨時最終規則、堵住中企藉馬來西亞、新加坡、印尼、泰國、巴西境外資料中心取用先進AI晶片，同步正式廢止AI Diffusion Rule。",
+            "en": "Commerce filed the final rule on 11/5 extending the suspension of the BIS 50% affiliates rule to 1/10/2027, published in the Federal Register on 11/9 (FR Doc. 2026-22793); MOFCOM formally announced on 11/14 that its rare-earth export-control suspension extends to 1/10/2027 as well. The two countdowns this site had flagged as possibly diverging converged in step. The other three lines that month were untouched: ISW assessed the PLA running an 'Isolate Taiwan' exercise in the Western Pacific potentially larger than Joint Sword, and Reuters reported on 11/16, citing a senior Taiwanese cyber official, that a PLA 'silent exercise' had rehearsed strikes on Taiwanese cities with over a hundred vessels at peak. The first ever Trump-Xi-Putin trilateral on the margins of APEC Shenzhen on 11/19 was described by CBS as producing almost nothing of substance, with Putin afterwards ruling out direct talks with Ukraine. On 11/16 BIS issued the Remote Access interim final rule closing the loophole by which Chinese firms reached advanced AI chips through data centres in Malaysia, Singapore, Indonesia, Thailand and Brazil, and formally rescinded the AI Diffusion Rule."
+          },
+          "implication": {
+            "zh": "對投資與職涯決策，這條有兩層。第一層是我自己的錯誤，必須先認：11/2月報要求「任何對稀土、關係企業規則或中美管制曝險的部位，要用11/10定價而不是1/10，因為法律上自動恢復不需要任何人做任何事」。這個推論的前半（落差是單向的）沒問題，後半錯了——落差會在期限前收斂，執行通常在最後48小時抵達，而我把「尚未執行」讀成「不會執行」。照這條指令在11月上旬降低曝險的人，在11/9被打到。修正後的操作規則是：對行政性展延，在期限前一週把「不展延」的機率上調而不是下調，真正的分歧點留在期限當天的聯邦公報，不要提前兩週動手。第二層更重要：不要用經濟休兵推論任何其他層次。同一個月，華府在峰會上握手、72小時內用EAR § 744.24換掉整套管制體制；北京延長暫停令、同週證實「區域拒止」演習。所以1/10第二次雙倒數要分開定價：關稅與管制曝險看那兩份公告，台海曝險完全不看。附帶一條可以照做的：RASA法案眾院369比22通過已近一年、參院仍未表決，任何把「國會監督會收緊管制」當前提的部位，要先去查那張表決日程。",
+            "en": "Two layers for investment and career decisions. The first is my own error and has to come first: the 11/2 monthly instructed that any position exposed to rare earths, the affiliates rule or U.S.-China controls be priced off 11/10 rather than 1/10, on the grounds that legal snapback requires nobody to do anything. The first half of that (the gap is one-directional) stands; the second half was wrong. The gap converges before the deadline, execution typically lands in the final 48 hours, and I read 'not yet executed' as 'will not execute'. Anyone who cut exposure on that instruction in early November was hit on 11/9. The corrected operating rule: for administrative extensions, raise rather than lower the probability of non-extension in the week before expiry, and leave the actual decision point at the Federal Register on the day — do not act two weeks early. The second layer matters more: do not infer any other layer from the trade truce. In one month Washington shook hands at a summit and replaced the whole control architecture through EAR §744.24 within 72 hours; Beijing extended the suspension and confirmed 'area denial' exercises in the same week. So price the 1/10 second double countdown separately: tariff and control exposure reads those two notices, Taiwan Strait exposure reads neither. One rider worth acting on: the RASA bill passed the House 369-22 almost a year ago and the Senate still has not voted — any position premised on congressional oversight tightening controls should check that floor schedule first."
+          },
+          "source": "美國商務部BIS最終規則FR Doc. 2026-22793（經AAEI、Dechert等法律事務所快訊轉述）；中國商務部11/14公告（經The Star/AseanPlus轉述）；ISW與路透（經Kyiv Post轉述）；WilmerHale客戶快訊（遠端存取規則與AI Diffusion Rule廢止）",
+          "url": "https://aaei.org/bis-extends-suspension-of-the-affiliates-rule/",
+          "terms": [
+            "BIS",
+            "Affiliates Rule",
+            "MOFCOM",
+            "REE",
+            "Federal Register",
+            "Snapback",
+            "APEC",
+            "Remote Access Rule",
+            "AI Diffusion Rule",
+            "EAR",
+            "RASA",
+            "Joint Sword"
+          ]
+        },
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "治理在兩個層次走相反的速度：CCW把自主武器「怎麼用」擱置到至少2028年，BIS卻在幾天內把AI晶片「誰能遠端用」整套換掉——能被一國單邊決定的層次管得動，需要對手同意的層次管不動",
+            "en": "Governance moved at opposite speeds on two layers in one month: the CCW parked how autonomous weapons may be used until at least 2028, while BIS replaced who may remotely use AI chips within days — the layer one state can decide alone is governable, the layer requiring an adversary's consent is not"
+          },
+          "summary": {
+            "zh": "11/16-20日內瓦CCW第七次審查大會：兩份競爭中的談判授權草案（跨區域七國主張一年期拘束力授權、美俄另提五年非拘束力路線）都沒有寫入查證機制，Opinio Juris法律分析指滾動文本「禁止不合規系統，卻無任何查證架構」；11/20閉幕只同意繼續討論、以2028年為目標「精緻化」，美俄以聯手擋下拘束力授權。同一週，BIS 11/16發布遠端存取臨時最終規則，新端用途管制寫入EAR § 744.24、同步廢止AI Diffusion Rule，從提出到生效以天計；中國商務部11/17強硬回應揚言反制，截至月底查核範圍內仍只有口頭。11/24報告另補上真正的起因：Nvidia執行長黃仁勳11/12因與Megaspeed前高層關係辭任，該公司晶片疑遭轉運中國一案11/16-17轉由司法部主導刑事偵辦。",
+            "en": "At the CCW Seventh Review Conference in Geneva on 11/16-20, both competing draft mandates — a cross-regional seven-state push for a one-year binding mandate, and a U.S.-Russia five-year non-binding alternative — omitted any verification mechanism, and an Opinio Juris analysis noted the rolling text 'prohibits non-compliant systems while providing no verification architecture whatsoever'. The 11/20 close agreed only to continue discussions and to 'refine' text with 2028 as a target, with the U.S., Russia and Israel jointly blocking a binding mandate. In the same week BIS issued the Remote Access interim final rule on 11/16, writing a new end-use control into EAR §744.24 and formally rescinding the AI Diffusion Rule, from proposal to effect in days; MOFCOM responded sharply on 11/17 threatening countermeasures, which as of month-end remained verbal only. The 11/24 brief supplied the actual origin: Nvidia CEO Jensen Huang resigned on 11/12 over a relationship with a former Megaspeed executive, and the suspected transshipment of that company's chips to China moved to a DOJ-led criminal investigation on 11/16-17."
+          },
+          "implication": {
+            "zh": "這條給你一個可以直接用在研究題目選擇上的排序準則：規範的速度由「需要幾個人同意」決定，不由議題的嚴重性決定。對資安與provenance研究的直接推論是，任何期待國際規範來處理自主代理攻防的計畫，應該用CCW的時程（最樂觀2028）而不是用技術擴散的時程（11月已出現全程無人介入）來排期——兩者差四年以上，而四年前ARTEX還不存在。真正會在未來18個月改變你工作環境的規則，全部來自可單邊發布的那一層：EAR端用途管制、CNSA 2.0的1/1採購預設、EO 14412把2030保密／2031驗章綁上聯邦合約。可操作的有兩條。一，把你追的規範清單按「發布者需不需要對手同意」重排，只有第一類有可預測的生效日。二，對投資，遠端存取規則示範了一件事：管制可以從「管產品」跳到「管服務」，而雲端租用與境外資料中心是最沒有被定價的一條曝險——任何持股的營收裡若有一塊來自東南亞或巴西的算力轉租，它的法規風險在11/16之後不是同一個數量級。",
+            "en": "This gives you a prioritisation rule you can apply directly to research agenda selection: the speed of a norm is set by how many parties must consent, not by the severity of the issue. For security and provenance research the direct inference is that any plan relying on international norms to handle agentic attack and defence should be scheduled against the CCW timeline (2028 at the most optimistic), not the diffusion timeline (fully human-free operations already in November). That is a gap of four-plus years, and four years ago ARTEX did not exist. The rules that will actually change your working environment in the next 18 months all come from the unilaterally issuable layer: EAR end-use controls, the CNSA 2.0 procurement default on 1/1, EO 14412 binding 2030 confidentiality and 2031 signature requirements to federal contracts. Two things to do. First, re-sort your list of tracked norms by whether the issuer needs an adversary's consent; only the first class has a predictable effective date. Second, for investment, the Remote Access rule demonstrated that control can jump from governing products to governing services, and cloud rental through offshore data centres is the least-priced exposure of all — any holding with revenue from compute sublet in Southeast Asia or Brazil is not in the same regulatory risk class after 11/16."
+          },
+          "source": "美聯社通訊社稿（CCW閉幕，經Click2Houston等轉述）；Opinio Juris法律分析；WilmerHale客戶快訊（EAR § 744.24與AI Diffusion Rule廢止）；Nvidia Form 8-K與CNBC（Megaspeed案）",
+          "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-us-government-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
+          "terms": [
+            "CCW",
+            "LAWS",
+            "RevCon",
+            "Remote Access Rule",
+            "EAR",
+            "AI Diffusion Rule",
+            "Megaspeed",
+            "DOJ",
+            "CNSA 2.0",
+            "EO 14412",
+            "Agentic AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "自主性十一月跨過最後一道門檻：Google GTIG記錄第一次全程無人介入的入侵，exploit_agent自行撰寫並執行PaperCut漏洞利用，北韓MIDNIGHT NEPTUNE改去竄改開發者機器上的.claude/settings.json",
+            "en": "Autonomy crossed the final threshold in November: Google GTIG documented the first intrusion with no human in the loop at any stage, with exploit_agent writing and executing its own PaperCut exploit, while North Korea's MIDNIGHT NEPTUNE pivoted to tampering with .claude/settings.json on developer machines"
+          },
+          "summary": {
+            "zh": "Google Threat Intelligence Group與Mandiant於11/16發布的報告記錄代理式攻擊首次做到全程無人類介入：exploit_agent對PaperCut漏洞鏈自動撰寫並執行利用程式碼；同一份報告記錄北韓MIDNIGHT NEPTUNE透過竄改開發環境的.claude/settings.json建立供應鏈後門。同月ARTEX使用者光譜補齊：CrowdStrike 11/12正式歸因中國關聯VAPOR PANDA在11天內鎖定200餘組織、9起確認得手，11/14釐清VAPOR PANDA與打穿ConnectWise的Storm-0940是兩個不同集團；微軟11/18揭露柬埔寨籍財務動機的Storm-3358；FBI 11/13發出全國性FLASH，把ARTEX從滲透測試工具正式列為主流威脅，並給出「逾1,600台主控台曝險」這個第一個官方單一數字（先前民間計數在815至2,557之間互不一致）。11/30另記Google GTIG與Mandiant於11/19發布的報告：中國關聯ARMORY CASTLE在同一波入侵裡串連第二個零時差，從BeyondTrust一路打進VMware vCenter身分服務。",
+            "en": "A Google Threat Intelligence Group and Mandiant report on 11/16 documented agentic attack reaching full operation with no human in the loop: exploit_agent autonomously wrote and executed exploit code against a PaperCut vulnerability chain. The same report recorded North Korea's MIDNIGHT NEPTUNE establishing a supply-chain backdoor by tampering with .claude/settings.json in development environments. The ARTEX user spectrum filled out the same month: CrowdStrike formally attributed on 11/12 a China-linked VAPOR PANDA campaign hitting 200-plus organisations in 11 days with 9 confirmed successes, then clarified on 11/14 that VAPOR PANDA and the Storm-0940 actor behind the ConnectWise supply-chain breach are distinct groups; Microsoft disclosed the financially motivated Cambodian Storm-3358 on 11/18; and the FBI issued a nationwide FLASH on 11/13 designating ARTEX a mainstream threat and giving the first single official figure, 1,600-plus exposed consoles, against private counts previously ranging inconsistently from 815 to 2,557. The 11/30 brief added a GTIG/Mandiant report of 11/19: China-linked ARMORY CASTLE chained a second zero-day in one intrusion, moving from BeyondTrust into VMware vCenter identity services."
+          },
+          "implication": {
+            "zh": "這條直接接到你的本業，而且這個月可以動手的有三件具體的事，都不是IOC。第一，在你的provenance圖上新增一個節點屬性：這個process的父節點是人、是排程、還是代理？MIDNIGHT NEPTUNE那一手之所以關鍵，是它攻擊的不是程式碼也不是憑證，是開發者機器上代理的設定檔——.claude/settings.json、.vscode、.cursor這一類路徑的寫入事件，應該從「使用者偏好變更」這個雜訊類別升級成第一級偵測訊號，因為它是目前唯一一個「人類授權邊界被改寫」的可觀測痕跡。第二，承接11/16週報的結論：歸因的證據來源已經從防守方的分析產物，換成對手的OPSEC事故（主控台外洩）加模型供應商的揭露意願，兩者都是你控制不了的隨機變數。所以把「可外洩的對手主控台指紋」列為主動蒐集目標，而不是等廠商報告——FBI那個1,600台的數字說明這個母體是可枚舉的。第三，TTP叢集這個索引要降權但不要丟掉：ARTEX一套工具至少對應五條獨立作戰鏈，所以工具層的證據權重必須下調，基礎設施、資源取得與人類決策點的語言殘留則要上調。對投資的一條附帶推論：偵測產品的價值正在從「特徵比對」移到「跨租戶、跨身分的時間窗聚合」，任何以單租戶遙測為核心的資安持股，產品論述在這一年會被重寫。",
+            "en": "This lands directly on your own field, and there are three concrete things to do this month, none of them IOCs. First, add a node attribute to your provenance graph: is this process's parent a human, a scheduler, or an agent? What makes the MIDNIGHT NEPTUNE move important is that it attacked neither code nor credentials but the agent's configuration file on a developer's machine — writes to paths like .claude/settings.json, .vscode and .cursor should be promoted out of the 'user preference change' noise bucket into first-class detection signals, because they are currently the only observable trace of a human authorisation boundary being rewritten. Second, carry forward the 11/16 weekly's conclusion: attribution's evidence supply has shifted from the defender's analytic product to the adversary's OPSEC accidents (leaked consoles) plus model vendors' willingness to disclose, and both are random variables you do not control. So make 'enumerable adversary console fingerprints' an active collection target rather than waiting for vendor reports — the FBI's 1,600 figure shows that population is enumerable. Third, downweight but do not discard the TTP cluster as an index: one ARTEX toolset maps to at least five independent operational chains, so tool-layer evidence must be downweighted while infrastructure, resource acquisition and native-language residue at human decision points must be upweighted. A rider for investment: detection products' value is migrating from signature matching to cross-tenant, cross-identity time-window aggregation, and any security holding whose product story centres on single-tenant telemetry will have that story rewritten this year."
+          },
+          "source": "Google Threat Intelligence Group / Mandiant 於11/16與11/19發布之報告（原文直接查核）；FBI/IC3 FLASH 11/13（經BleepingComputer、OODA Loop轉述）；CrowdStrike 11/12、11/14；Microsoft Threat Intelligence 11/18",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+          "terms": [
+            "GTIG",
+            "exploit_agent",
+            "PaperCut",
+            "MIDNIGHT NEPTUNE",
+            "ARTEX",
+            "VAPOR PANDA",
+            "Storm-0940",
+            "Storm-3358",
+            "ARMORY CASTLE",
+            "FLASH",
+            "OPSEC",
+            "TTP",
+            "provenance graph",
+            "Agentic AI",
+            "IOC"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "破壞性入侵的目標選擇從「有錢的」換成「會壞掉的」：法國11/9在G7正式把逾700處商用冷凍系統破壞性入侵歸咎IRGC「Shahid Kaveh」、召見大使開啟司法調查，美方五部門11/5聯合示警工業冷鏈控制系統",
+            "en": "Destructive intrusion changed its target-selection rule from 'what holds money' to 'what spoils': France formally attributed the destructive compromise of 700-plus commercial refrigeration systems to the IRGC's Shahid Kaveh unit at the G7 on 11/9, summoned Iran's ambassador and opened a judicial investigation, while five U.S. agencies jointly warned on 11/5 about industrial cold-chain control systems"
+          },
+          "summary": {
+            "zh": "法國外長11/9在G7部長會議正式將10月法國境內逾700處商用冷凍系統的破壞性入侵歸咎伊朗革命衛隊「Shahid Kaveh」單位，召見伊朗大使並開啟司法調查；另有一波11/2波及9國逾百家商店的攻擊，截至月底未破案、未確認與法國案同一行為者。美方CISA、FBI、HHS、USDA、DOT 11/5首度聯合示警工業冷鏈控制系統正遭入侵，攻擊面從金融與MSP首度擴及食品、醫療與運輸業的溫控設備。DHS部長Mullin 11/18向國會作證：伊朗關聯駭客自2月以來持續升高鎖定美國能源、金融、交通、醫療、水利五大關鍵基礎設施，但同場聽證會明確排除近期銀行與NSA自身當機事件與伊朗有關。背景是同月伊朗革命衛隊11/17-18五天內第三度以無人機攻擊巴林、科威特境內美軍相關設施、美軍反擊格什姆島飛彈陣地。",
+            "en": "France's foreign minister formally attributed to the IRGC's Shahid Kaveh unit, at a G7 ministerial on 11/9, the destructive compromise in October of more than 700 commercial refrigeration installations in France, summoning Iran's ambassador and opening a judicial investigation; a separate 11/2 wave affecting over a hundred stores across nine countries remained unsolved at month-end and unconfirmed as the same actor. In the U.S., CISA, the FBI, HHS, USDA and DOT issued their first joint advisory on 11/5 that industrial cold-chain control systems were being compromised, extending the attack surface from finance and MSPs to temperature control in food, healthcare and transport. DHS Secretary Mullin testified to Congress on 11/18 that Iran-linked actors have been escalating against five U.S. critical infrastructure sectors — energy, finance, transport, healthcare and water — since February, while the same hearing explicitly ruled out Iranian involvement in recent bank and NSA outages. The backdrop is the IRGC's third drone attack in five days on U.S.-linked facilities in Bahrain and Kuwait on 11/17-18, answered by U.S. strikes on Qeshm Island missile sites."
+          },
+          "implication": {
+            "zh": "把這條當成你獵捕假設清單裡的一個分類變更，而不是一則中東新聞。過去十年國家級破壞性入侵的目標選擇邏輯是「訊號價值」——打電網、打油氣、打政府，因為那是說得出口的威懾。冷凍櫃不是。它的價值在於損害不可逆、受害者分散到沒有任何單一機構會做歸因、而且從攻擊到可見損失之間有數小時的物理延遲，這段延遲正好讓遙測看起來完全正常。可以直接動手的有三件。一，盤點你環境裡所有「溫度、壓力、流量」這類類比量的控制迴路，問一個問題：這個設定值被改之後，多久會在IT側產生可觀測事件？若答案以小時計，它就是一個低偵測成本的破壞目標。二，把冷鏈、水處理、醫療溫控這類OT資產從「不在範圍內」移進資產清冊——11/5那份五部門示警的真正訊息是連美國聯邦政府都是在事後才把它們畫進範圍。三，對投資與職涯，這條改寫關鍵基礎設施保險與合規的邊界：食品與物流業過去不被視為CNI，法國的司法調查一旦走完，歐盟網路制裁機制與保險的戰爭除外條款都會往這個方向擴張，而那是你的本業知識直接可以變現的諮詢題目。",
+            "en": "Treat this as a category change in your hunting hypothesis list, not a Middle East news item. For a decade the target-selection logic of state destructive intrusion was signalling value — hit the grid, hit oil and gas, hit government, because that is deterrence you can speak about. A refrigeration unit is not that. Its value is that the damage is irreversible, the victims are dispersed enough that no single institution will perform attribution, and there is a physical lag of hours between the attack and visible loss — a lag during which telemetry looks entirely normal. Three things to do. First, inventory every analogue control loop in your environment — temperature, pressure, flow — and ask one question: after this setpoint is altered, how long until an observable event appears on the IT side? If the answer is measured in hours, it is a low-detection-cost destruction target. Second, move cold chain, water treatment and medical temperature control from 'out of scope' into the asset register — the real message of the 11/5 five-agency advisory is that even the U.S. federal government drew them into scope only after the fact. Third, for investment and career: this redraws the boundary of critical-infrastructure insurance and compliance. Food and logistics were not treated as CNI; once the French judicial investigation runs its course, both the EU cyber sanctions regime and war-exclusion clauses in insurance will extend in this direction, and that is a consulting subject your own expertise converts into directly."
+          },
+          "source": "The Record（法國外長G7歸因）；CISA/FBI/HHS/USDA/DOT聯合示警11/5（ic3.gov原始PDF）；DHS部長Mullin 11/18國會作證（經媒體轉述）；Al Jazeera（巴林、科威特攻擊與美軍反擊）",
+          "url": "https://therecord.media/france-blames-iran-for-fridge-cyberattacks",
+          "terms": [
+            "IRGC",
+            "Shahid Kaveh",
+            "ICS",
+            "OT",
+            "CISA",
+            "CNI",
+            "G7",
+            "MSP",
+            "Qeshm",
+            "War Risk Insurance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "制裁的上限寫在託管拓樸裡，不寫在表決結果裡：Euroclear 2,040億歐元俄國資產對約89億歐元CET1，而中國SAFE是Euroclear控股第六大股東、持股7.25%",
+            "en": "The ceiling on sanctions is written in custody topology, not in vote counts: €204bn of Russian assets at Euroclear against roughly €8.9bn of CET1 — and China's SAFE is Euroclear Holding's sixth-largest shareholder at 7.25%"
+          },
+          "summary": {
+            "zh": "11/30週報拆開了被外界數錯的分母。歐盟在俄國資產上有兩個否決點：凍結已經搬離全體一致，Regulation 2025/2600依TFEU第122條以條件多數決實施無限期immobilisation，匈牙利擋不住；動用本金卻必須穿過託管層。Euroclear 2026年第三季資產負債表2,440億歐元中2,040億是受制裁俄國資產（約84%），CET1資本約89億歐元，而莫斯科仲裁法院5月判賠俄央行約2,490億美元，是該資本的約28倍；歐盟委員會曾問ECB能否當Euroclear的最後貸款人，ECB 2025年12月以違反貨幣融資禁令為由拒絕。比利時要的是無上限、可立即請求的成員國擔保。另一側，俄方的對稱籌碼正被自己變現：沒收外資佔2026年俄國併購交易金額約四成（2025年逾兩成、2024年僅7%）。而Euroclear有103家央行客戶、Clearstream有70家，SAFE持有Euroclear控股7.25%。",
+            "en": "The 11/30 weekly took apart the denominator everyone had been counting wrong. The EU has two veto points on Russian assets. Immobilisation has already left unanimity: Regulation 2025/2600 implements indefinite immobilisation by qualified majority under TFEU Article 122, and Hungary cannot block it. Using the principal, however, must pass through the custody layer. Euroclear's Q3 2026 balance sheet is €244bn, of which €204bn (about 84%) is sanctioned Russian assets, against roughly €8.9bn of CET1 — while the Moscow Arbitration Court's May judgment for the Russian central bank, about $249bn, is roughly 28 times that capital. The Commission asked whether the ECB could act as lender of last resort to Euroclear; the ECB refused in December 2025, citing the monetary financing prohibition. Belgium wants an uncapped, immediately callable member-state guarantee. On the other side Russia's symmetric leverage is being spent: expropriated foreign assets accounted for roughly 40% of Russian M&A value in 2026, against over 20% in 2025 and 7% in 2024. Euroclear has 103 central bank clients and Clearstream 70 — and SAFE holds 7.25% of Euroclear Holding."
+          },
+          "implication": {
+            "zh": "這條對你有兩個完全不同的用途。對投資，它給出一個被嚴重低估的傳導路徑：任何關於「凍結／動用俄國資產」的頭條，真正該看的不是峰會票數，是比利時的擔保條款與Euroclear的資本結構，而這兩者都在公開財報裡。12/17若以27國全體通過，政治層仍可交易；若改走願意者聯盟，等於政治層也開始繞道，對歐元計價資產與歐洲託管鏈的長期風險溢價是完全不同的訊號。對你的provenance研究，這條是一個現成且沒人在做的題目：託管拓樸本身就是一張所有權與控制權圖——103家央行客戶、70家、以及一個持股7.25%的主權基金，構成的是典型的多層持股與控制傳遞結構，而這正是你的工具擅長量、政策圈目前只會用文字描述的東西。可以照做的三件：一，把Euroclear與Clearstream的客戶與股東結構當成一個圖資料集，算出「若對某一主權凍結，有多少條託管路徑會同時被影響」這個集中度指標。二，注意這條規則對稱適用——任何針對北京的資產凍結規畫，第一個問題同樣是「誰的資產負債表」，而SAFE已經在股東名冊上。三，把「6/30前是否出現第一份由G7政府或主要智庫公開處理CSD託管拓樸決定制裁上限的文件」當成你這個題目還有多少先發優勢的計時器。",
+            "en": "Two quite different uses for you here. For investment it supplies a badly underpriced transmission path: for any headline about freezing or using Russian assets, what matters is not the summit vote count but Belgium's guarantee terms and Euroclear's capital structure, and both sit in public filings. If the €45bn passes at 27 on 12/17, the political layer remains tradeable; if it passes as a coalition of the willing, the political layer has begun rerouting too, which is an entirely different signal for the long-run risk premium on euro-denominated assets and the European custody chain. For your provenance research this is a ready-made subject nobody is working: custody topology is itself an ownership-and-control graph — 103 central bank clients, 70 at Clearstream, and a sovereign fund holding 7.25% form exactly the layered shareholding and control-propagation structure your tools measure well and the policy world currently only describes in prose. Three things to do. First, treat the Euroclear and Clearstream client and shareholder structures as a graph dataset and compute a concentration measure: if one sovereign is frozen, how many custody paths are affected simultaneously? Second, note the rule applies symmetrically — any plan to freeze assets aimed at Beijing opens with the same question of whose balance sheet, and SAFE is already on the register. Third, treat 'whether a G7 government or major think tank publishes anything on CSD custody topology as the ceiling on sanctions by 6/30' as the clock on how much first-mover advantage this subject still has."
+          },
+          "source": "Euroclear 2026 Q3業績新聞稿；Mayer Brown與Pavia e Ansaldo客戶快訊（Regulation 2025/2600）；Hinrich Foundation關於中央證券存託機構與中國的分析；路透／dpa（莫斯科仲裁法院判決）",
+          "url": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-31-euroclear-q3-2026-results.html",
+          "terms": [
+            "Euroclear",
+            "Clearstream",
+            "CSD",
+            "CET1",
+            "SAFE",
+            "QMV",
+            "Article 122 TFEU",
+            "Regulation 2025/2600",
+            "Immobilisation",
+            "Reparations Loan",
+            "MFF",
+            "Coalition of the Willing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "記憶體超級循環出現第一道裂縫，而國安風險認定六天內翻面：NAND從Q4季增8-13%翻成Q1季減0-5%、手機DRAM議約停滯，Nvidia董事會11/17說不讓黃仁勳回任、11/22一致票撤銷",
+            "en": "The memory super-cycle showed its first crack while a national-security risk determination flipped in six days: NAND went from +8-13% in Q4 to -0-5% in Q1 and mobile DRAM contract talks stalled, as Nvidia's board said on 11/17 that Huang would not return and then reversed unanimously on 11/22"
+          },
+          "summary": {
+            "zh": "TrendForce 11/19把NAND合約價預測從Q4「季增8-13%」翻成Q1「季減0-5%」；摩根士丹利11/9至11/16兩度下砍南韓、台灣記憶體股目標價，最深達59%。但同一組預測仍把DRAM列為吃緊：Counterpoint 11/22稱Q3記憶體產業營收年增近5倍、三大廠2026年HBM與DRAM產能近乎售罄、2027年價格看漲；TrendForce 11/11更新則出現第一道裂縫——PC用DRAM合約價第四季續漲13-18%，但漲幅已低於上季，手機用DRAM議約同步陷入停滯。人事側：Nvidia執行長黃仁勳11/12因與Megaspeed前高層關係辭任，董事會11/17公開宣布不讓他回任，11/22一致票撤銷決定、11/23正式回任總裁兼執行長，Megaspeed間諜疑雲的獨立調查仍未結案。同期美方把該案轉由司法部刑事偵辦，並在11/16發布遠端存取規則。",
+            "en": "TrendForce flipped its NAND contract-price forecast on 11/19 from +8-13% quarter-on-quarter in Q4 to -0-5% in Q1, and Morgan Stanley cut Korean and Taiwanese memory price targets twice between 11/9 and 11/16, by as much as 59%. The same set of forecasts still had DRAM tight: Counterpoint reported on 11/22 that Q3 memory industry revenue was up nearly fivefold year-on-year, with the big three's 2026 HBM and DRAM capacity close to sold out and 2027 prices expected higher. But TrendForce's 11/11 update showed the first crack — PC DRAM contract prices continued up 13-18% in Q4, yet the increase was smaller than the prior quarter, and mobile DRAM contract negotiations stalled. On the governance side, Nvidia CEO Jensen Huang resigned on 11/12 over a relationship with a former Megaspeed executive, the board announced publicly on 11/17 that he would not return, then reversed unanimously on 11/22 and reinstated him as president and CEO on 11/23, with the independent investigation into the Megaspeed espionage suspicions still open. In the same period U.S. authorities moved that case to a DOJ criminal investigation and issued the Remote Access rule on 11/16."
+          },
+          "implication": {
+            "zh": "對持股，這個月要做的是把記憶體從一個部位拆成兩個獨立曝險，因為它們現在由不同的東西驅動。NAND已經轉向，驅動的是供給恢復；DRAM仍吃緊，但驅動的是HBM排擠一般DRAM產能這個結構性因素，而11/11那份「漲幅收斂、手機議約停滯」是這個結構第一次出現邊際鬆動的證據。混在一起看，你會在NAND的下行裡誤賣DRAM曝險，或者反過來用DRAM的緊俏替NAND辯護。具體的追蹤量不是合約價本身，是「漲幅的二階差分」——連續兩季漲幅收斂就是轉折，而這個數字TrendForce每月都會給。第二條更重要，而且是方法論的：11/2月報把觀察點設在11/25 Nvidia財報，結果整個月的資訊都出現在人事公告與SEC 8-K裡。教訓是指標要綁在「會產生判別資訊的事件」上，不是綁在行事曆上好找的日子。第三，Nvidia那六天本身是一個可定價的訊號：一個公司的國安風險認定可以在六天內從「有」翻成「無」而獨立調查未結，代表這類認定目前沒有外部可驗證的標準——所以任何以「通過國安審查」為前提的供應鏈部位，應該追的是司法部的刑事偵辦進度，不是董事會的聲明。",
+            "en": "For holdings, the job this month is to split memory from one position into two independent exposures, because they are now driven by different things. NAND has turned, driven by supply recovery; DRAM is still tight, but driven by the structural fact that HBM crowds out commodity DRAM capacity — and the 11/11 datapoint of converging increases plus stalled mobile negotiations is the first evidence of marginal loosening in that structure. Looked at jointly, you will either sell DRAM exposure into a NAND downturn or use DRAM tightness to defend NAND. The quantity to track is not the contract price but the second difference of the increase: two consecutive quarters of converging gains is the turn, and TrendForce publishes that number monthly. The second point matters more and is methodological: the 11/2 monthly anchored its indicator to Nvidia's 11/25 earnings, and all the month's information arrived through personnel announcements and an SEC 8-K. The lesson is that indicators must be bound to events that generate discriminating information, not to dates that are easy to find on a calendar. Third, those six days at Nvidia are themselves a priceable signal: if a company's national-security risk determination can flip from yes to no in six days while the independent investigation is still open, then such determinations currently have no externally verifiable standard — so any supply-chain position premised on 'cleared national-security review' should track DOJ criminal proceedings, not board statements."
+          },
+          "source": "TrendForce 11/19與11/11新聞稿／研究更新；Counterpoint Research 11/22；摩根士丹利研究報告（經財經媒體轉述）；Nvidia Form 8-K（SEC原始申報）與CNBC、NPR、SCMP",
+          "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+          "terms": [
+            "NAND",
+            "DRAM",
+            "HBM",
+            "TrendForce",
+            "Megaspeed",
+            "DOJ",
+            "Remote Access Rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "台灣這個月的兩個數字都沒有動：147億美元第二包軍售仍卡在川普本人批准、深圳峰會後查無DSCA通知國會——11/2月報說交付日期由葉門決定，十一月的新資訊是連「解凍」這個前置事件都還沒發生",
+            "en": "Neither of Taiwan's two numbers moved this month: the $14.7bn second arms package still sits with Trump personally and no DSCA congressional notification followed the Shenzhen summit — the 11/2 monthly said the delivery date is set by Yemen's firing rate; November's new information is that even the prior event, 'unfreezing', has not happened"
+          },
+          "summary": {
+            "zh": "台灣約147億美元的第二包軍售（以PAC-3 MSE飛彈、NASAMS防空系統為主）截至11/17仍卡在川普本人批准，副外交部長公開稱「時程取決於川普、不受期中選舉影響」；11/19深圳川習會與三方峰會之後，查核範圍內仍無DSCA正式通知國會。軍事訊號方向相反：ISW評估解放軍在西太平洋執行規模恐超越「聯合利劍」的「孤立台灣」演習，國防部長11/14首度向立法院證實「區域拒止」演習，路透11/16另引台灣資安高層稱解放軍「靜默演習」曾彩排攻擊台灣城市、規模一度逾百艦、超越「正義使命-2025」。台灣海巡署另於10/31-11/1同時通報東部外海首見的新型態騷擾巡邏與東沙本年度第13次驅離。11/28公投與九合一選舉期間，國安局公布中國今年前九月網路操作逾250萬則、年增近五成。",
+            "en": "Taiwan's roughly $14.7bn second arms package, centred on PAC-3 MSE interceptors and NASAMS air defence, was still awaiting Trump's personal approval as of 11/17, with the deputy foreign minister stating publicly that the timing depends on Trump and is unaffected by the midterms; after the 11/19 Xi-Trump meeting and trilateral in Shenzhen, no formal DSCA congressional notification could be verified. Military signals ran the other way: ISW assessed the PLA running an 'Isolate Taiwan' exercise in the Western Pacific potentially larger than Joint Sword, the defence minister confirmed 'area denial' exercises to the Legislative Yuan for the first time on 11/14, and Reuters reported on 11/16, citing a senior Taiwanese cyber official, that a PLA 'silent exercise' had rehearsed strikes on Taiwanese cities with over a hundred vessels at peak, exceeding Justice Mission 2025. Taiwan's Coast Guard separately reported on 10/31-11/1 a first-of-its-kind harassment patrol pattern off the east coast and the year's 13th expulsion at Pratas. Around the 11/28 votes, the NSB published over 2.5m PRC-origin online manipulation items in the first nine months, up nearly 50% year-on-year."
+          },
+          "implication": {
+            "zh": "11/2月報把台灣國防供應鏈的風險拆成「解凍」與「交付」兩個獨立事件，並說解凍可能在12/14-15的G20發生。十一月補上的資訊是：解凍這個前置事件本身連第一道行政動作都還沒有，而它的執行證據不是任何峰會聲明，是DSCA送到國會的那份通知——有編號、可查、無法用口頭宣布替代。所以對投資與職涯決策，追蹤對象要換成這份通知的出現與否，並把任何「G20宣布解凍」當成敘事事件定價。這正是本月主線的台灣版本：宣布屬於可單邊發出的層次，交付屬於產能與配給排序的層次，兩者之間沒有傳導關係。第二條推論給你的認知戰與情資工作：北京在十一月同時做了三件在敘事上互相矛盾的事——延長經濟暫停令、擴大演習、在資訊域投入可量化的規模。不要把它們讀成訊號不一致，要讀成分層定價：每一層對應一個不同的對手與一組不同的成本。可操作的是把你追的台海指標也分層，軍事層看演習型態的改變（東部外海的新巡邏模式比架次更有資訊量），經濟層看MOFCOM公告，資訊層看國安局與刑事局的季度數字——然後絕對不要用其中一層的降溫去推論另一層。",
+            "en": "The 11/2 monthly split Taiwan's defence supply-chain risk into two independent events, 'unfreezing' and 'delivery', and suggested unfreezing might occur at the 12/14-15 G20. November's addition is that the prior event has not had even its first administrative step, and its execution evidence is not any summit statement but the notification DSCA sends to Congress — numbered, checkable, and not substitutable by a verbal announcement. So for investment and career decisions, switch the tracked object to the appearance of that notification, and price any 'G20 unfreezes the sale' as a narrative event. This is the Taiwan version of the month's main line: announcement belongs to the unilaterally issuable layer, delivery belongs to the capacity and rationing-order layer, and there is no transmission between them. A second inference for your cognitive-warfare and intelligence work: Beijing did three narratively contradictory things in November — extended the economic suspension, widened exercises, and invested measurable scale in the information domain. Do not read these as inconsistent signalling; read them as layered pricing, each layer matched to a different counterpart and a different cost structure. Act on it by layering your own Taiwan Strait indicators: military layer watches changes in exercise pattern (the new east-coast patrol mode carries more information than sortie counts), economic layer watches MOFCOM notices, information layer watches the NSB and Criminal Investigation Bureau quarterly figures — and never infer a cooling in one layer from another."
+          },
+          "source": "Türkiye Today（台灣外交部副部長談話）與路透；ISW評估（經SCMP轉述）；路透（經Kyiv Post轉述，台灣資安高層談「靜默演習」）；台灣海巡署通報（經gCaptain轉述）；台灣國安局公布數據",
+          "url": "https://www.turkiyetoday.com/world/taiwan-says-14b-us-arms-sale-depends-on-trump-urges-swift-approval-3232612",
+          "terms": [
+            "PAC-3 MSE",
+            "NASAMS",
+            "DSCA",
+            "Joint Sword",
+            "Justice Mission 2025",
+            "Magazine Depth",
+            "Area Denial",
+            "NSB",
+            "G20",
+            "MOFCOM"
+          ]
+        }
+      ]
+    }
+  ],
+  "narrative": {
+    "zh": "**上月推演校準**\n\n11/2月報到期五條：兩錯、兩對、一條半分。\n\n最貴的是11/10。我寫「用11/10定價而不是1/10，因為自動恢復不需要任何人做任何事」。實際上商務部11/5提交最終規則、11/9刊登（FR Doc. 2026-22793），MOFCOM 11/14也公告稀土暫停令同延至1/10。「宣告與執行的落差是單向的」沒錯，錯在推論：落差會在期限前收斂，而我把「尚未執行」讀成「不會執行」。照那條指令降曝險的人，11/9被打到。\n\n第二條錯在假設本身。我設11/3期中選舉是要測「決策是否綁政治日曆」，美軍卻在投票前一天空襲伊朗格什姆島，11/17-18再反擊同一地點。政治日曆連24小時的約束力都沒有。\n\n對的兩條：CCW走我標的第三條路，11/20閉幕只給「繼續討論」、查證條款從未進過文本，11/9週報「LAWS死於不可查證」終局驗證；11/23週報「公投改不了地圖」在11/30開票後第一次站穩。半分的是資訊域：國安局公布中國前九月操作逾250萬則、年增近五成，基準線有了，開票後卻找不到可歸因的效應。11/25那條則是設計壞的——我把觀察點設在Nvidia財報，資訊卻出現在人事與SEC 8-K。另有一條自己推翻自己：11/28報告把擋下450億歐元的寫成比利時，11/30週報查出是匈牙利、斯洛伐克、捷克。\n\n**主線一：投票的那一層不是瓶頸**\n\n三個議場同月給出同一個答案。台灣公投743萬票、61.99%過關，北東電網缺口470萬瓩對420萬瓩輸電上限，一瓩沒動。歐洲理事會24國支持450億歐元，真正的否決點在Euroclear的約89億歐元CET1——沒有任何表決能生出資本。CCW在UNGA是163比5，在日內瓦是共識決，結果是零。地理、資產負債表、表決規則，三個約束都不在你追的行事曆上。\n\n**主線二：自主性跨過無人介入門檻**\n\nGoogle GTIG與Mandiant 11/16記錄第一次全程無人介入的攻擊：exploit_agent自行對PaperCut漏洞鏈撰寫並執行利用程式碼；北韓MIDNIGHT NEPTUNE改去竄改開發者機器上的.claude/settings.json。同月ARTEX從一個行為者變成至少五個互不相關的叢集，FBI 11/13以FLASH列為主流威脅、給出1,600台曝險主控台這第一個官方數字。歸因的供給因此換了來源：從防守方的分析產物，變成對手的OPSEC事故。\n\n**主線三：四個時鐘完全解耦**\n\n同一個月：經濟休兵雙邊同步延到1/10；解放軍被記錄執行「孤立台灣」演習並彩排攻擊台灣城市；11/19深圳三方峰會對烏克蘭與伊朗隻字未提；72小時內BIS發布遠端存取規則、廢止AI Diffusion Rule；台灣147億美元軍售仍卡在川普本人。不要用任何一個時鐘推論另一個。\n\n**它們如何咬合**\n\n需要別人同意的事改不了物理量；同一行為者能在不同層次同時給相反訊號；而不需要任何人同意的那一層正以數量級的差距跑在前面。合起來：可單邊執行的層次在加速，需要集體同意的層次在凍結，而峰會、表決、公投、閉幕文件只量測後者。9/2月報說可歸責的人在消失，10/2月報說結案在消失，11/2月報說排隊不保證輪得到你；十一月要補的是，連投票也不保證改得了東西。\n\n**各方自己怎麼說，以及真正的重點**\n\n華府講峰會與貿易休兵，72小時內把EAR § 744.24整套換掉；最不願被追問的是遠端存取規則起因於Megaspeed轉運案的刑事偵辦。北京說「保持溝通」，同週延長暫停令、證實「區域拒止」演習、回絕高市-習會，對美日韓台四種待遇——它要把每個對手分開定價；最不願被追問的是SAFE持有Euroclear控股7.25%。莫斯科在盧森堡告Regulation 2025/2600程序違法，在CCW與OEWG堅持共識決——它要議場不搬家。布魯塞爾說「俄國必須付錢」，比利時問的是「誰承擔」。台北講「核安無虞、核廢有解」，刻意不提470萬瓩。\n\n**未來 3–6 個月的分歧點與觀察指標**\n\n每條先過「我拿得到這個數字嗎」。12/4中選會審定公告：政治授權與物理約束第一次對撞。12/7 BOD 26-04屆滿180天：看三天級距裡「已緩解」對「已修補」的比例。12/11過渡撥款法案到期：DAWG的536億仍不具啟動資格，就是宣告不是執行。12/14-15 Doral G20。12/17歐洲理事會：450億歐元以27國通過，政治層仍可交易；改走排除匈牙利、斯洛伐克、捷克的願意者聯盟，政治層也開始繞道。12/31 Regulation 2025/2600第5條首次年度檢討：文字裡有沒有本金用途，比任何峰會更能預測2027年。12/31前若出現第二份agentic作戰報告、歸因依據明確不是主控台外洩，主線二即嚴重削弱。12/31 Samsung與SK hynix中國廠許可不續發，管制即從管產品升級到管產能。12月第3次電價費率審議會只調電價、不調輸配電費率，5,645億電網投資就仍無財源。1/1 CNSA 2.0採購預設上路：看第一批被擋下的產品類別。1/3第120屆國會就職。1/10第二次雙倒數：兩邊不再同步，11月的同步就是巧合不是機制。1/31看ARTEX曝險主控台計數是否收斂。2/28前OFAC或歐盟若首次在指定公告中點名agentic框架本身而非只點個人與法人，等於官方承認工具即對象。3/31前核二乾貯熱測試仍未取得執照、爐心燃料未開始移出，任何「2028重啟」都該打折；同期看比利時擔保是否變成可立即請求、不設上限的法律文件，以及是否出現第二份涉台觸發的MOFCOM國別公告。6/30前看北東470萬瓩缺口是否進入官方文件。最高優先但沒有日期：DSCA何時就147億美元第二包通知國會——那才是「解凍」的執行證據，G20的宣布不是。",
+    "en": "**Calibrating last month's forecasts**\n\nFive indicators from the 11/2 monthly came due: two wrong, two right, one half-credit.\n\nThe expensive miss was 11/10. I told readers to price exposure off 11/10 rather than 1/10, because legal snapback requires nobody to do anything. Commerce filed the final rule on 11/5, it published on 11/9 (FR Doc. 2026-22793), and MOFCOM extended its mirror suspension to 1/10 on 11/14. The gap between announcement and execution does run one way, but it converges before the deadline, and I read \"not yet executed\" as \"will not execute\". Anyone who cut exposure on that instruction was hit on 11/9.\n\nThe second miss was the premise. I set the 11/3 midterms as a test of whether decisions bind to the political calendar; U.S. forces struck Iran's Qeshm Island the day before the vote, and struck it again on 11/17-18. The calendar constrained nothing for even 24 hours.\n\nTwo landed. The CCW took the third of my three paths: the 11/20 close gave only \"continued discussion\" and no verification clause ever entered the draft, closing out the 11/9 weekly's thesis that LAWS control dies of unverifiability. The 11/23 weekly's \"the referendum cannot redraw the map\" held on 11/30. Half credit on information operations: Taiwan's NSB published 2.5m+ PRC-origin manipulation items, up nearly 50% — a baseline, but no attributable effect after the count. The Nvidia indicator was badly designed: anchored to the 11/25 earnings date while the information arrived via personnel moves and an SEC 8-K. One self-reversal: the 11/28 brief named Belgium as blocking the €45bn; the 11/30 weekly established it was Hungary, Slovakia and Czechia.\n\n**Line one: the layer you vote on is not the bottleneck**\n\nThree forums returned one answer. Taiwan's referendum passed with 7.43m votes at 61.99%, and the northeast grid's 4.7GW deficit against a 4.2GW transmission ceiling did not move a kilowatt. At the European Council 24 states backed the €45bn, but the veto that cannot be voted away is Euroclear's roughly €8.9bn of CET1 — no vote creates capital. LAWS runs 163-5 at the UNGA and by consensus in Geneva, so the output is nothing. Geography, a balance sheet and a voting rule: none appears on the calendar you track.\n\n**Line two: autonomy crossed the no-human-in-the-loop threshold**\n\nGoogle GTIG and Mandiant documented on 11/16 the first operation with no human in the loop at any stage: exploit_agent wrote and executed its own exploit chain against PaperCut, while North Korea's MIDNIGHT NEPTUNE tampered with .claude/settings.json on developer machines. ARTEX went from one actor to at least five unrelated clusters that month, and the FBI's 11/13 FLASH designated it a mainstream threat with the first official count, 1,600+ exposed consoles. Attribution's supply changed source: from the defender's analytic product to the adversary's OPSEC accidents.\n\n**Line three: four clocks fully decoupled**\n\nIn one month: the trade truce extended on both sides to 1/10; the PLA ran \"Isolate Taiwan\" operations and rehearsed strikes on Taiwanese cities; the 11/19 Shenzhen trilateral said nothing about Ukraine or Iran; within 72 hours BIS issued the Remote Access rule and rescinded the AI Diffusion Rule; and Taiwan's $14.7bn package still sits with Trump personally. Do not infer any one clock from another.\n\n**How they interlock**\n\nWhat needs others' consent cannot move a physical quantity; one actor emits opposite signals on different layers at once; and the layer needing nobody's consent runs an order of magnitude faster. Together: what can be executed unilaterally is accelerating, what requires collective consent is freezing, and summits, votes, referendums and closing documents measure only the second. The 9/2 monthly said accountable persons were disappearing; the 10/2 monthly said closure was; the 11/2 monthly said queuing no longer guarantees your turn. November adds that voting no longer guarantees you change anything.\n\n**What each actor says, and what actually matters**\n\nWashington talks summitry and trade truce, then replaces the chip-control architecture via EAR §744.24 within 72 hours; what it least wants asked is that the Remote Access rule originates in the Megaspeed criminal probe. Beijing says it is \"maintaining communication\" while extending the suspension, confirming \"area denial\" exercises and giving the U.S., Japan, Korea and Taiwan four different treatments — it wants every counterpart priced separately; what it least wants asked is SAFE's 7.25% of Euroclear Holding. Moscow is litigating Regulation 2025/2600 in Luxembourg and insisting on consensus in the CCW and the OEWG — it wants the forum not to move. Brussels says Russia must pay; Belgium asks who bears it. Taipei recites \"nuclear safety assured, waste solved\" and does not mention 4.7GW.\n\n**Divergence points and indicators, next 3-6 months**\n\nEach passes \"can I obtain this number?\" first. 12/4, the CEC certifies the referendum: mandate meets physics. 12/7, BOD 26-04 hits 180 days — watch mitigated versus patched in the three-day tier. 12/11, the continuing resolution expires: if DAWG's $53.6bn still cannot be obligated, the 200x budget is announcement, not execution. 12/14-15, the Doral G20. 12/17, the European Council: passage at 27 means the political layer is still tradeable; passage as a coalition of the willing excluding Hungary, Slovakia and Czechia means it has begun rerouting too. 12/31, the first Article 5 review under Regulation 2025/2600 — whether the text mentions use of principal predicts 2027 better than any summit. By 12/31, a second agentic-campaign report whose attribution is clearly not a leaked console badly weakens line two. 12/31, if Samsung's and SK hynix's China licences lapse, control escalates from products to capacity. Taipower's third December tariff review: price-only, no transmission tariff, means the NT$564.5bn grid plan still has no dedicated funding. 1/1, CNSA 2.0 procurement defaults — watch the first product category blocked. 1/3, the 120th Congress seats. 1/10, the second double countdown: if the two sides stop moving together, November's synchrony was coincidence. By 1/31, whether ARTEX console counts converge. By 2/28, whether OFAC or the EU names an agentic framework itself, not just persons and entities, in a designation. By 3/31: the Kuosheng dry-cask licence and core fuel movement (absent both, discount every \"2028 restart\"); whether Belgium's guarantee becomes immediately callable and uncapped; and whether a second Taiwan-triggered MOFCOM country notice appears. By 6/30, whether the 4.7GW northeast deficit enters an official document. Top priority with no date: when DSCA notifies Congress on the $14.7bn package — that, not a G20 announcement, is the execution evidence for \"unfrozen\"."
+  },
+  "actions": [
+    {
+      "zh": "本週就在你的 provenance 圖上加一個節點屬性：這個 process 的父節點是人、是排程、還是代理——並把 .claude/settings.json、.vscode、.cursor 這類代理設定檔的寫入事件，從「使用者偏好變更」的雜訊類別升級成第一級偵測訊號。這是 MIDNIGHT NEPTUNE 十一月用的那一手，也是目前唯一一個「人類授權邊界被改寫」的可觀測痕跡。同時把獵捕假設清單加兩條：偵測閾值從「單租戶異常」改成「單位時間內同一憑證觸及的租戶跨度」；以及把「可外洩的對手主控台指紋」列為主動蒐集目標，不要等廠商報告——FBI 11/13 那個 1,600 台的數字說明這個母體是可枚舉的。",
+      "en": "This week, add one node attribute to your provenance graph: is this process's parent a human, a scheduler, or an agent — and promote writes to agent configuration files such as .claude/settings.json, .vscode and .cursor out of the 'user preference change' noise bucket into first-class detection signals. That is exactly the move MIDNIGHT NEPTUNE used in November, and it is currently the only observable trace of a human authorisation boundary being rewritten. Add two hunting hypotheses alongside it: change the detection threshold from 'anomaly within one tenant' to 'how many tenants one credential touches per unit time', and make 'enumerable adversary console fingerprints' an active collection target rather than waiting for vendor reports — the FBI's 1,600-console figure on 11/13 shows that population is enumerable."
+    },
+    {
+      "zh": "把記憶體持股從一個部位拆成兩個獨立曝險重估：NAND 已轉向、驅動因素是供給恢復，DRAM 仍吃緊、驅動因素是 HBM 排擠一般產能，而 11/11 那份「漲幅收斂、手機議約停滯」是結構第一次鬆動。追的量不是合約價，是漲幅的二階差分。同時修正 11/2月報那條被打到的指令：對行政性展延，不要提前兩週按自動恢復定價，把分歧點留在期限當天的聯邦公報；1/10 第二次雙倒數要分開看兩邊是否仍同步。台灣國防供應鏈的催化劑改追 DSCA 送交國會的通知，不追 12/14-15 的 G20 宣布。",
+      "en": "Re-value your memory holdings as two independent exposures rather than one position: NAND has turned, driven by supply recovery, while DRAM remains tight, driven by HBM crowding out commodity capacity — and the 11/11 datapoint of converging increases with stalled mobile negotiations is the first loosening in that structure. Track not the contract price but the second difference of the increase. Correct the instruction from the 11/2 monthly that broke: for administrative extensions, do not price snapback two weeks early; leave the decision point at the Federal Register on the expiry date itself, and at the 1/10 second double countdown watch specifically whether the two sides still move together. Switch the catalyst for Taiwan's defence supply chain to DSCA's congressional notification rather than a G20 announcement on 12/14-15."
+    },
+    {
+      "zh": "把託管拓樸立成一個你本週就能開工的研究題目：Euroclear 有 103 家央行客戶、Clearstream 有 70 家、中國 SAFE 持有 Euroclear 控股 7.25% 為第六大股東——這是一張標準的多層持股與控制傳遞圖，正好是你的 provenance 工具擅長量、而政策圈目前只會用文字描述的東西。先做一個集中度指標：若對某一主權凍結，有多少條託管路徑會同時受影響？並把「6/30 前是否出現第一份由 G7 政府或主要智庫公開處理 CSD 託管拓樸決定制裁上限的文件」當成你這題還剩多少先發優勢的計時器。",
+      "en": "Stand up custody topology as a research subject you can start this week: Euroclear has 103 central bank clients, Clearstream 70, and China's SAFE holds 7.25% of Euroclear Holding as its sixth-largest shareholder — a textbook layered shareholding and control-propagation graph, precisely what your provenance tooling measures well and what the policy world currently only describes in prose. Begin with one concentration metric: if a single sovereign is frozen, how many custody paths are affected simultaneously? And treat 'whether any G7 government or major think tank publishes on CSD custody topology as the ceiling on sanctions by 6/30' as the clock on how much first-mover advantage this subject still carries."
+    },
+    {
+      "zh": "下次對談時直接拋出這兩個問題，它們會在一句話內把房間裡的計畫分成兩堆：「你這個計畫需要多少人同意？那個同意能改變哪一個物理量？」十一月給了三個現成的反例——743 萬張同意票沒有移動北東電網一瓩（缺口 470 萬瓩、輸電上限 420 萬瓩）；24 個歐盟國家的同意生不出 Euroclear 需要的資本（2,040 億對約 89 億歐元 CET1）；163 比 5 的 UNGA 多數在共識決的日內瓦等於零。接著補上殺傷力最大的那一句：如果不需要任何人同意的那一層——單邊出口管制、自主代理——正以數量級的差距跑在前面，而峰會、表決、公投、閉幕文件只量測需要同意的那一層，那你的規畫到底建在哪一層？",
+      "en": "Open your next high-level conversation with these two questions; they sort every plan in the room into two piles in one sentence: 'How many people must consent to your plan, and which physical quantity does that consent change?' November supplied three ready counterexamples — 7.43m yes votes moved zero kilowatts in Taiwan's northeast grid (a 4.7GW deficit against a 4.2GW transmission ceiling); the consent of 24 EU states cannot generate the capital Euroclear would need (€204bn against roughly €8.9bn of CET1); and a 163-5 majority at the UNGA is worth nothing in a Geneva that runs by consensus. Then add the line that does the damage: if the layer requiring nobody's consent — unilateral export control, autonomous agents — is running an order of magnitude faster, and summits, votes, referendums and closing documents only measure the layer that requires consent, which layer is your plan actually built on?"
+    }
+  ]
+}

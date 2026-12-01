@@ -2,6 +2,15 @@
   "updated": "2026-12-02",
   "reports": [
     {
+      "file": "reports/2026-12-02-monthly.json",
+      "kind": "monthly",
+      "date": "2026-12-02",
+      "title": {
+        "zh": "十一月全局：能單邊做的事在加速，需要別人同意的事在凍結——而你手上的峰會、表決、公投、閉幕文件，全部只量測後面那一層",
+        "en": "November in One Frame: What Can Be Done Unilaterally Is Accelerating, What Needs Others' Consent Is Freezing — and Summits, Votes, Referendums and Closing Documents All Measure Only the Second Layer"
+      }
+    },
+    {
       "file": "reports/2026-12-02-brief.json",
       "kind": "brief",
       "date": "2026-12-02",
