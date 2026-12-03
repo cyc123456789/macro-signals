@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "reports": [
+    {
+      "file": "reports/2026-12-04-brief.json",
+      "kind": "brief",
+      "date": "2026-12-04",
+      "title": {
+        "zh": "路透11/27、紐約時報11/24-25相繼揭露：美國空軍旗艦雲端平台Cloud One、CIA／NGA／國家情報總監辦公室、FBI全國犯罪資訊中心接連遭入侵，攻擊者身分與入侵深度查核範圍內均未獲證實；FBI 11/1正式將Binance史上最大規模63億美元加密貨幣竊案歸咎北韓TraderTraitor集團，Binance 12/1-2透過阿布達比法院批准的23,444筆比特幣微量交易，首次以區塊鏈本身送達法律文書；中國商務部11/30無預警發布第63號公告，12/29起對人形機器人核心零組件實施出口管制，是否為對BIS遠端存取規則的反制分析圈意見分歧，MOFCOM本身未提及晶片爭端；伊朗革命衛隊11/21-22對巴林發動本輪衝突最猛烈一波攻擊，一枚攔截飛彈墜落西特拉島引發大火，查核範圍內其後未見進一步升級",
+        "en": "Reuters' 11/27 and The New York Times' 11/24-25 Disclosures: the US Air Force's Flagship Cloud One Platform, the CIA/NGA/DNI's Offices and the FBI's National Crime Information Center Are All Breached in Succession, With Neither the Intruder's Identity Nor the Breach's Depth Confirmed Within This Check's Reach; the FBI Formally Blames North Korea's TraderTraitor Cluster on 11/1 for the $6.3bn Binance Heist, the Largest Crypto Theft on Record, as Binance on 12/1-2 Serves Legal Notice Through 23,444 Bitcoin Micro-Transactions Under an Abu Dhabi Court Order — the First Time Service of Process Has Run Through the Blockchain Itself; China's Commerce Ministry Issues Announcement No. 63 Without Warning on 11/30, Placing Humanoid-Robot Core Components Under Export License From 12/29 — Analysts Split on Whether This Answers the BIS Remote Access Rule, Which MOFCOM's Own Text Never Mentions; the IRGC Launches This Round's Heaviest Strike Yet on Bahrain 11/21-22, With an Interceptor Missile Crashing Into Sitra Island and Starting a Large Fire, and No Further Escalation Found Within This Check's Reach Since"
+      }
+    },
     {
       "file": "reports/2026-12-02-monthly.json",
       "kind": "monthly",

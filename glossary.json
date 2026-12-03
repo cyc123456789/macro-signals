@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "terms": [
     {
       "term": "AsyncOS",
@@ -4752,6 +4752,50 @@
       },
       "category": "geo",
       "first_seen": "2026-12-02"
+    },
+    {
+      "term": "TraderTraitor",
+      "zh": "北韓國家支持加密貨幣竊盜集團",
+      "expansion": "TraderTraitor (DPRK-linked threat cluster)",
+      "def": {
+        "zh": "FBI與多家區塊鏈分析公司（Chainalysis、TRM Labs、Elliptic）追蹤的北韓國家支持駭客集團，專精以社交工程（如偽裝獵頭招募）滲透加密貨幣交易所與相關企業員工，竊取數位資產，是北韓規避國際制裁、籌措外匯的主要管道之一，2026年10月Binance竊案（規模63億美元，史上最大）即被歸因於此集團。",
+        "en": "A North Korean state-backed hacking cluster tracked by the FBI and blockchain-analysis firms (Chainalysis, TRM Labs, Elliptic), specializing in social-engineering intrusions — such as posing as recruiters — against crypto-exchange and related-company employees to steal digital assets, one of North Korea's primary channels for evading international sanctions and raising hard currency. The October 2026 .3bn Binance heist, the largest on record, was attributed to this cluster."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "term": "Cloud One",
+      "zh": "美國空軍雲端運算平台",
+      "expansion": "Cloud One (US Air Force enterprise cloud platform)",
+      "def": {
+        "zh": "美國空軍旗艦企業級雲端運算平台，採零信任架構，為全美逾200處空軍基地的多個單位代管應用程式，涵蓋雷達資料彙整、彈藥追蹤等戰術與後勤系統，2026年11月遭揭露疑似遭入侵，攻擊者身分查核時未獲證實。",
+        "en": "The US Air Force's flagship enterprise cloud computing platform, built on a zero-trust architecture, hosting applications for units across more than 200 Air Force installations nationwide, including radar-data consolidation and munitions-tracking systems. Reported breached in November 2026, with the intruder's identity unconfirmed as of this check."
+      },
+      "category": "military",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "term": "NCIC",
+      "zh": "全國犯罪資訊中心",
+      "expansion": "National Crime Information Center",
+      "def": {
+        "zh": "美國聯邦調查局（FBI）維運的全國性犯罪司法資料庫，供各級執法機構查詢通緝、失竊財產、失蹤人口等資訊，2026年遭通報疑似第二度遭滲透，攻擊者身分查核時未獲證實。",
+        "en": "A nationwide criminal-justice database operated by the FBI, used by law-enforcement agencies at all levels to query wanted persons, stolen property and missing-persons records. Reported as possibly breached for a second time in 2026, with the intruder's identity unconfirmed as of this check."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "term": "Unitree",
+      "zh": "宇樹科技",
+      "expansion": "Unitree Robotics",
+      "def": {
+        "zh": "中國人形與四足機器人製造商，上海掛牌上市，海外營收占比逾四成，2026年11月中國商務部將足式機器人核心零組件納入出口管制後，被分析師列為受衝擊最明顯的企業之一，股價單日重挫約8-9%。",
+        "en": "A Chinese maker of humanoid and quadruped robots, listed in Shanghai, with overseas revenue exceeding 40% of its total. Named by analysts as among the most exposed firms after China's Commerce Ministry placed legged-robot core components under export control in November 2026, with its shares falling roughly 8-9% in a single day."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-04"
     }
   ]
 }
