@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "reports": [
+    {
+      "file": "reports/2026-12-06-brief.json",
+      "kind": "brief",
+      "date": "2026-12-06",
+      "title": {
+        "zh": "黃仁勳12/1閉門受訪、12/3參院公開作證首度承認「搭載晶片的電腦」流入中國，同週司法部向Nvidia發傳票（列為證人非對象）、參議員質詢Trump家族在Nvidia的財務利益；同一週，Trump家族關聯企業World Liberty Financial旗下USD1穩定幣發行商BitGo，動用自身管理員權限、而非法院程序，把首筆回收資金送回Binance——USD1同期經歷史上最劇烈兩日逾3.31億美元贖回並短暫脫錨；Anthropic 11/30論文對NIST後量子標準ML-KEM、ML-DSA的格基數學提出攻擊路徑，21人獨立審查小組12/1確認「不足以構成威脅」，但Anthropic自承信心下修；雲林縣長173票之差12/7進入法定重新計票，中選會查出2本名冊、3袋選票下落不明；美國空軍兩款協同作戰飛機YFQ-42A、YFQ-44A 12月初轉場前往Eglin，準備參加首次大規模混合編隊演習Emerald Flag",
+        "en": "Huang's 12/1 Closed-Door Interview and 12/3 Public Senate Testimony Yield His First Admission That \"Computers Carrying Chips,\" Not Chips Themselves, Reached China, as DOJ Subpoenas Nvidia the Same Week (as a Witness, Not a Target) and Senators Press Him on the Trump Family's Nvidia Stake; the Same Week, Trump-Linked World Liberty Financial's USD1 Issuer BitGo Moves the First Recovered Binance-Heist Funds Using Its Own Admin Privilege Rather Than a Court Process — While USD1 Suffers Its Sharpest-Ever Two-Day Redemption (Over $331m) and Briefly Depegs; Anthropic's 11/30 Paper Outlines an Attack on the Lattice Math Behind NIST's Post-Quantum Standards ML-KEM and ML-DSA, With a 21-Member Independent Panel Confirming 12/1 It \"Falls Far Short of a Threat\" Even as Anthropic's Own Confidence Drops; Yunlin County's 173-Vote Magistrate Race Enters Its Statutory Recount 12/7 as the CEC Finds Two Voter Rolls and Three Ballot Bags Unaccounted For; and the USAF's Two Collaborative Combat Aircraft Transit to Eglin in Early December for Their First Large-Force Exercise, Emerald Flag"
+      }
+    },
     {
       "file": "reports/2026-12-04-brief.json",
       "kind": "brief",

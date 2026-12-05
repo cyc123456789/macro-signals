@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "terms": [
     {
       "term": "AsyncOS",
@@ -4796,6 +4796,83 @@
       },
       "category": "tech",
       "first_seen": "2026-12-04"
+    },
+    {
+      "term": "Galactic Algorithm",
+      "zh": "銀河演算法（理論可行、實務不可行的演算法）",
+      "expansion": "Galactic Algorithm",
+      "def": {
+        "zh": "電腦科學界用語，指漸進複雜度上確實優於現有方法、但常數項或所需運算資源大到遠超任何現有或可預見硬體能力，因此在實務上不具可執行性的演算法。2026年11月Anthropic一篇針對NIST後量子密碼學標準格基數學的攻擊論文，被審查者歸類為此類。",
+        "en": "A term of art in computer science for an algorithm that is asymptotically superior to existing methods in theory, but whose constant factors or resource requirements are so large that no existing or foreseeable hardware could run it in practice. A November 2026 Anthropic paper describing an attack on the lattice math behind NIST's post-quantum cryptography standards was classified by reviewers as one of these."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "term": "Cryptography Incident Review Group",
+      "zh": "密碼學事件審查小組（跨機構獨立審查小組）",
+      "expansion": "Cryptography Incident Review Group",
+      "def": {
+        "zh": "2026年12月為審查Anthropic一篇針對NIST後量子密碼學標準提出攻擊路徑的論文而組成的21人跨機構獨立審查小組，其聲明確認該發現「遠不足以危及現行標準」，但建議既有後量子密碼學遷移時程不應因此暫停。",
+        "en": "A 21-member, cross-institutional independent panel convened in December 2026 to review an Anthropic paper describing an attack path against NIST's post-quantum cryptography standards; its statement confirmed the finding 'falls far short of compromising' current standards, while recommending the existing post-quantum migration timeline not be paused."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "term": "Select Committee on the CCP",
+      "zh": "眾議院中國共產黨問題特別委員會",
+      "expansion": "House Select Committee on the Chinese Communist Party",
+      "def": {
+        "zh": "美國眾議院一個跨黨派特別委員會，聚焦美中戰略競爭相關議題，無一般立法委員會的修法權，但可召開聽證與發布報告；2026年12月與眾議院外交委員會聯合對Nvidia執行長黃仁勳進行閉門訪談，聚焦疑似晶片轉運中國一案。",
+        "en": "A bipartisan US House select committee focused on US-China strategic competition issues; it lacks ordinary legislative committees' bill-drafting power but can hold hearings and issue reports. In December 2026 it jointly conducted a closed-door interview with Nvidia CEO Jensen Huang, alongside the House Foreign Affairs Committee, focused on alleged chip diversion to China."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "term": "World Liberty Financial",
+      "zh": "World Liberty Financial（Trump家族關聯加密貨幣企業，簡稱WLF）",
+      "expansion": "World Liberty Financial (WLF)",
+      "def": {
+        "zh": "一家與Trump家族成員具財務關聯的加密貨幣企業，發行穩定幣USD1。2026年12月，該公司被報導動用其對USD1保留的管理員權限，協助Binance回收部分北韓竊賊從Binance竊取的資產，查核範圍內未見公開的具體法律授權依據。",
+        "en": "A crypto venture with financial ties to members of the Trump family, issuer of the USD1 stablecoin. In December 2026 it was reported to have used its retained admin privilege over USD1 to help Binance recover a portion of assets stolen by North Korean hackers, with no specific legal authorization publicly disclosed within this check's reach."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "term": "USD1",
+      "zh": "USD1（World Liberty Financial發行的美元穩定幣）",
+      "expansion": "USD1 stablecoin",
+      "def": {
+        "zh": "由World Liberty Financial推出、BitGo擔任受監管發行商的美元穩定幣，宣稱以美國公債、美元存款與約當現金1:1擔保。2026年12月該代幣經歷史上最劇烈的兩日淨流出（逾3.31億美元）並短暫跌破錨定價，同一期間其發行方動用管理員權限協助回收部分Binance竊案贓款。",
+        "en": "A US dollar stablecoin launched by World Liberty Financial, with BitGo as its regulated issuer, claimed to be backed 1:1 by US Treasurys, dollar deposits and cash equivalents. In December 2026 it saw its sharpest two-day net outflow on record (over $331m) and briefly slipped off its peg, in the same period its issuer used admin privileges to help recover part of the Binance heist's stolen funds."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "term": "BitGo",
+      "zh": "BitGo（加密貨幣託管與穩定幣發行商）",
+      "expansion": "BitGo",
+      "def": {
+        "zh": "一家提供加密貨幣機構級託管服務的公司，擔任World Liberty Financial旗下USD1穩定幣的受監管發行商，負責持有並對帳其美元與美國公債儲備。2026年12月，該公司是Binance從北韓竊案損失中回收首筆資金的直接來源。",
+        "en": "A company providing institutional-grade crypto custody services, serving as the regulated issuer of World Liberty Financial's USD1 stablecoin, responsible for holding and reconciling its dollar and Treasury reserves. In December 2026 it was the direct source of the first tranche of funds Binance recovered from its North Korea-linked theft losses."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "term": "Emerald Flag",
+      "zh": "Emerald Flag（美國空軍大規模混合編隊演習）",
+      "expansion": "Emerald Flag",
+      "def": {
+        "zh": "美國空軍自2020年起在佛州Eglin空軍基地舉辦的大規模演習，測試有人戰機與各型無人／測試平台的協同作戰能力。2026年12月，通用原子YFQ-42A Vengeance與Anduril YFQ-44A Fury兩款協同作戰飛機（CCA）首度參加，驗證其能否真正融入既有空戰戰術編隊。",
+        "en": "A large-force exercise the US Air Force has run at Eglin Air Force Base, Florida, since 2020, testing collaborative combat capability between crewed fighters and various uncrewed/test platforms. In December 2026, the General Atomics YFQ-42A Vengeance and Anduril YFQ-44A Fury collaborative combat aircraft (CCA) took part for the first time, testing whether they can actually integrate into existing air-combat tactical formations."
+      },
+      "category": "military",
+      "first_seen": "2026-12-06"
     }
   ]
 }
