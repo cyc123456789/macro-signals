@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-07",
+  "kind": "weekly",
+  "title": {
+    "zh": "凍結不再需要法院，只需要一把發行商金鑰：Binance案37分鐘鎖住28.4億美元、九週只拿回2,782萬——而歐盟自家合規代幣池裡，95%是一家美國公司發的",
+    "en": "Freezing no longer needs a court, only an issuer's admin key: $2.84bn locked 37 minutes in, $27.8m returned in nine weeks — and 95% of the EU's own compliant token pool is issued by one American company"
+  },
+  "focus": {
+    "zh": "大家都在問穩定幣會不會被監管。問錯了：一個制裁執行層已經蓋好了，它座落在發行商合約裡的一個函式上，執行一次只要一筆交易，而認定與授權還留在法院與OFAC手上——於是實務常態是發行商先凍結、法律依據後補（Tether 4月凍結伊朗央行3.442億，OFAC 7/14才列名；Binance案10/29動手、法院11/19才下令）。它的設計上限同樣清楚：凍結28.4億、返還2,782萬。而對手的反應不是逃到不可凍結的鏈——Chainalysis稱穩定幣已佔非法交易量84%——是去建自己的凍結層。制裁競爭的終局不是一個無法凍結的世界，是多個互不承認的凍結層。",
+    "en": "Everyone is asking whether stablecoins will be regulated. Wrong question: a sanctions execution layer is already built, it sits in one function inside an issuer's contract, and running it costs a single transaction — while designation and authorisation stay with courts and OFAC. Hence the working norm of freeze first, legal basis later (Tether froze $344.2m of Iranian central bank wallets in April; OFAC designated the addresses on 7/14; issuers acted on 10/29 in the Binance case, the court order came 11/19). Its design ceiling is just as clear: $2.84bn frozen, $27.8m returned. And the adversary's answer is not to flee to unfreezable rails — Chainalysis puts stablecoins at 84% of illicit transaction volume — it is to build his own freeze layer. The end state is not a world that cannot be frozen; it is several mutually unrecognised freeze layers."
+  },
+  "sections": [
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "Elliptic 拆解 Binance 竊案的凍結時序：資金進入主錢包後 37 分鐘按下第一筆大額凍結，最終鎖住約 28.4 億美元、約 94% 是穩定幣——但竊賊已先用 12% 到 26% 的折價換走約 7.86 億美元",
+            "en": "Elliptic's freeze timeline on the Binance theft: the first major freeze landed 37 minutes after funds hit the main wallet and locked roughly $2.84bn, about 94% of it stablecoins — but the thieves had already swapped roughly $786m out at 12% to 26% below market"
+          },
+          "summary": {
+            "zh": "10/29 Binance 遭竊，Elliptic 計為 63.6 億至 64.3 億美元，TRM 與 Chainalysis 歸因北韓 TraderTraitor。Elliptic 獨立核實約 28.4 億美元遭凍結或查扣（Binance 自己報約 30 億，兩個數字高度重疊、不可相加），其中約 94% 是穩定幣：Tether 約 15.67 億至 17.6 億美元 USDT、Circle 約 8.23 億美元 USDC。關鍵在於跑掉的那一半：約 7.86 億美元穩定幣在凍結生效前被換成 ETH 與 TRX，其中光是 4.34 億美元 USDT 就透過去中心化交易所與造市商換成 160,451 顆 ETH，成交折價據報達 12% 到 26%；另有約 6,000 萬美元 USDT 在 Aave 質押借出約 19,762 顆 ETH——質押品事後被凍結，也無法回溯撤銷已放出的貸款。Elliptic 10/30 估竊賊手上仍有約 33.3 億美元是發行商碰不到的 ETH 與 BTC，TRM 的估值較低，約 24 億美元。",
+            "en": "The 10/29 Binance theft is counted by Elliptic at $6.36bn-$6.43bn and attributed by TRM and Chainalysis to North Korea's TraderTraitor. Elliptic independently verified roughly $2.84bn frozen or seized (Binance's own figure of about $3bn overlaps heavily and cannot be added), about 94% of it stablecoins: roughly $1.567bn-$1.76bn in USDT from Tether and about $823m in USDC from Circle. The important half is what got away. Roughly $786m in stablecoins was converted into ETH and TRX before freezes bit; $434m of USDT alone went through decentralised exchanges and market makers into 160,451 ETH at reported discounts of 12% to 26%. A further $60m or so of USDT was pledged on Aave to borrow about 19,762 ETH — freezing the collateral afterwards cannot unwind a loan already drawn. Elliptic put the thieves' remaining out-of-reach holdings at about $3.33bn in ETH and BTC as of 10/30; TRM's estimate is lower, around $2.4bn."
+          },
+          "implication": {
+            "zh": "那個 12% 到 26% 的折價，是本站目前握有最乾淨的一個數字：它是市場對「脫離凍結層」這件事的即時報價。跟任何人談穩定幣治理時，這個數字比任何法律論證都好用——它同時證明兩件事：凍結能力是真的（否則沒有人願意付這個價），而且它有價（所以一定會有人把生意建在繞過它上面）。你可以據此把「穩定幣可不可凍結」這個是非題，換成一個可量測的問題：繞過它現在報價多少。",
+            "en": "That 12%-26% discount is the cleanest number in this whole file: it is the market's live quote on exiting the freeze layer. In any conversation about stablecoin governance it does more work than a legal argument, because it proves two things at once — the freeze capability is real (nobody pays that spread otherwise) and it has a price (so somebody will build a business on routing around it). It lets you convert a yes/no question about whether stablecoins can be frozen into a measurable one: what does evasion currently cost?"
+          },
+          "counterpoint": {
+            "zh": "反過來讀同樣成立：37 分鐘聽起來很快，但在那 37 分鐘裡跑掉的 7.86 億，正好是竊賊真正需要搬走的那一部分；發行商鎖住的，可能主要是本來就來不及處理、因此也跑不掉的餘額。若是這樣，這層能力的實際效果接近事後記帳，而不是攔截，整份報告的力道要打折。",
+            "en": "The reverse reading holds just as well: 37 minutes sounds fast, but the $786m that escaped inside those 37 minutes is precisely the portion the thieves actually needed to move. What the issuers locked may be mostly the residue that was never going anywhere. If so, this capability is closer to post-hoc bookkeeping than interception, and the whole report should be discounted accordingly."
+          },
+          "source": "Elliptic、TRM Labs（經 FinanceFeeds、Forbes、ComplyAdvantage 轉述）",
+          "url": "https://financefeeds.com/binance-hackers-still-control-3-33-billion-race-to-convert-stolen-stablecoins/",
+          "terms": [
+            "Elliptic",
+            "USDT",
+            "TRON",
+            "Aave",
+            "TraderTraitor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "凍結先於列名已經是模式而非個案：Tether 2026 年 4 月先凍結約 3.442 億美元伊朗央行歸屬錢包，OFAC 到 7/14 才把四個 TRON 地址加入該項指定",
+            "en": "Freeze-before-designation is now a pattern, not an exception: Tether froze about $344.2m in wallets attributed to Iran's central bank in April 2026, and OFAC only added four TRON addresses to that designation on 7/14"
+          },
+          "summary": {
+            "zh": "依 Scorechain 與 Chainalysis 的記錄，Tether 於 2026 年 4 月凍結約 3.442 億美元、歸屬於伊朗中央銀行的兩個錢包；OFAC 到 7/14 至 7/15 才更新伊朗央行指定、加入四個 TRON 地址，當下約 1.31 億美元餘額被發行商立即凍結。Chainalysis 稱伊朗相關累計凍結接近 4.75 億美元。同一模式重複出現：7/1 OFAC 一項與 ISIS-K 有關的更新之後，Tether 凍結 131 個 TRON 地址。值得注意的是，這整條執行鏈目前的法律地基並非強制——依參議院常設調查小組（Blumenthal 辦公室）的質詢材料，Tether 自述其遵守 OFAC 制裁屬「自願」性質，因為該公司註冊於美國境外。",
+            "en": "Per Scorechain and Chainalysis, Tether froze roughly $344.2m across two wallets attributed to the Central Bank of Iran in April 2026. OFAC updated the CBI designation only on 7/14-15, adding four TRON addresses, at which point a further $131m was frozen immediately by the issuer. Chainalysis puts cumulative Iran-linked freezes near $475m. The pattern repeats: after a 7/1 OFAC update tied to ISIS-K, Tether froze USDT across 131 TRON addresses. What matters is the legal footing underneath: material from the Senate Permanent Subcommittee on Investigations records Tether describing its OFAC compliance as voluntary, since the company is incorporated outside the United States."
+          },
+          "implication": {
+            "zh": "這條把「發行商先行、授權後補」從單一事件升級為模式，而且點出一件談判桌上很有用的事：目前這層最大的執行力，法律地基是一家非美國受監管發行商的自願姿態。1/18 之後這件事會改變，但只對持照發行商改變——離岸的 USDT 不在其中。所以當有人說「美國已經控制了穩定幣」時，正確的回答是：美國控制了想進美國市場的那些，離岸那塊靠的是自願。",
+            "en": "This upgrades freeze-first-authority-later from an incident to a pattern, and it surfaces something useful at a negotiating table: the largest enforcement capacity in this layer currently rests on the voluntary posture of an issuer no US regulator supervises. That changes on 1/18 — but only for licensed issuers, and offshore USDT is not among them. So when someone says the US already controls stablecoins, the accurate answer is that it controls the ones that want US market access; the offshore block runs on goodwill."
+          },
+          "source": "Chainalysis、Scorechain、參議員 Blumenthal 辦公室質詢材料（經搜尋轉述）",
+          "url": "https://www.chainalysis.com/blog/ofac-sanctions-iran-central-bank-crypto-wallets-freezing-131m-in-stablecoins/",
+          "terms": [
+            "OFAC",
+            "Tether",
+            "USDT",
+            "TRON",
+            "Chainalysis"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "EBA 12/1 報告：在有公開市值資料的 MiCA 合規代幣裡，USDC 佔 95.03%、USDG 佔 3.77%，所有歐元代幣合計約 1%，且約三分之二持照穩定幣幾乎沒有交易量",
+            "en": "The EBA's 12/1 report: among MiCA-compliant tokens with public market-cap data, USDC holds 95.03% and USDG 3.77%, all euro tokens together about 1%, and roughly two-thirds of licensed stablecoins show little or no activity"
+          },
+          "summary": {
+            "zh": "歐洲銀行管理局 12/1 發布的報告（經 CoinDesk 轉述）顯示，歐盟依 MiCA 建立的合規代幣池高度集中於美元代幣：USDC 佔 95.03%、USDG 佔 3.77%，歐元計價代幣全部加起來約 1%；同時約三分之二的 MiCA 持照穩定幣幾乎沒有市場活動。背景是 MiCA 生效後 USDT 退出歐洲交易所，反而把 USDC 推上主導位置。其他來源的歐元穩定幣規模估計差距甚大，從全球穩定幣市值的 0.18% 到 0.22% 不等，但方向一致。歐洲的政策反應目前停在銀行主導的發行聯盟與法國財長 4 月的公開呼籲，尚未出現改變分布的工具。",
+            "en": "The European Banking Authority's 12/1 report, as relayed by CoinDesk, shows the EU's MiCA-compliant token pool overwhelmingly concentrated in dollar tokens: USDC at 95.03%, USDG at 3.77%, all euro-denominated tokens together around 1%, with roughly two-thirds of MiCA-licensed stablecoins showing little or no market activity. The backdrop is that USDT's exit from European exchanges after MiCA took effect handed USDC the dominant position. Other estimates of euro stablecoin scale vary widely — from 0.18% to 0.22% of global stablecoin market cap — but point the same way. Europe's policy response so far amounts to bank-led issuance consortia and a public call from France's finance minister in April; no instrument yet exists that would change the distribution."
+          },
+          "implication": {
+            "zh": "歐盟在俄國資產那一題卡在「資產躺在誰的資產負債表上」（11/30週報），在代幣這一題卡的是同一個問題的鏡像：自家合規池裡 95% 由一家美國公司發行。這給你一個對歐洲官員特別有效的問法——不是問他們打算怎麼監管穩定幣，而是問：如果明天需要凍結一個歐盟認定、但華府不認定的對象，你們按哪一個鍵？多數人答不出來，而那個答不出來本身就是結論。",
+            "en": "On Russian assets the EU is stuck on whose balance sheet holds them (see the 11/30週報); on tokens it is stuck on the mirror image, with 95% of its own compliant pool issued by one American company. This gives you a question that lands with European officials: not how they intend to regulate stablecoins, but which button they press if tomorrow they need to freeze a target the EU has designated and Washington has not. Most cannot answer, and the inability to answer is itself the finding."
+          },
+          "counterpoint": {
+            "zh": "把「發行人是美國公司」等同「歐盟管不到」可能是錯的。Circle 在歐盟持有 MiCA 牌照、受歐盟主管機關監理，理論上歐盟機關可以直接對它下命令。若這條成立，歐洲缺的不是管轄權，而是第一個敢用的政治意願——那是完全不同的問題，解法也完全不同。",
+            "en": "Equating an American issuer with European powerlessness may simply be wrong. Circle is MiCA-licensed and supervised inside the EU, so EU authorities could in principle direct it. If that holds, what Europe lacks is not jurisdiction but the political will to be the first to use it — a different problem with a different remedy."
+          },
+          "source": "歐洲銀行管理局（EBA）2026/12/1 報告，經 CoinDesk 轉述",
+          "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+          "terms": [
+            "EBA",
+            "MiCA",
+            "USDC",
+            "USDT",
+            "Circle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "GENIUS Act 第 4 條把「技術上能凍結自家代幣」寫成發照前提，生效日 1/18——但條文要求的是能力，不是發行商自行判斷並主動凍結",
+            "en": "Section 4 of the GENIUS Act makes technical freeze capability a licensing precondition, effective 1/18 — but what the statute compels is capability, not issuer discretion"
+          },
+          "summary": {
+            "zh": "依國會研究處報告 R49351 與多家事務所的整理，GENIUS Act 第 4 條(a)(6)(B) 規定：許可支付穩定幣發行商唯有在技術上有能力配合合法命令時，才得發行支付穩定幣；而「合法命令」的法定定義是須經司法審查、且要求發行商就自家代幣執行查封、凍結、銷毀或封鎖移轉的命令。該能力須持續存在，不只是發行當下具備。生效日為 1/18：法條規定於「立法後 18 個月」與「主管機關發布最終規則後 120 天」兩者較早者生效，而 2026/7/18 的規則制定期限屆至時並無最終規則發布，因此由前者決定。FinCEN 與 OFAC 2026 年 4 月的聯名規則草案另把封鎖、凍結、拒絕的能力延伸到次級市場——但僅限法令或法院命令指示時，發行商無須自行監控次級市場。財政部另提議美國交易所得依合理盡職調查，採信境外發行商對其凍結能力的陳述；截至 11 月，聯邦公報查無任何國家的對等性認定公告。",
+            "en": "Per Congressional Research Service report R49351 and multiple law-firm summaries, GENIUS Act Section 4(a)(6)(B) permits a licensed issuer to issue payment stablecoins only if it is technically capable of complying with lawful orders, with a lawful order statutorily defined as one subject to judicial review requiring the issuer to seize, freeze, burn or block transfers of its own tokens. The capability must exist on an ongoing basis, not merely at issuance. The effective date is 1/18: the Act takes effect on the earlier of 18 months after enactment or 120 days after final implementing rules, and since the 7/18/2026 rulemaking deadline passed with no final rules, the former controls. A joint FinCEN/OFAC proposed rule from April 2026 extends block, freeze and reject capability to secondary markets, but only where directed by law or court order; issuers are not required to monitor secondary transfers. Treasury has separately proposed that US exchanges may rely on a foreign issuer's representation of lawful-order capability subject to reasonable diligence. As of November, no comparability determination for any country appears in the Federal Register."
+          },
+          "implication": {
+            "zh": "這是整件事的法律樞紐，也是你跟外國官員對談時最該講清楚的一句：美國並沒有要求「穩定幣隨時可被美國凍結」，它要求的是「發行商必須有能力執行經司法審查的命令」。這兩句話在談判桌上差很多——前者是主權讓渡，後者是技術前提，而真正的爭點落在中間那塊沒人管的地帶：命令由誰發、要附什麼文件、拒絕執行的後果是什麼。",
+            "en": "This is the legal hinge, and the sentence worth getting right in front of foreign officials: the US has not mandated that stablecoins be freezable by the US at will. It has mandated that issuers be capable of executing orders that have passed judicial review. Those are very different propositions at a negotiating table — one is a cession of sovereignty, the other a technical precondition — and the live dispute sits in the ungoverned space between them: who issues the order, what paperwork it carries, and what happens to an issuer who refuses."
+          },
+          "counterpoint": {
+            "zh": "條文只要求能力，沒有要求發行商自行判斷並主動凍結。Circle 的公開立場正是「沒有法院命令或執法機關正式要求就不凍」，而 Tether 的實務是數小時內自行動手。所以 1/18 之後被強制的是能力、不是行為，把 GENIUS 講成「美國可以隨時凍結任何人的穩定幣」是誤讀；真正決定行為的，仍是各家發行商自己的政策。",
+            "en": "The statute compels capability, not volition. Circle's stated policy is not to freeze absent a court order or formal law-enforcement request, while Tether's practice is to act within hours. So what 1/18 makes mandatory is the capability, not the conduct — reading GENIUS as 'the US can freeze anyone's stablecoin at any time' is wrong. Behaviour still turns on each issuer's own policy."
+          },
+          "source": "Congressional Research Service R49351；FinCEN／OFAC 2026 年 4 月聯名規則草案；財政部 2026/8/18 提案（均經搜尋轉述）",
+          "url": "https://www.congress.gov/crs-product/R49351",
+          "terms": [
+            "GENIUS Act",
+            "Lawful Order",
+            "PPSI",
+            "FinCEN",
+            "Circle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "unverified",
+          "title": {
+            "zh": "對手的反應函數不是隱私幣，是自己的凍結層：Chainalysis 稱穩定幣已佔非法交易量 84%、制裁相關活動年增 694%，而盧布掛鉤的 A7A5 生命週期處理額逾千億美元——但它的死穴全在鏈下",
+            "en": "The adversary's reaction function is not privacy coins, it is his own freeze layer: Chainalysis puts stablecoins at 84% of illicit transaction volume and sanctions-related activity up 694% year on year, while the rouble-pegged A7A5 has processed over $100bn — but every one of its weak points is off-chain"
+          },
+          "summary": {
+            "zh": "Chainalysis 2026 年報告稱 2025 年非法地址收到至少 1,540 億美元（TRM 獨立估為 1,580 億），穩定幣佔全部非法交易量約 84%，制裁相關活動年增 694%。換句話說，可凍結的軌道並沒有被放棄——因為結算需要價格穩定與深度，隱私幣提供不了。真正的替代路徑是換一個鑰匙持有人：由吉爾吉斯發行、儲備存放於已遭制裁的 Promsvyazbank、與 Grinex 交易所深度綁定的盧布穩定幣 A7A5，生命週期處理額依不同來源為 1,000 億至 1,100 億美元。但它同時示範了這條路的上限：美英歐先後將 A7A5、Grinex 及關聯實體列名，Grinex 2026 年 4 月發生營運中斷與安全事件，A7A5 日均量據 Elliptic 估已較 2025 年 7 月高點下跌約 96%，約 4.7 億美元供給量高度集中於少數錢包。本條數字來源彼此衝突（生命週期量能 1,000 億對 1,100 億、日均量 2,430 萬對發行方自稱 2.05 億），故標為 unverified。",
+            "en": "Chainalysis's 2026 report puts illicit inflows at a minimum of $154bn for 2025 (TRM independently estimates $158bn), stablecoins at roughly 84% of all illicit transaction volume, and sanctions-related activity up 694% year on year. In other words, the freezable rails have not been abandoned, because settlement needs price stability and depth that privacy coins cannot supply. The real alternative is to change who holds the key: A7A5, a rouble-pegged token issued from Kyrgyzstan, reserved at the already-sanctioned Promsvyazbank and tightly bound to the Grinex exchange, has processed $100bn-$110bn over its lifetime depending on the source. It also demonstrates the ceiling on that route. The US, UK and EU designated A7A5, Grinex and associated entities; Grinex suffered an outage and security incident in April 2026; Elliptic estimates A7A5's daily volume has fallen roughly 96% from its July 2025 peak, with about $470m of supply concentrated in a handful of wallets. The figures here conflict across sources — $100bn versus $110bn lifetime, $24.3m daily versus the issuer's own claim of $205m — hence unverified."
+          },
+          "implication": {
+            "zh": "這是整份報告最該被複述的一句：制裁競爭的終局不是「一個無法凍結的世界」，是多個互不承認的凍結層。對手不想要沒有鑰匙，他想要自己的鑰匙。這句話一旦成立，很多政策討論的方向要改——盯「加密貨幣會不會失控」是盯錯了，該盯的是「有幾把鑰匙、各在誰手上、彼此承不承認對方的命令」。對你的投資判斷也一樣：穩定幣發行商的真正護城河不是準備金，是它的鑰匙被幾個司法管轄權承認。",
+            "en": "This is the line worth repeating: the end state of sanctions competition is not a world that cannot be frozen, it is several mutually unrecognised freeze layers. The adversary does not want there to be no key; he wants his own. Once that holds, a lot of policy discussion is pointed the wrong way — watching whether crypto 'gets out of control' is the wrong watch; the thing to watch is how many keys exist, who holds each, and whether they honour each other's orders. The same applies to investment judgment: a stablecoin issuer's real moat is not its reserves, it is how many jurisdictions recognise its key."
+          },
+          "counterpoint": {
+            "zh": "A7A5 正在萎縮，一個失敗中的案例撐不起一個終局判斷。反面讀法同樣成立：離岸主權掛鉤穩定幣會一再被打下來——而且打下來的方式全是傳統的，制裁它的儲備銀行、它的交易所、它的發行管轄——資金最後還是回到美元代幣，那正是華府想要的結果。若是這樣，我講的「多個凍結層」只是一個過渡期現象，不是終局。",
+            "en": "A7A5 is shrinking, and one failing case cannot carry an end-state judgment. The opposite reading holds equally: offshore sovereign-pegged tokens get knocked down again and again — and entirely by conventional means, by sanctioning the reserve bank, the exchange and the issuing jurisdiction — with the money returning to dollar tokens, which is exactly Washington's preferred outcome. If so, 'several freeze layers' is a transitional phenomenon, not an end state."
+          },
+          "source": "Chainalysis 2026 Crypto Crime Report；Elliptic、CertiK（經搜尋轉述，數字互相衝突）",
+          "url": "https://www.chainalysis.com/blog/2026-crypto-crime-report-introduction/",
+          "terms": [
+            "A7A5",
+            "Grinex",
+            "Chainalysis",
+            "Elliptic",
+            "DPRK"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "四個並列事實標出同一個空白：發行商該不該有這把鑰匙已被 GENIUS 回答，但「這把鑰匙被使用時該附什麼文件」全世界都還沒有答案",
+            "en": "Four parallel facts mark the same blank: GENIUS answered whether issuers should hold the key, but nobody anywhere has answered what paperwork using it requires"
+          },
+          "summary": {
+            "zh": "第一，Circle 執行長 4/13 公開表示，公司不應在漏洞事件中自行裁量凍結，而應依執法機關請求或法院命令行動；Tether 的實務則是數小時內自行動手。第二，Tether 於 9/2 在紐約聯邦法院被訴，原告主張一筆 4,240 萬美元 USDT 凍結係基於美國執法人員的非正式請求，正式令狀遲至 2/19 才核發；Tether 稱該訴訟毫無根據。第三，Binance 到 11/19 才表示法院核發全球凍結令，而發行商在 10/29 當天就已動手。第四，12/1 BitGo 與 World Liberty Financial 以管理員權限把約 2,782 萬美元 USD1 從竊賊錢包移至 Binance 回收地址，查核範圍內雙方均未公開說明法律授權依據。另一條同向證據是律師界的提醒：凍結本身不決定資產歸屬，返還仍須確立所有權與法律基礎。",
+            "en": "First, Circle's CEO said on 4/13 that the company should not exercise freeze discretion during an exploit but should act on law-enforcement requests or court orders; Tether's practice is to act within hours. Second, Tether was sued in federal court in New York on 9/2, with the plaintiff alleging a $42.4m USDT freeze was executed on an informal request from a US law-enforcement agent, with no warrant until 2/19; Tether calls the suit baseless. Third, Binance said only on 11/19 that a court had granted a worldwide freezing order, while issuers had acted on 10/29. Fourth, on 12/1 BitGo and World Liberty Financial used administrator privileges to move roughly $27.82m of USD1 from a thieves' wallet to a Binance recovery address, and neither has publicly disclosed the legal authorisation. Running alongside is the lawyers' reminder that a freeze does not determine entitlement: returning the assets still requires establishing ownership and a legal basis."
+          },
+          "implication": {
+            "zh": "跟各國官員談這題時最有效的一個問句：你們要監管的是「發行商該不該有這把鑰匙」，還是「這把鑰匙被使用時該附上什麼文件」？第一個問題已經被 GENIUS 回答了——必須有；第二個問題全世界都還沒有答案，而那才是會出事的地方。順著問下去還有一個更尖的：如果一家發行商拒絕執行你們國家的命令，你們的下一步是什麼？目前沒有任何一國有現成答案。",
+            "en": "The question that works with officials: are you regulating whether the issuer should hold this key, or what paperwork must accompany its use? The first was answered by GENIUS — they must hold it. The second is unanswered everywhere, and that is where this breaks. There is a sharper follow-up: if an issuer refuses to execute your country's order, what is your next step? No government currently has an answer ready."
+          },
+          "counterpoint": {
+            "zh": "這些案例也可以讀成制度正在正常長出來：緊急凍結先行、司法審查隨後，與傳統銀行的可疑交易暫停、事後補審在結構上並無二致，而且銀行那套跑了幾十年也沒崩。若這個讀法對，我把它講成「正當性缺口」就過度戲劇化了，真正的差別只是速度與可見度——鏈上每一次凍結都看得見，銀行那邊看不見。",
+            "en": "These cases can equally be read as an institution growing in normally: emergency freeze first, judicial review after, structurally no different from a bank suspending a suspicious transaction and documenting it later — a model that has run for decades without collapsing. If that reading is right, calling this a legitimacy gap is overdramatic, and the real difference is only speed and visibility: every on-chain freeze is observable, while the bank equivalent is not."
+          },
+          "source": "CoinDesk 2026/4/13、2026/9/2、2026/10/30 報導；Binance 11/19 聲明（經轉述）",
+          "url": "https://www.coindesk.com/business/2026/09/02/tether-sued-over-usd42-4-million-usdt-freeze-allegedly-made-months-before-u-s-warrant",
+          "terms": [
+            "Circle",
+            "Tether",
+            "USD1",
+            "World Liberty Financial",
+            "BitGo"
+          ]
+        }
+      ]
+    }
+  ],
+  "narrative": {
+    "zh": "**上期推演校準**\n\n11/30週報留下一個主判斷與五條指標，距今只有七天，沒有一條到期。所以本期先處理一件比「對不對」更該先講的事：我對 12/17 這個日期的把握，不如上期寫得那麼足。本期用同樣工具重查，只回得出 2025 年底那場峰會的材料，查核範圍內找不到任何可獨立確認 2026 年 12/17 歐洲理事會議程的頁面；上期把它寫成確定的檢驗點，是過度自信，應降級為「待確認的排程」。主判斷（450 億歐元會過、賠款貸款不會）本期無新證據可移動，維持未定。指標五（6/30 前是否出現公開把託管拓樸當成政策變數的文件）則出現我沒預期的轉折：被公開當成政策變數的不是 CSD 託管拓樸，是代幣發行商的管理員權限——EBA 12/1 的報告就是那份文件的代幣層版本，比我設的窗口早了半年，但落在另一個樓層。我上期可能把問題鎖錯了層。另外，12/6報告的 nexus 把 WLF 的 USD1 管理員金鑰寫成 Trump 家族關聯企業的操作槓桿，隱含假設是那屬於特例；本期直接推翻這個假設：那不是特例，GENIUS Act 從 1/18 起要求每一家持照發行商都具備同一種能力。老帳一筆：FY2027 NDAA 條號連續第三期未核實。\n\n**問題是什麼**\n\n10/29 Binance 遭竊約 63 億美元之後，有一組數字被反覆引用卻很少被追問：遭凍結的約 28.4 億美元裡，約 94% 是穩定幣；而到 12/1 為止，真正回到 Binance 手上的只有 2,782 萬美元。同一批人、同一條鏈、同一個時間窗口，凍結與返還差了兩個數量級。這不是執行不力，而是這兩件事不在同一個制度裡：凍結只需要發行商呼叫一個函式，返還需要一個法院認定這筆錢是誰的。過去一年真正在成形的，不是「加密貨幣被納管」這種籠統敘事，而是一個新的制裁執行層——它座落在穩定幣發行商的管理員金鑰上，速度比任何司法程序快三個數量級，授權依據卻經常是事後補的。\n\n**機制怎麼運作**\n\n制裁執行一向有三個環節：認定對象、把命令送到執行方、讓資產真的動不了。在銀行體系裡三環綁在一起，每一環都要一個司法管轄權，速度以天或週計。代幣層把第三環拆了出來，塞進合約裡的一個函式：封鎖、銷毀、重新指派。執行從此只是一筆交易，成本接近零。但前兩環沒跟著搬，仍留在法院與 OFAC 手上。於是出現結構性錯位：執行能力遠快於授權程序，實務上就成了發行商先動手、法律依據後補。第二，凍結不是沒收。凍結只把代幣釘在原地，歸屬仍須另走程序，所以 28.4 億對 2,782 萬的落差是這層權力的設計上限，不是意外。第三，這層權力的分布不由鏈決定，由發照與司法管轄決定：GENIUS Act 把「技術上能配合合法命令凍結、銷毀、封鎖自家代幣」寫成發照前提，誰要在美國市場流通，誰就得把這把鑰匙交出來。第四，也是最少被討論的一條——對手的反應函數。理論上他該逃到不可凍結的資產，實務上逃不掉，因為結算需要穩定幣的價格穩定與深度。所以他的最適解不是隱私幣，是換一個鑰匙持有人：自己發一個主權掛鉤穩定幣。\n\n**證據**\n\n三組數字把這條鏈釘住。第一，速度與上限：Elliptic 的時序顯示第一筆大額凍結在資金進入主錢包後 37 分鐘按下，最終鎖住約 28.4 億美元、其中約 94% 是穩定幣；但竊賊已先以 12% 到 26% 的折價換走約 7.86 億美元到 ETH 與 TRX，另有約 6,000 萬美元 USDT 在 Aave 質押借出約 19,762 顆 ETH——凍結無法回溯撤銷一筆已放出的貸款。那個折價就是市場對「脫離凍結層」的即時報價。第二，授權順序：Tether 在 2026 年 4 月凍結約 3.442 億美元伊朗央行歸屬錢包，OFAC 到 7/14 才把四個 TRON 地址列入該項指定、當下約 1.31 億美元被發行商立即凍結；Binance 案則是發行商 10/29 當天動手、法院 11/19 才核發全球凍結令。第三，分布：EBA 12/1 報告顯示，在有公開市值資料的 MiCA 合規代幣裡，USDC 佔 95.03%、USDG 佔 3.77%，所有歐元代幣合計約 1%，且約三分之二的持照穩定幣幾乎沒有交易量。\n\n**各方自己怎麼說**\n\n華盛頓的官方敘事是「把美元做成全球支付基礎設施」，但條文裡最硬的是第 4 條那句技術能力要求；財政部真正在意的是境外發行商的對等性認定——截至 11 月，查核範圍內沒有任何國家取得認定公告，USDT 這塊缺口還開著。布魯塞爾的敘事是消費者保護與市場誠信，但 EBA 自己的數字說的是另一件事：歐洲最在意的不是凍結權被濫用，是這把鑰匙根本不在歐洲手上——這正是 11/30週報裡 Euroclear 問題在代幣層的鏡像。北京的敘事是風險防控：PBOC 等八部門 2 月通知禁止未經批准的人民幣掛鉤穩定幣境內外發行，香港 HKMA 4/10 從 36 家申請者中只發兩張牌照、全為港元；北京最在意的是不讓任何私人發行商握有能凍結人民幣的鑰匙，它的解法是把鑰匙留在央行。莫斯科不談理論，用做法說話：A7A5、Grinex、RUBx，敘事是「西方把金融武器化，我們要自己的清算」。台北則把問題收斂成發行資格：金管會 11 月預告的子法把穩定幣發行限於銀行、金控或銀行轉投資公司，非銀行發行人實收資本須達新台幣 3 億元，意見徵詢 12/16 截止——等於先把鑰匙放進金管會看得見的櫃子裡。彼此最在意對方哪一點：華盛頓在意離岸發行商會不會成為缺口；布魯塞爾在意自家合規池被美元代幣佔滿；北京在意私人金鑰治理；莫斯科在意自己那把鑰匙的儲備銀行與交易所節點撐不撐得住；台北在意境外穩定幣進來時，誰有權審查它的凍結配合義務。\n\n**未來 3–6 個月的推演與觀察指標**\n\n主判斷：制裁競爭的終局不是「一個無法凍結的世界」，是多個互不承認的凍結層；對手要的不是沒有鑰匙，是自己的鑰匙。一、1/18：GENIUS Act 生效。看兩件事——是否有任何境外發行商取得對等性認定，以及生效後是否首度出現持照發行商拒絕執行某國命令的案例。二、12/16：台灣子法意見徵詢截止。看定稿裡對境外穩定幣的審查是否寫入凍結能力與合法命令配合義務；若有，台灣就正式接上這條執行鏈。三、3/31 前：Binance 案從 28.4 億凍結中實際返還的比例是否突破一成。若長期卡在 1% 上下，代表這層權力只有封存、沒有返還，我整個「執行層」講法要降一級。四、3/31 前：Tether 是否再出現一次「先凍結、後列名」，以及 USDT 本身的 GENIUS 路徑是否明朗。五、6/30 前：是否出現第二個規模逾百億美元的非美元、非歐元主權掛鉤穩定幣。這是終局判斷的唯一硬指標。六、6/30 前：是否有法院對「發行商在無令狀下凍結」作出實質裁決。\n\n**我可能錯在哪**\n\n第一也最重：本期所有數字都是搜尋引擎轉述。congress.gov 等直連全部 DNS 解析失敗，連續第十期，Elliptic、Chainalysis、EBA、Tether 的原始頁面我一頁都沒親眼讀到；Tether 在 Binance 案的凍結額在不同來源間就有 15.67 億、16 億、17.6 億三種說法，請全部當待查核。第二，我把 37 分鐘當成這層權力的速度證據，但那只是對主錢包的第一筆凍結，而且 7.86 億在那之前已經換走。若正確讀法是「發行商每次都慢一步、只鎖住本來就跑不掉的餘額」，這層能力就比較接近事後記帳而非攔截。第三，「對手會去建自己的凍結層」目前只有 A7A5 一個案例，而它正在萎縮；反面讀法同樣成立——離岸主權穩定幣會一再被打下來，資金最後還是回到美元代幣，那正是華府要的結果。第四，我用 EBA 的 95% 推論「歐洲沒有鑰匙」，但 Circle 在歐盟持有 MiCA 牌照、受歐盟機關監理，理論上歐盟可以對它下命令；若此，我是把發行地與可管轄性混為一談。第五，我沒處理一個可能更重要的層：交易所與託管商本身也握有凍結能力且規模更大，若真正的執行層是交易所而非發行商，這份報告的主角就選錯了。第六，WLF 那筆 2,782 萬的法律依據至今無人公開說明，我把它當成「權限先行、授權後補」的例證，但也完全可能存在一份我沒看到的非公開命令。",
+    "en": "**Calibrating last week's forecasts**\n\nThe 11/30週報 left one core judgment and five indicators. Seven days later, none has come due, so the honest thing to report is a flaw in my own setup rather than a verdict. I am less sure of 12/17 than I wrote. Re-running the same tooling this week returned only material on the European Council of late 2025; nothing within my checking range independently confirms a 12/17 agenda for 2026. Writing it as a firm test point was overconfidence, and it should be downgraded to an unconfirmed scheduling assumption. The core judgment — that the €45bn passes and the reparations loan does not — has no new evidence either way and stays open. Indicator five took a turn I did not anticipate: the custody topology that I expected to surface as a policy variable by 6/30 has been upstaged by a different layer entirely. What has surfaced as the policy variable is the stablecoin issuer's administrator privilege, and the EBA's 12/1 report is the token-layer version of the document I was waiting for. I may have locked the question onto the wrong floor of the building. Separately, the 12/6報告 treated World Liberty Financial's USD1 admin key as a bespoke lever belonging to a politically connected firm. I am overturning that implicit assumption outright: it is not bespoke. From 1/18, the GENIUS Act requires every licensed issuer to hold the same capability.\n\n**The problem**\n\nAfter the roughly $6.3bn theft from Binance on 10/29, one pair of numbers gets quoted constantly and interrogated rarely. Of the roughly $2.84bn frozen, about 94% was stablecoins. As of 12/1, the amount actually returned to Binance was $27.8m. Same actors, same chain, same window — and two orders of magnitude between freezing and recovery. That gap is not an enforcement failure. The two acts live in different institutions: freezing takes an issuer calling a function, while returning takes a court deciding whose money it is. What has actually been built over the past year is not \"crypto getting regulated.\" It is a new sanctions execution layer sitting on issuers' administrator keys, running three orders of magnitude faster than any judicial process, and frequently operating on authority supplied after the fact.\n\n**How the mechanism works**\n\nSanctions enforcement has always had three stages: designating the target, transmitting the order to whoever can act, and making the asset genuinely immovable. In the banking system those three are welded together, each needs a jurisdiction, and the clock runs in days or weeks. The token layer pried the third stage loose and put it inside a contract function — block, burn, reassign. Execution became a single transaction at near-zero cost. The first two stages did not move; they remain with courts and OFAC. The result is a structural mismatch: execution capability vastly outruns the authorisation process, so in practice issuers act first and the legal basis arrives later. Second, a freeze is not a forfeiture. It pins tokens in place and leaves title unresolved, which is why the $2.84bn-to-$27.8m gap is a design ceiling rather than an accident. Third, the distribution of this power is set by licensing and jurisdiction, not by the chain. The GENIUS Act makes technical capability to execute lawful orders a condition of the licence, so anyone who wants circulation in the US market hands over the key. Fourth, and least discussed: the adversary's reaction function. In theory he flees to unfreezable assets. In practice he cannot, because settlement needs the price stability and depth that stablecoins provide. His optimal move is therefore not a privacy coin. It is to change who holds the key — to issue his own sovereign-pegged stablecoin.\n\n**Evidence**\n\nThree sets of numbers pin the chain down. Speed and ceiling: Elliptic's timeline puts the first major freeze 37 minutes after funds reached the main wallet, eventually locking roughly $2.84bn, about 94% of it stablecoins — but the thieves had already moved roughly $786m into ETH and TRX at discounts of 12% to 26%, and pledged about $60m of USDT on Aave to borrow roughly 19,762 ETH, a loan no subsequent freeze can unwind. That discount is the market's live quote on exiting the freeze layer. Sequence of authority: Tether froze roughly $344.2m in wallets attributed to the Central Bank of Iran in April 2026; OFAC added four TRON addresses to that designation only on 7/14, at which point a further $131m was frozen immediately by the issuer. In the Binance case the issuers acted on 10/29 and the worldwide freezing order came on 11/19. Distribution: the EBA's 12/1 report finds USDC at 95.03% and USDG at 3.77% of MiCA-compliant tokens with public market-cap data, all euro tokens together at roughly 1%, and about two-thirds of licensed stablecoins showing little or no activity.\n\n**How each side tells it**\n\nWashington's story is about making the dollar the world's payment infrastructure, but the hardest line in the statute is the technical-capability clause, and what Treasury actually cares about is the comparability determination for offshore issuers — as of November, no country has one on record, so the USDT gap stays open. Brussels talks about consumer protection and market integrity, while the EBA's own numbers say something else: Europe's worry is not that the freeze power will be abused, it is that the key is not European. That is precisely the Euroclear problem from the 11/30週報, mirrored one layer down. Beijing frames it as risk control — a February notice from the PBOC and seven other agencies bars unauthorised renminbi-pegged stablecoins onshore and offshore, and the HKMA granted only two licences out of 36 applicants on 4/10, both in Hong Kong dollars. What Beijing will not tolerate is any private issuer holding a key that can freeze renminbi; its answer is to keep the key at the central bank. Moscow argues through practice rather than doctrine: A7A5, Grinex, RUBx, under the banner that the West weaponised finance and Russia needs its own clearing. Taipei reduces the whole question to eligibility: the FSC's draft rules confine issuance to banks, financial holding companies and bank-invested firms, with a NT$300m paid-in capital floor for non-banks, and consultation closing 12/16 — in effect putting the key in a cabinet the regulator can see into. What each most fears in the other: Washington, that offshore issuers become the gap; Brussels, that its own compliant pool is filled with dollar tokens; Beijing, private key governance; Moscow, whether its reserve bank and exchange nodes can survive designation; Taipei, who gets to vet a foreign stablecoin's willingness to comply.\n\n**Three-to-six-month outlook and indicators**\n\nCore judgment: the end state of sanctions competition is not a world that cannot be frozen, it is several mutually unrecognised freeze layers. The adversary does not want no key; he wants his own. First, 1/18, when the GENIUS Act takes effect — watch whether any offshore issuer secures a comparability determination, and whether a licensed issuer refuses some government's order for the first time. Second, 12/16, when Taiwan's consultation closes — watch whether the final text writes freeze capability and lawful-order compliance into the vetting of foreign stablecoins; if it does, Taiwan is formally wired into this enforcement chain. Third, by 3/31, whether returns from the $2.84bn frozen in the Binance case break 10%; if it stays near 1%, this power only impounds and never restores, and my whole \"execution layer\" framing drops a grade. Fourth, by 3/31, whether Tether produces another freeze-before-designation case, and whether USDT's own GENIUS path clarifies. Fifth, by 6/30, whether a second non-dollar, non-euro sovereign-pegged stablecoin passes $10bn in scale — the only hard indicator for the end-state call. Sixth, by 6/30, whether any court rules substantively on an issuer freezing without a warrant.\n\n**Where I could be wrong**\n\nFirst and heaviest: every figure here is relayed through a search engine. Direct fetches failed DNS resolution for a tenth consecutive edition, and I read no primary page from Elliptic, Chainalysis, the EBA or Tether. Tether's own freeze total in the Binance case appears variously as $1.567bn, $1.6bn and $1.76bn. Treat all of it as pending verification. Second, I use 37 minutes as evidence of speed, but that was the first freeze on the main wallet, and $786m had already left before it. If the correct reading is that issuers are always one step behind and only lock what was never going anywhere, this is post-hoc bookkeeping rather than interception. Third, the claim that adversaries build their own freeze layer rests on a single case, A7A5, which is shrinking. The opposite reading holds equally: offshore sovereign tokens get knocked down repeatedly and the money returns to dollar tokens, which is exactly Washington's preferred outcome. Fourth, I infer from the EBA's 95% that Europe holds no key, but Circle is MiCA-licensed and supervised in the EU, so EU authorities could in principle order it directly; if so, I have conflated place of issuance with reach of jurisdiction. Fifth, I have not dealt with a layer that may matter more: exchanges and custodians hold freeze powers of their own, at larger scale. If the real execution layer is the exchange rather than the issuer, this report has the wrong protagonist. Sixth, nobody has publicly stated the legal basis for the $27.8m USD1 move. I read it as privilege-first, authority-later, but a non-public order I have not seen would explain it just as well."
+  }
+}

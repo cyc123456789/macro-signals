@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "terms": [
     {
       "term": "AsyncOS",
@@ -4873,6 +4873,248 @@
       },
       "category": "military",
       "first_seen": "2026-12-06"
+    },
+    {
+      "term": "GENIUS Act",
+      "zh": "美國穩定幣法（2025年通過的聯邦支付穩定幣監理法）",
+      "expansion": "Guiding and Establishing National Innovation for U.S. Stablecoins Act (P.L. 119-27)",
+      "def": {
+        "zh": "美國2025年7月通過的聯邦支付穩定幣法，建立「許可支付穩定幣發行商」發照制度，並於第4條(a)(6)(B)要求發行商必須在技術上有能力執行合法命令，凍結、銷毀或封鎖自家代幣。生效日為1/18。",
+        "en": "The US federal payment-stablecoin statute enacted in July 2025. It creates a licensing regime for permitted payment stablecoin issuers and, in Section 4(a)(6)(B), conditions issuance on the issuer being technically capable of executing lawful orders to seize, freeze, burn or block its own tokens. Takes effect 1/18."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "PPSI",
+      "zh": "許可支付穩定幣發行商",
+      "expansion": "Permitted Payment Stablecoin Issuer",
+      "def": {
+        "zh": "GENIUS Act下的發照類別。取得此資格是在美國市場合法發行支付穩定幣的前提，附帶準備金、贖回、月度查核與凍結能力等義務。",
+        "en": "The licence category created by the GENIUS Act. Holding it is the precondition for lawfully issuing payment stablecoins into the US market, and it carries reserve, redemption, monthly attestation and freeze-capability obligations."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Lawful Order",
+      "zh": "合法命令（穩定幣法定義）",
+      "expansion": "Lawful Order (as defined in the GENIUS Act)",
+      "def": {
+        "zh": "GENIUS Act對發行商須配合之命令的法定定義：須經司法審查，且內容為要求發行商就自家代幣執行查封、凍結、銷毀或封鎖移轉。關鍵在於法條要求的是「有能力執行」，不是「自行判斷並主動凍結」。",
+        "en": "The statutory definition of the orders a stablecoin issuer must be able to execute: an order subject to judicial review that requires the issuer to seize, freeze, burn or block transfers of its own tokens. The statute mandates the capability, not discretionary action by the issuer."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "FinCEN",
+      "zh": "美國金融犯罪執法網路",
+      "expansion": "Financial Crimes Enforcement Network",
+      "def": {
+        "zh": "美國財政部轄下負責反洗錢與金融情報的機關。2026年4月與OFAC聯名提出規則草案，要求穩定幣發行商維持封鎖、凍結與拒絕違規交易的技術能力。",
+        "en": "The US Treasury bureau responsible for anti-money-laundering rules and financial intelligence. In April 2026 it issued a joint proposed rule with OFAC requiring stablecoin issuers to maintain technical capabilities to block, freeze and reject prohibited transactions."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Tether",
+      "zh": "泰達公司（USDT發行商）",
+      "expansion": "Tether Limited",
+      "def": {
+        "zh": "全球最大美元穩定幣USDT的發行商，註冊於美國境外。其對OFAC名單的配合在官方說法中屬自願性質；2026年1月另推出受美國聯邦監理的USAT作為美國市場分流產品。",
+        "en": "Issuer of USDT, the largest dollar stablecoin, incorporated outside the United States. Its compliance with OFAC designations is described in its own statements as voluntary; in January 2026 it launched USAT as a separately regulated US-market product."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Circle",
+      "zh": "Circle（USDC發行商）",
+      "expansion": "Circle Internet Financial",
+      "def": {
+        "zh": "美元穩定幣USDC的發行商，為美國公司並在歐盟持有MiCA牌照。公開立場是非經法院命令或執法機關正式要求不主動凍結，與Tether的數小時內自行凍結形成對照。",
+        "en": "Issuer of the USDC dollar stablecoin; a US company that also holds a MiCA licence in the EU. Its stated policy is not to freeze absent a court order or formal law-enforcement request, in contrast to Tether's practice of freezing within hours."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "USDT",
+      "zh": "泰達幣（Tether發行的美元穩定幣）",
+      "expansion": "Tether USD (USDT)",
+      "def": {
+        "zh": "流通量最大的美元穩定幣，主要發行於TRON與Ethereum。合約內建黑名單與銷毀函式，發行商可單方面凍結或重新指派特定地址的餘額。",
+        "en": "The largest dollar stablecoin by supply, issued mainly on TRON and Ethereum. Its contract carries blacklist and burn functions that let the issuer unilaterally freeze or reassign balances at a given address."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "USDC",
+      "zh": "USD Coin（Circle發行的美元穩定幣）",
+      "expansion": "USD Coin (USDC)",
+      "def": {
+        "zh": "Circle發行的美元穩定幣，為歐盟MiCA合規代幣池中佔比最高者。依歐洲銀行管理局2026/12/1報告，佔有公開市值資料之MiCA合規代幣的95.03%。",
+        "en": "Circle's dollar stablecoin and the dominant token in the EU's MiCA-compliant pool. Per the European Banking Authority's 12/1 report it accounts for 95.03% of MiCA-compliant tokens with public market-cap data."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "USAT",
+      "zh": "USAT（Tether的美國受監理美元穩定幣）",
+      "expansion": "USA₮ (Tether's US-regulated stablecoin)",
+      "def": {
+        "zh": "Tether於2026年1月27日推出、由Anchorage Digital Bank發行的美國市場穩定幣，設計上對應GENIUS Act框架，與維持離岸發行的USDT分流。",
+        "en": "Tether's US-market stablecoin, launched 1/27/2026 and issued by Anchorage Digital Bank, designed to fit the GENIUS Act framework while USDT remains offshore."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Blacklist Function",
+      "zh": "黑名單函式（穩定幣合約中的發行商凍結權限）",
+      "expansion": "Blacklist / freeze function in a stablecoin contract",
+      "def": {
+        "zh": "主流中心化穩定幣合約內建的管理員權限，可封鎖特定地址、銷毀其餘額或將代幣重新指派給他人。它是穩定幣凍結能力的技術實體，執行一次只需一筆鏈上交易。",
+        "en": "The administrator privilege built into mainstream centralised stablecoin contracts, allowing the issuer to block an address, burn its balance or reassign tokens. It is the technical substance of the freeze power, and executing it costs one on-chain transaction."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "MiCA",
+      "zh": "歐盟加密資產市場規則",
+      "expansion": "Markets in Crypto-Assets Regulation",
+      "def": {
+        "zh": "歐盟的加密資產統一監理架構，對穩定幣發行設發照與準備金要求。其實施使USDT退出歐洲交易所，並造成合規代幣池高度集中於美元代幣。",
+        "en": "The EU's unified regulatory framework for crypto-assets, imposing licensing and reserve requirements on stablecoin issuance. Its implementation pushed USDT off European exchanges and left the compliant token pool heavily concentrated in dollar tokens."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "EBA",
+      "zh": "歐洲銀行管理局",
+      "expansion": "European Banking Authority",
+      "def": {
+        "zh": "歐盟銀行業監理機關，亦負責MiCA下部分穩定幣監理工作。2026/12/1報告指出MiCA持照穩定幣約三分之二幾乎沒有交易活動，歐元計價代幣合計僅約1%。",
+        "en": "The EU's banking regulator, which also carries part of the stablecoin supervisory mandate under MiCA. Its 12/1 report found roughly two-thirds of MiCA-licensed stablecoins show little or no activity and that euro-denominated tokens together make up about 1%."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Chainalysis",
+      "zh": "Chainalysis（區塊鏈分析公司）",
+      "expansion": "Chainalysis Inc.",
+      "def": {
+        "zh": "美國區塊鏈分析與鏈上情報公司，年度Crypto Crime Report為非法金流規模的主要公開基準。2026年報告稱穩定幣佔非法交易量約84%。",
+        "en": "A US blockchain analytics firm whose annual Crypto Crime Report is the main public benchmark for illicit flow volumes. Its 2026 edition puts stablecoins at roughly 84% of all illicit transaction volume."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Elliptic",
+      "zh": "Elliptic（區塊鏈分析公司）",
+      "expansion": "Elliptic Enterprises",
+      "def": {
+        "zh": "英國區塊鏈分析公司。在2026年Binance竊案中獨立核實約28.4億美元遭凍結或查扣，並追蹤竊賊在凍結生效前換出的資產。",
+        "en": "A UK blockchain analytics firm. In the 2026 Binance theft it independently verified roughly $2.84B as frozen or seized and tracked the assets the thieves converted before freezes took effect."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "TRON",
+      "zh": "波場（TRON區塊鏈）",
+      "expansion": "TRON blockchain",
+      "def": {
+        "zh": "以低手續費穩定幣轉帳為主要用途的公有鏈，USDT流通的主要網路之一，也是制裁與執法凍結行動最集中的鏈。",
+        "en": "A public blockchain used mainly for low-fee stablecoin transfers, one of the principal networks for USDT circulation and the chain where sanctions-driven freezes are most concentrated."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Aave",
+      "zh": "Aave（去中心化借貸協定）",
+      "expansion": "Aave lending protocol",
+      "def": {
+        "zh": "以智能合約運作的加密資產借貸協定。可用穩定幣質押借出原生資產，使被凍結的質押品無法回溯撤銷已放出的貸款，成為規避凍結的路徑之一。",
+        "en": "A smart-contract lending protocol for crypto assets. Because stablecoins can be pledged as collateral to borrow native assets, freezing the collateral afterwards cannot unwind the loan, which makes it one route around the freeze layer."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "A7A5",
+      "zh": "A7A5（盧布掛鉤穩定幣）",
+      "expansion": "A7A5 rouble-pegged stablecoin",
+      "def": {
+        "zh": "由吉爾吉斯發行、儲備存放於受制裁俄國銀行的盧布掛鉤穩定幣，被視為俄方自建結算層的嘗試。生命週期處理額據報逾千億美元，但遭美英歐制裁後交易量大幅萎縮。",
+        "en": "A rouble-pegged stablecoin issued from Kyrgyzstan with reserves at a sanctioned Russian bank, widely read as Moscow's attempt to build its own settlement layer. Lifetime throughput is reported above $100B, but volumes collapsed after US, UK and EU designations."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "Grinex",
+      "zh": "Grinex（A7A5關聯加密貨幣交易所）",
+      "expansion": "Grinex exchange",
+      "def": {
+        "zh": "與A7A5高度綁定的加密貨幣交易所，被視為遭制裁的Garantex之後繼者，本身亦遭列名制裁，2026年4月發生營運中斷與安全事件。",
+        "en": "A crypto exchange tightly bound to A7A5 and widely treated as the successor to the sanctioned Garantex. It was itself designated and suffered an outage and security incident in April 2026."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "VASP",
+      "zh": "虛擬資產服務提供者",
+      "expansion": "Virtual Asset Service Provider",
+      "def": {
+        "zh": "國際反洗錢架構中對加密貨幣交易所、託管商等中介機構的統稱。台灣《虛擬資產服務法》2026年6月30日三讀通過，相關子法於11月預告、意見徵詢至12/16。",
+        "en": "The international AML term for crypto intermediaries such as exchanges and custodians. Taiwan's Virtual Asset Service Act passed its third reading on 6/30/2026, with implementing rules pre-announced in November and consultation closing 12/16."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "HKMA",
+      "zh": "香港金融管理局",
+      "expansion": "Hong Kong Monetary Authority",
+      "def": {
+        "zh": "香港的中央銀行職能機構，依《穩定幣條例》核發發行牌照。2026年4月10日自36家申請者中僅核發兩張牌照，均為港元穩定幣。",
+        "en": "Hong Kong's central banking authority, which licenses issuers under the Stablecoins Ordinance. On 4/10/2026 it granted just two licences out of 36 applicants, both for Hong Kong dollar tokens."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "PBOC",
+      "zh": "中國人民銀行",
+      "expansion": "People's Bank of China",
+      "def": {
+        "zh": "中國的中央銀行。2026年2月與其他七個部門聯名發出通知，禁止未經批准的人民幣掛鉤穩定幣在境內外發行。",
+        "en": "China's central bank. In February 2026 it issued a notice jointly with seven other agencies barring unauthorised renminbi-pegged stablecoins both onshore and offshore."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "term": "DPRK",
+      "zh": "朝鮮民主主義人民共和國（北韓）",
+      "expansion": "Democratic People's Republic of Korea",
+      "def": {
+        "zh": "北韓的正式國名。其國家支持的加密貨幣竊盜集群是穩定幣凍結機制最主要的實際測試對象。",
+        "en": "North Korea's formal name. Its state-sponsored crypto theft clusters are the principal real-world test case for the stablecoin freeze mechanism."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-07"
     }
   ]
 }

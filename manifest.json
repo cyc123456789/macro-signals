@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "reports": [
+    {
+      "file": "reports/2026-12-07-weekly.json",
+      "kind": "weekly",
+      "date": "2026-12-07",
+      "title": {
+        "zh": "凍結不再需要法院，只需要一把發行商金鑰：Binance案37分鐘鎖住28.4億美元、九週只拿回2,782萬——而歐盟自家合規代幣池裡，95%是一家美國公司發的",
+        "en": "Freezing no longer needs a court, only an issuer's admin key: $2.84bn locked 37 minutes in, $27.8m returned in nine weeks — and 95% of the EU's own compliant token pool is issued by one American company"
+      }
+    },
     {
       "file": "reports/2026-12-06-brief.json",
       "kind": "brief",
