@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5115,6 +5115,83 @@
       },
       "category": "geo",
       "first_seen": "2026-12-07"
+    },
+    {
+      "term": "React2Shell",
+      "zh": "React2Shell 未授權遠端程式碼執行漏洞",
+      "expansion": "React2Shell (CVE-2025-55182)",
+      "def": {
+        "zh": "存在於React Server Components與Next.js框架中的一項前台（pre-auth）遠端程式碼執行漏洞，CVSS評分達滿分10分，2025年12月3日揭露並提供修補方式；攻擊者無須任何身分驗證即可透過此漏洞在受害伺服器上執行任意程式碼，是2026年12月React2Keys大規模憑證竊取行動的入口漏洞。",
+        "en": "A pre-authentication remote code execution vulnerability in React Server Components and Next.js, rated a perfect CVSS 10 and disclosed with a fix on December 3, 2025; it lets an attacker execute arbitrary code on a victim server with no authentication required, and served as the entry point for the December 2026 React2Keys mass credential-theft campaign."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "term": "React2Keys",
+      "zh": "React2Keys（AI輔助大規模憑證竊取行動）",
+      "expansion": "React2Keys Campaign",
+      "def": {
+        "zh": "CloudSEK於2026年12月初揭露的一波自動化攻擊行動，鎖定尚未修補React2Shell漏洞的Node.js伺服器，由AI工具協助自動化掃描、收集、測試並排序外洩的資料庫與雲端憑證，據稱約十天內從近400家企業、逾1.9萬台主機竊得逾5萬組憑證，並在受害主機植入SSH金鑰以維持後門存取；CloudSEK強調AI協助的是攻擊後續流程的自動化，並非用來發現React2Shell漏洞本身。",
+        "en": "An automated attack campaign CloudSEK disclosed in early December 2026, targeting Node.js servers still unpatched against React2Shell; AI tooling reportedly automated the scanning, collection, testing and ranking of exposed database and cloud credentials, stealing over 50,000 credentials from more than 19,000 hosts across nearly 400 organizations in about ten days, and planting SSH keys on victim hosts for persistent backdoor access. CloudSEK stresses the AI assisted the attack's downstream automation, not the discovery of the React2Shell flaw itself."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "term": "CloudSEK",
+      "zh": "CloudSEK（資安威脅情報公司）",
+      "expansion": "CloudSEK",
+      "def": {
+        "zh": "總部位於印度的資安威脅情報公司，專長於外洩憑證監控、數位風險防護與威脅行為者活動追蹤。",
+        "en": "An India-based cybersecurity threat-intelligence firm specializing in exposed-credential monitoring, digital risk protection and threat-actor tracking."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "term": "WhiteArmor",
+      "zh": "WhiteArmor（資料勒索集團）",
+      "expansion": "WhiteArmor",
+      "def": {
+        "zh": "一個以資料竊取與勒索為主要手法的網路犯罪集團，2026年11月29日將鴻海（Foxconn／Hon Hai）列入其洩露網站，聲稱竊得企業資料並索價1,500萬美元，威脅於12/19公開外洩資料；查核範圍內尚無第三方技術報告證實其身分或手法細節。",
+        "en": "A cybercriminal group operating primarily through data theft and extortion; it listed Foxconn (Hon Hai) on its leak site on November 29, 2026, claiming to have stolen corporate data and demanding $15 million, with a threatened public release deadline of 12/19. No third-party technical report within this check's reach has yet confirmed the group's identity or methods in detail."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "term": "Nitrogen",
+      "zh": "Nitrogen（勒索軟體集團）",
+      "expansion": "Nitrogen",
+      "def": {
+        "zh": "2026年5月對鴻海（Foxconn／Hon Hai）北美廠區發動攻擊、宣稱竊得蘋果公司專案機密檔案（約8TB資料）的勒索軟體集團，與同年12月鎖定鴻海的WhiteArmor並非同一組織，查核範圍內兩者無已知關聯。",
+        "en": "A ransomware group that attacked Foxconn's (Hon Hai) North American facilities in May 2026, claiming to have stolen roughly 8TB of data including confidential Apple project files; a separate group from WhiteArmor, which targeted Foxconn again in December of the same year, with no known connection between the two within this check's reach."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "term": "MOPS",
+      "zh": "MOPS（公開資訊觀測站）",
+      "expansion": "Market Observation Post System",
+      "def": {
+        "zh": "台灣證券交易所建置的公開資訊觀測站，為台灣上市櫃公司依法須揭露重大訊息（如併購、訴訟、資安事件）的官方平台，是查核台灣上市公司重大事件最直接的一手資料來源之一。",
+        "en": "Taiwan Stock Exchange's official disclosure platform, where listed and OTC companies are legally required to publish material information (M&A, litigation, cybersecurity incidents); one of the most direct primary sources for verifying material events at Taiwan-listed firms."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "term": "E5",
+      "zh": "E5（烏克蘭安全保障協調機制）",
+      "expansion": "The E5 (France, Germany, Italy, Poland, UK)",
+      "def": {
+        "zh": "由法國、德國、義大利、波蘭、英國五國國家安全顧問組成的協調機制，與美國特使（Witkoff、Kushner）、北約、歐盟共同參與烏克蘭戰後安全保障與對俄和談立場協調；2026年12/4的視訊協調會議是本站首次記錄此一機制名稱。",
+        "en": "A coordination mechanism among the national security advisers of France, Germany, Italy, Poland and the UK, working alongside US envoys (Witkoff, Kushner), NATO and the EU on Ukraine's postwar security guarantees and coordinating positions ahead of talks with Russia; the 12/4/2026 video consultation is this site's first logged reference to the group by this name."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-08"
     }
   ]
 }

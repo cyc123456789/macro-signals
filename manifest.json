@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "reports": [
+    {
+      "file": "reports/2026-12-08-brief.json",
+      "kind": "brief",
+      "date": "2026-12-08",
+      "title": {
+        "zh": "鴻海12/2證實遭WhiteArmor二度勒索、索價1,500萬美元並揚言12/19洩露資料，距Nitrogen攻擊同一家公司僅五個月；CloudSEK揭露React2Keys行動十天內靠AI自動化從近400家企業、逾1.9萬台主機竊得逾5萬組雲端與資料庫憑證，入口是一年前就該修補的React2Shell漏洞；DoorDash 12/3坦承遭「AI工具」入侵、橫跨四國，但九週後仍說不清漏洞與工具本身；雲林縣長與斗六市長兩席驗票，雙雙溯源到同一個投開票所計票疏失；歐盟、北約、E5與烏克蘭12/4宣布對俄和談「完全對齊、完全準備好」，48小時後俄軍即發動653架無人機、51枚飛彈的數週最大規模一夜攻勢",
+        "en": "Foxconn Confirms 12/2 a Second Extortion Attempt by WhiteArmor Demanding $15m and Threatening a 12/19 Leak, Five Months After Nitrogen Hit the Same Company; CloudSEK Discloses React2Keys, an AI-Automated Operation That Steals 50,000+ Cloud and Database Credentials From Nearly 400 Organizations Across 19,000-Plus Hosts in Ten Days Through a React2Shell Flaw That Should Have Been Patched a Year Ago; DoorDash Admits 12/3 to an \"AI Tools\" Intrusion Across Four Countries but Still Can't Specify the Flaw Nine Weeks On; Recounts in Both the Yunlin Magistrate and Dounliu Mayor Races Trace Back to the Same Polling Station's Counting Failure; and the EU, NATO, the E5 and Ukraine Declare Themselves 12/4 \"Fully Aligned and Fully Prepared\" for Talks With Russia, 48 Hours Before Russia Launches Its Heaviest Overnight Strike in Weeks — 653 Drones, 51 Missiles"
+      }
+    },
     {
       "file": "reports/2026-12-07-weekly.json",
       "kind": "weekly",
