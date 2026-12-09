@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5192,6 +5192,39 @@
       },
       "category": "geo",
       "first_seen": "2026-12-08"
+    },
+    {
+      "term": "ONCD",
+      "zh": "國家網路總監辦公室",
+      "expansion": "Office of the National Cyber Director",
+      "def": {
+        "zh": "美國白宮內負責協調聯邦網路安全政策的辦公室，2021年設立；2026年12月2日與NSA、CISA聯合發布聲明，評估近期AI相關密碼學發現對現行密碼系統的實際威脅程度。",
+        "en": "A White House office established in 2021 to coordinate federal cybersecurity policy. On 12/2/2026 it joined the NSA and CISA in a joint statement assessing how much real-world threat recent AI-related cryptography findings pose to cryptographic systems currently in use."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "term": "SCIF",
+      "zh": "機密資料隔離設施",
+      "expansion": "Sensitive Compartmented Information Facility",
+      "def": {
+        "zh": "一種經特殊屏蔽、電磁防護與出入管制的場地，專供處理機密情報使用；國會委員會若把聽證移至SCIF舉行，代表討論內容涉及不宜公開的情報等級資訊。",
+        "en": "A specially shielded, electromagnetically protected and access-controlled facility built for handling classified intelligence. When a congressional committee moves a hearing into a SCIF, it signals that the material involved is classified and unsuitable for an open session."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "term": "Faisaliah Tower",
+      "zh": "法賽利亞大廈",
+      "expansion": "Al Faisaliah Tower, Riyadh",
+      "def": {
+        "zh": "利雅德市中心地標摩天大樓之一，2026年12月兩度遭胡塞武裝飛彈殘骸與無人機擊中，是本輪衝突中首度被瞄準的沙國京城市中心地標建築（此前目標集中在機場、煉油廠等基礎設施）。",
+        "en": "A landmark skyscraper in central Riyadh. Hit twice in December 2026 by Houthi missile debris and a drone — the first time this conflict's strikes have reached a downtown Riyadh landmark rather than airports or refineries."
+      },
+      "category": "military",
+      "first_seen": "2026-12-10"
     }
   ]
 }

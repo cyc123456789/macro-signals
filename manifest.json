@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "reports": [
+    {
+      "file": "reports/2026-12-10-brief.json",
+      "kind": "brief",
+      "date": "2026-12-10",
+      "title": {
+        "zh": "NSA 12/2在『不構成直接威脅』的官方結論當天，同步要求國安系統立即升級後量子密碼——本站回頭補上這被12/6報告漏記的一步；國會同一週把對Nvidia的監督從公開質詢升級到傳票授權與機密聽證室；胡塞武裝12/3、12/6兩度擊中利雅德地標法賽利亞大廈，首次把戰線從機場煉油廠轉向沙國京城地標；G20邁阿密峰會倒數，澤倫斯基仍無邀請、川普本人不預期普京出席，同週俄軍無人機攻勢仍打黑車尼戈夫全市；ARTEX生態系12月新增兩起實戰案例，其一用一把過期金鑰偽造出新的管理員權限",
+        "en": "NSA Orders Immediate Post-Quantum Upgrades for National Security Systems the Same Day Its Own Joint Statement Calls the Finding 'Not an Immediate Threat' — a Step the 12/6 Report Missed and This One Fills In; Congress Escalates Nvidia Oversight From Public Grilling to Subpoena Authorization and a Classified Hearing Room in the Same Week; Houthi Forces Hit Riyadh's Faisaliah Tower Landmark Twice on 12/3 and 12/6, Shifting Target Choice From Airports and Refineries to the Saudi Capital's Own Skyline for the First Time; With the Miami G20 Days Away, Zelenskyy Still Uninvited and Trump Himself Not Expecting Putin, Russian Drones Still Black Out All of Chernihiv the Same Week; and the ARTEX Ecosystem Logs Two More December Campaigns, One of Which Forged Fresh Admin Access Out of an Already-Expired Key"
+      }
+    },
     {
       "file": "reports/2026-12-08-brief.json",
       "kind": "brief",
