@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "reports": [
+    {
+      "file": "reports/2026-12-12-brief.json",
+      "kind": "brief",
+      "date": "2026-12-12",
+      "title": {
+        "zh": "黃仁勳12/10機密聽證會後，眾院情報委員會首席民主黨議員Himes公開稱整起事件是美國政府與Nvidia雙方共同造成的「反情報災難」；同日黃仁勳書面讓步，首次承認「Nvidia晶片」本身（而不只是『搭載晶片的電腦』）已遭轉運中國，並宣布終身保留晶片系統所有權的新政策；48小時前，紐約南區檢方才追加起訴第三人邵樹偉，但Nvidia與Megaspeed本尊仍未被起訴；南非國營港口商Transnet同週遭惡意軟體癱瘓全國五座貨櫃站；Dragos報告揭露一套無需漏洞、改寫自開源函式庫的簡易惡意軟體，7月間已悄悄竄改全球2,300餘台水廠PLC設定；澤倫斯基12/6公開質問「這間房裡誰是老大——普京還是川普」，為G20邁阿密峰會前最直白的一次盟友裂痕",
+        "en": "Hours After Jensen Huang's 12/10 Classified House Intelligence Hearing, the Committee's Top Democrat Jim Himes Publicly Calls the Episode a \"Counterintelligence Catastrophe\" on Both the US Government's and Nvidia's Part — the Same Day Huang Concedes in Writing for the First Time That \"Nvidia Chips\" Themselves (Not Just \"Computers Carrying Chips\") Have Been Diverted to China, Announcing a New Policy to Retain Lifetime Ownership of Chip Systems; 48 Hours Earlier, SDNY Prosecutors Had Added a Third Defendant, Shuwei Shao, to the Megaspeed Case, Yet Neither Nvidia Nor Megaspeed Itself Is Charged; South Africa's State Port Operator Transnet Is Knocked Offline Across Five Container Terminals by Malware the Same Week; a Dragos Report Discloses a Simple, Exploit-Free Malware Built on an Open-Source Library That Quietly Altered Settings on 2,300+ Water-Utility PLCs Worldwide Back in July; and Zelensky Publicly Asks 12/6 \"Who's the Boss in This Room — Putin or Trump?\", the Bluntest Allied Rift Yet Ahead of the Miami G20"
+      }
+    },
     {
       "file": "reports/2026-12-10-brief.json",
       "kind": "brief",

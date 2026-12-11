@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5225,6 +5225,50 @@
       },
       "category": "military",
       "first_seen": "2026-12-10"
+    },
+    {
+      "term": "HPSCI",
+      "zh": "眾議院常設情報特別委員會",
+      "expansion": "House Permanent Select Committee on Intelligence",
+      "def": {
+        "zh": "美國眾議院負責監督情報體系與國家安全事務的常設委員會，擁有要求官員進行機密聽證（在SCIF內進行）的權力；相較於公開聽證，機密場次允許委員取得涉及情報來源與方法的敏感資訊，但紀錄通常不對外公開。",
+        "en": "A standing US House committee overseeing the intelligence community and national-security matters, with authority to compel officials into classified hearings held inside a SCIF; unlike public hearings, classified sessions let members access sensitive intelligence-sources-and-methods information, but the record is typically not released publicly."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "term": "TOS",
+      "zh": "貨櫃場站營運系統",
+      "expansion": "Terminal Operating System",
+      "def": {
+        "zh": "港口貨櫃場站用於管理貨櫃進出、堆存位置與裝卸排程的核心資訊系統（如NAVIS即為業界常見品牌），一旦遭入侵癱瘓，即便港區實體設施完好，整座貨櫃站仍會因無法追蹤貨櫃位置而被迫停止作業。",
+        "en": "The core IT system a container terminal uses to manage container intake, yard stacking positions and load/unload scheduling (NAVIS is a common industry brand); when compromised or taken offline, an entire terminal can be forced to halt operations purely because container locations can no longer be tracked, even if the physical port infrastructure is undamaged."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "term": "TURNTAG",
+      "zh": "TURNTAG（工業控制系統惡意軟體代號）",
+      "expansion": "TURNTAG (ICS malware)",
+      "def": {
+        "zh": "Dragos命名的一套鎖定Rockwell Automation可程式邏輯控制器(PLC)的惡意軟體，基於開源函式庫Pylogix改寫而成，不需利用任何漏洞或竊取憑證，僅需找到暴露在網路上的設備即可竄改其設定；Dragos評估其技術複雜度低，但造成的實際後果（部分水廠一度停止供水、發布煮沸水警示）與高複雜度攻擊相當。",
+        "en": "A malware family Dragos named, targeting Rockwell Automation programmable logic controllers (PLCs), built on the open-source Pylogix library; it requires no exploit or stolen credentials, only an internet-exposed device to alter its settings. Dragos assesses its technical sophistication as low, yet its real-world impact (some water utilities losing service or issuing boil-water advisories) matched that of more sophisticated attacks."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "term": "STRUVITE",
+      "zh": "STRUVITE（Dragos追蹤的新威脅集群代號）",
+      "expansion": "STRUVITE (Dragos-tracked threat cluster)",
+      "def": {
+        "zh": "Dragos於2026年12月對一波鎖定美國水務設施的工業控制系統攻擊所命名的新威脅集群，目前查核範圍內與伊朗關聯駭客組織Cyber Av3ngers並無技術證據連結，兩者被視為各自獨立的集群。",
+        "en": "A threat cluster Dragos named in December 2026 for a wave of attacks on US water-sector industrial control systems; within this check's reach, no technical evidence ties it to the Iran-linked group Cyber Av3ngers, and the two are tracked as separate clusters."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-12"
     }
   ]
 }
