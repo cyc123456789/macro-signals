@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-14",
+  "kind": "weekly",
+  "title": {
+    "zh": "停機那一下是防守方自己按的：Dragos第三季1,266起工業勒索沒有一起碰到控制層，而Transnet五座貨櫃站12/11復工當天，不可抗力還掛著——解除條件綁的是客戶連線，不是貨動不動",
+    "en": "The shutdown is the defender's own hand on the switch: none of Dragos's 1,266 Q3 industrial ransomware cases reached the control layer, and Transnet's five terminals reopened 12/11 with force majeure still standing — lifted on IT links, not on cargo"
+  },
+  "focus": {
+    "zh": "癱瘓實體產能已經不必打進控制層：攻擊者只要讓偵測成立，停機由防守方自己的圍堵程序產出，損失再由一張為颱風寫的法律開關往下游傳導——而那張開關的壽命比停機長、涵蓋範圍比你以為的小。",
+    "en": "Halting physical output no longer requires reaching the control layer: the attacker only has to make detection credible, the defender's own containment doctrine produces the stoppage, and the loss travels downstream through a legal switch written for storms — one that outlives the outage and covers less than you think."
+  },
+  "sections": [
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "Dragos第三季：工業勒索1,266起創新高、製造業佔69%，但沒有一起走到ICS Cyber Kill Chain第二階段——產線停了，攻擊者沒碰到產線",
+            "en": "Dragos Q3: a record 1,266 industrial ransomware cases, 69% in manufacturing — and not one reached Stage 2 of the ICS Cyber Kill Chain. Production stopped; the attacker never touched production"
+          },
+          "summary": {
+            "zh": "Dragos第三季工業勒索分析顯示，該季公開揭露與洩露網站記錄到的工業勒索事件達1,266起、季增約11%，製造業受害組織876家、佔全體69%（第一季62%、第二季65%，連三季上升）；OT生態系供應商——工程公司、系統整合商、工控設備商——另記錄116起，與第二季的117起幾乎持平。同一份分析同時給出一句與數字方向相反的結論：該季沒有任何一起勒索事件走到ICS Cyber Kill Chain的第二階段，也沒有任何一起直接操控控制系統；產線中斷是透過企業IT、ERP與支撐OT運作的虛擬化環境發生的。Dragos第二季的結論方向一致：風險形塑的主力已不是新型ICS專用惡意軟體，而是對手對支撐OT的企業IT系統愈來愈深的著力。注意這些數字來自洩露網站與公開揭露的追蹤，不是母體普查。",
+            "en": "Dragos's Q3 2026 industrial ransomware analysis counts 1,266 incidents from public disclosure and leak-site tracking, up about 11% on Q2, with 876 manufacturing victim organisations — 69% of the total, after 62% in Q1 and 65% in Q2. OT-ecosystem suppliers (engineering firms, integrators, ICS equipment makers) logged 116 incidents, essentially flat against Q2's 117. The same analysis carries a conclusion that runs against the direction of those numbers: no Q3 case reached Stage 2 of the ICS Cyber Kill Chain, and none directly manipulated a control system. Production was disrupted through enterprise IT, ERP and the virtualisation estate underpinning OT. Dragos's Q2 conclusion points the same way: risk is being shaped less by novel ICS-specific malware than by adversaries' deepening focus on the enterprise IT that OT depends on. These counts are leak-site and disclosure tracking, not a census."
+          },
+          "implication": {
+            "zh": "對做威脅獵捕的人，這改寫的是偵測工程的優先序，而不是風險評分。你要獵的不是ICS payload——按這份統計，過去一季根本沒出現——而是「會觸發營運方圍堵決策的那組訊號」：虛擬化管理層的異常、ERP與排程系統的橫向移動、備份目錄被列舉。真正值錢的偵測內容是：在什麼證據強度下，SOC的建議會從『隔離這台』升級成『停掉這條線』。這條界線目前幾乎沒有任何公司寫下來，而它才是損失函數的轉折點。對做provenance graph的人，更要緊的是另一面：這類事件的因果圖完全長在IT側，OT側只有一個外生的「人為停機」節點，沒有任何攻擊者留下的邊——你的圖解釋不了最大的那筆損失是怎麼來的。",
+            "en": "For threat hunting this reorders detection engineering, not risk scoring. What you hunt is not an ICS payload — by this count there wasn't one last quarter — but the signal set that triggers the operator's containment decision: anomalies in the virtualisation management layer, lateral movement into ERP and scheduling systems, enumeration of backup catalogues. The valuable detection content is the threshold question: at what evidential strength does the SOC's recommendation escalate from 'isolate this host' to 'stop this line'? Almost no company has written that line down, and it is where the loss function turns. For provenance-graph work the sharper point is the other side: the causal graph of these incidents lives entirely on the IT side, while the OT side carries only an exogenous 'human shutdown' node with no adversary-authored edge at all — your graph cannot explain where the largest loss came from."
+          },
+          "counterpoint": {
+            "zh": "「沒有觀察到第二階段」是洩露網站與公開揭露的統計，不是母體量測。受害者最不想公開的恰恰就是控制層被碰到——因為那會牽動監理通報、保險理賠與產品安全責任。所以這個零完全可能是揭露偏誤的產物。更保守的讀法是：我們只知道「沒有被公開承認的控制層入侵」，而這跟「沒有控制層入侵」是兩件事。",
+            "en": "'No Stage 2 observed' is leak-site and disclosure tracking, not a population measurement. Control-layer compromise is exactly what a victim least wants to disclose, because it triggers regulatory notification, insurance claims and product-safety liability. That zero may be disclosure bias. The conservative reading is that we know only that no control-layer intrusion was publicly admitted — which is not the same as none occurring."
+          },
+          "source": "Dragos《Industrial Ransomware Analysis Q3 2026》（經Industrial Cyber、Manufacturing Digital、Brandefense等轉述；dragos.com在本期查核環境下DNS解析失敗，未能直讀原始頁面）",
+          "url": "https://industrialcyber.co/reports/dragos-finds-industrial-ransomware-attacks-rose-11-in-q3-2026-with-manufacturing-accounting-for-69-of-victims/",
+          "terms": [
+            "Dragos",
+            "ICS Cyber Kill Chain",
+            "OT",
+            "ICS",
+            "RaaS",
+            "SOC",
+            "provenance graph"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "TURNTAG示範了另一條路：不用漏洞、不用憑證，對暴露在公網的Rockwell控制器直接下未經認證的CIP寫入——而CISA的官方處方本身就是一次降級",
+            "en": "TURNTAG shows the other route: no exploit, no credentials, just unauthenticated CIP writes to internet-exposed Rockwell controllers — and CISA's official prescription is itself a downgrade"
+          },
+          "summary": {
+            "zh": "Dragos 12/9就新追蹤集群STRUVITE發布的報告顯示，惡意軟體TURNTAG改寫自開源函式庫，不利用任何漏洞、也不竊取憑證：它針對的是直接暴露在網際網路上、且在未經身分驗證的情況下接受CIP寫入的Rockwell控制器。7月間的行動拆成兩波——7/26-27一波使約2,000台MicroLogix控制器被改密碼鎖出操作員，7/28-31第二波對約300台CompactLogix靜默竄改設定（12/12報告把兩波壓成「逾2,300台」一個數字，本期更正為應分述）；Dragos稱約97%的目標控制器tag值遭變更，範圍涵蓋24國、逾100家美國水務單位、美國至少9州。CISA 7/30已就水務部門PLC遭鎖定發布警示，指出攻擊者改密碼鎖出操作員、改IP位址讓控制器失聯，並已導致煮沸通知與長時間人工運轉。CISA建議：把PLC下架、遠端存取改走VPN或閘道、保留一份乾淨的PLC映像。查核範圍內STRUVITE未被歸因於任何國家，與Cyber Av3ngers、BAUXITE的關聯亦未被證實。",
+            "en": "Dragos's 12/9 report on the newly tracked STRUVITE cluster describes TURNTAG as malware rewritten from an open-source library that exploits no vulnerability and steals no credentials. It targets Rockwell controllers directly exposed to the internet that accept CIP writes without authentication. The July campaign ran in two waves: around 7/26-27 roughly 2,000 MicroLogix controllers had passwords changed, locking operators out; from 7/28-31 a second wave silently altered settings on about 300 CompactLogix units. (The 12/12報告 compressed both into a single 'over 2,300' figure; this edition corrects that to two distinct waves.) Dragos reports tag values changed on roughly 97% of targeted controllers, across 24 countries, more than 100 US water utilities and at least nine US states. CISA's 7/30 alert on PLC targeting in the water sector noted attackers changing passwords to lock out operators and altering IP addresses to disconnect controllers, resulting in boil-water notices and sustained manual operation. CISA's advice: take PLCs off the internet, route remote access through a VPN or gateway, and keep a known-clean PLC image. Within this check's reach STRUVITE is unattributed to any state, and links to Cyber Av3ngers or BAUXITE remain unconfirmed."
+          },
+          "implication": {
+            "zh": "把這條跟上一條並排讀，你會看到攻擊者有兩條都能關掉產能的路，而兩條都不需要傳統意義上的「入侵」。勒索那條靠的是防守方自己停機；TURNTAG這條靠的是協定本身就沒有身分驗證——CIP、Modbus、DNP3在設計上都沒有原生認證與加密，所以合法寫入與惡意寫入在封包層是同一件事。對你的provenance graph研究，這是最難的一類案例：沒有惡意二進位的落地節點、沒有憑證竊取事件、沒有可疑行程樹，整條攻擊鏈在資料流層與正常工程作業同形。要能偵測它，圖上必須引入「誰有資格在這個時間窗對這個tag寫入」這種授權語意，而不是靠行為異常。對投資面，真正該問受測企業的問題不是有沒有做滲透測試，是：你的控制器有幾台能從公網直接碰到，以及斷線之後你能靠人工撐幾天。",
+            "en": "Read alongside the previous item, the adversary has two routes to halted output and neither requires 'intrusion' in the classical sense. The ransomware route relies on the defender shutting down; the TURNTAG route relies on the protocol having no authentication at all — CIP, Modbus and DNP3 carry no native authentication or encryption by design, so at packet level a legitimate write and a malicious one are the same event. For provenance-graph research this is the hardest case: no dropped malicious binary, no credential-theft event, no suspicious process tree — the whole chain is isomorphic to normal engineering traffic at the data-flow layer. Detecting it requires authorisation semantics on the graph — who is entitled to write this tag in this window — not behavioural anomaly. On the investment side, the question to ask a company is not whether it runs penetration tests but how many of its controllers are reachable from the public internet, and how many days it can run manually once disconnected."
+          },
+          "source": "Dragos 12/9報告與CISA 7/30水務部門PLC警示（經SecurityWeek、BleepingComputer、Brandefense、Censys情勢報告等轉述；原始頁面本期未能直讀）",
+          "url": "https://www.securityweek.com/cisa-urges-water-sector-to-protect-ot-after-coordinated-attacks-on-plcs/amp/",
+          "terms": [
+            "TURNTAG",
+            "STRUVITE",
+            "CIP",
+            "PLC",
+            "CISA",
+            "ICS",
+            "OT",
+            "provenance graph"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "Transnet的時間軸把機制攤開：12/4偵測、12/6宣告不可抗力、12/11五座碼頭全面復工——而不可抗力仍掛著，官方說要等客戶端Navis連線回來才解除",
+            "en": "Transnet's timeline lays the mechanism bare: detected 12/4, force majeure declared 12/6, all five terminals running again 12/11 — with force majeure still in force, to be lifted only when customer Navis links return"
+          },
+          "summary": {
+            "zh": "南非國營港口營運商Transnet Port Terminals（TPT）12/4偵測到惡意軟體後隔離Navis終端作業系統伺服器，12/6（部分來源記為12/7）就五座貨櫃站宣告不可抗力，冷藏貨優先、由民間營運的Durban Gateway未受影響。12/7-8進入分階段復工、產能一度約七成，12/11報導稱終端已恢復運作，但不可抗力並未同步解除——TPT表示要等客戶端Navis連線全部重新上線後才解除，預計還需數日。查核範圍內沒有任何勒索集團宣稱犯案，Transnet未證實是勒索軟體、未指名惡意軟體，也未說明攻擊者是否觸及任何控制或起重設備；公司稱初步判斷無資料遭竊。南非運輸部稱事件「嚴重」，部長Creecy要求Transnet集團執行長Michelle Phillips親自簡報；TPT執行長Jabu Mdaki為防護措施辯護並稱Navis正遷移至更安全的平台。生鮮出口商公會則公開表示工廠停擺、乾貨未動；南部非洲貨運承攬業公會估Durban Gateway船舶積壓達17.2天。2021年同一家公司遭勒索軟體攻擊時，不可抗力掛了11天才解除，完整IT復原耗時數週。",
+            "en": "South Africa's state-owned Transnet Port Terminals (TPT) detected malware on 12/4, isolated its Navis terminal operating system servers, and on 12/6 (some sources say 12/7) declared force majeure across five container terminals, prioritising reefer cargo; the privately run Durban Gateway was unaffected. Phased restarts began 12/7-8 at around 70% capacity, and by 12/11 terminals were reported operating again — but force majeure was not lifted with them. TPT says it will be lifted once customer-facing Navis links are all back online, expected to take a few more days. Within this check's reach no ransomware group has claimed the attack; Transnet has not confirmed ransomware, named the malware, or said whether attackers touched any control or crane system, and states that it does not believe data was stolen. South Africa's Department of Transport called the incident serious and Minister Barbara Creecy demanded a direct briefing from group CEO Michelle Phillips; TPT CEO Jabu Mdaki defended the precautions and said Navis is migrating to a more secure platform. The Fresh Produce Exporters' Forum said factories were standing still and dry cargo was not moving, while the freight forwarders' association estimated a 17.2-day vessel backlog at Durban Gateway. In the 2021 ransomware attack on the same company, force majeure ran 11 days and full IT recovery took several weeks."
+          },
+          "implication": {
+            "zh": "這條時間軸是本期整個論證的實證核心，三個數字要分開記：偵測到復原4到7天、不可抗力的掛載時間比它長、未被攻擊的鄰港積壓17.2天。它們量的是三種完全不同的東西——MTTR、法律曝險窗口、下游產業損失——而市場、媒體與多數資安報告只盯第一個。對做台股的人，這給一個可直接套用的提問框架：當你持有的航運、貨櫃、冷鏈或港埠相關標的出現資安事件時，不要問系統多久修好，要問三件事——它的客戶契約裡不可抗力怎麼寫、滯期費與利潤損失是否被排除、以及解除條件綁的是物流恢復還是IT連線恢復。第三個問題最關鍵：Transnet的解除條件綁在IT上，意味著即使貨已經在動，營運商仍可合法維持履約義務暫停的狀態。對供應鏈風險評估，這也說明為什麼「復原快」不等於「曝險短」。",
+            "en": "This timeline is the empirical core of the whole argument, and three numbers must be kept apart: four to seven days from detection to recovery; a force majeure that outlives it; and a 17.2-day backlog at a neighbouring terminal that was never attacked. They measure three different things — MTTR, legal exposure window, downstream industry loss — and markets, media and most security reporting watch only the first. For Taiwan equity work this gives a directly reusable frame: when a shipping, container, cold-chain or port-related holding suffers a cyber incident, do not ask how fast the system was fixed. Ask three things — how force majeure is drafted in its customer contracts, whether demurrage and lost profit are excluded, and whether the release condition is tied to cargo flow or to IT connectivity. The third matters most: Transnet's release condition is tied to IT, meaning the operator can lawfully keep performance obligations suspended even while cargo is moving. For supply-chain risk assessment it also explains why 'recovered fast' does not mean 'exposed briefly'."
+          },
+          "counterpoint": {
+            "zh": "反面讀法很強：2021年那次不可抗力掛11天、完整IT復原數週，這次四天完成NAVIS復原、五天全面復工、不可抗力預計數日內解除。同一家公司、同一種事件，各項數字全面改善。如果趨勢線是收斂的，那我把這寫成一個「正在擴大的機制」就是看錯方向——它也可能只是一個正在被馴化的舊問題。另外，Transnet從未確認攻擊者碰到了什麼，所以「停機是過度反應」這個推論同樣沒有證據支撐；如果惡意軟體確實具備擴散到控制網段的能力，那隔離Navis就是完全正確的決策。",
+            "en": "The contrary reading is strong. In 2021 force majeure ran 11 days and full IT recovery took weeks; this time NAVIS recovery took about four days, all terminals were back in five, and force majeure is expected to lift within days. Same company, same category of event, every number improved. If the trend is converging, writing this up as a widening mechanism gets the direction wrong — it may simply be an old problem being domesticated. Equally, Transnet has never confirmed what the attackers touched, so the inference that the shutdown was an overreaction is just as unevidenced: if the malware could have spread to control segments, isolating Navis was exactly right."
+          },
+          "source": "Transnet Port Terminals公告與南非運輸部表態（經Business Day、TimesLIVE、IOL、The National、AP等轉述；公司原始公告本期未能直讀）",
+          "url": "https://thenational.co.za/news/2026-12-11-transnet-restores-container-terminal-operations-after-cyber-incident-but-force-majeure-remains/",
+          "terms": [
+            "TPT",
+            "Force Majeure",
+            "Navis",
+            "TOS",
+            "Demurrage",
+            "MTTR",
+            "OT"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "代價的量級已經有基準了：JLR事件英國經濟損失約19億英鎊、波及逾5,000家組織，主要損失來源是產出停擺——而JLR至今沒說過自己遭遇的是哪一種攻擊",
+            "en": "The order of magnitude now has a benchmark: the JLR incident cost the UK economy about £1.9bn across 5,000+ organisations, with halted output as the main loss driver — and JLR has still never said what kind of attack it was"
+          },
+          "summary": {
+            "zh": "英國Cyber Monitoring Centre（CMC）2025年10/22發布評估，將Jaguar Land Rover資安事件對英國經濟的損失估為約19億英鎊（部分外電折算為25億至28億美元），波及逾5,000家組織，稱其為英國史上經濟損害最大的資安事件；這也是CMC成立（2025年2月）後首份針對此類事件的評估。CMC明確指出，損失主要來源是JLR與其供應商的製造產出停擺，JLR停產期各來源記為逾一個月至近六週；英國政府另提供15億英鎊貸款擔保以穩住其供應商。CMC同時聲明估算建立在假設之上，原因是JLR從未公開說明自己遭遇何種攻擊——到今天，這一欄仍是空白。",
+            "en": "The UK's Cyber Monitoring Centre (CMC) published an assessment on 22 October 2025 putting the economic cost of the Jaguar Land Rover incident to the UK at about £1.9bn (reported variously as $2.5bn-$2.8bn), affecting more than 5,000 organisations, and called it the most economically damaging cyber event in British history — the CMC's first assessment of its kind since its February 2025 launch. The CMC stated plainly that the dominant loss driver was halted manufacturing output at JLR and its suppliers; sources describe the production stoppage as running from over a month to nearly six weeks, and the UK government extended a £1.5bn loan guarantee to steady the supplier base. The CMC also noted its estimates rest on assumptions, because JLR has never publicly said what type of attack it faced. That field is still blank today."
+          },
+          "implication": {
+            "zh": "這是本期最乾淨的一個觀察：目前已知規模最大的一筆資安經濟損失，其「攻擊技術成因」欄位是空的，而「損失成因」欄位寫得很清楚——停產。換句話說，損失的規模與攻擊的技術性質之間，在公開資料上沒有可觀測的關聯；可觀測的只有停產時間長度。這對你評估任何企業的資安曝險有一個直接後果：以CVE嚴重度、攻擊手法先進度、甚至資料外洩筆數為基礎的風險模型，解釋不了實際損失分布。能解釋的變數是「這家公司在不確定情況下願意停多久」，而這取決於它的製造模式（JIT庫存深度）、替代產線、以及法務對未通報風險的評估——全都不是資安變數。對台股的製造業持股，這代表資安盡職調查該問的是停工韌性，不是資安支出。",
+            "en": "This is the cleanest observation of the week: the largest known cyber economic loss on record has a blank in the 'technical cause' field and a very clear entry in the 'loss cause' field — halted production. On public data there is no observable relationship between the size of the loss and the technical nature of the attack; the only observable variable is how long production stopped. That has a direct consequence for assessing any firm's cyber exposure: risk models built on CVE severity, sophistication of tradecraft or even records breached cannot explain the actual loss distribution. The variable that can is how long a company is willing to stay down under uncertainty — which depends on its manufacturing model (JIT inventory depth), alternate lines, and legal's assessment of non-disclosure risk. None of those are security variables. For Taiwanese manufacturing holdings, cyber due diligence should be asking about shutdown resilience, not security spend."
+          },
+          "counterpoint": {
+            "zh": "19億英鎊是建模估算、不是實際財報加總，CMC自己聲明建立在假設之上，而其中最大的假設恰恰是「JLR遭遇了什麼」。用一個技術成因未知的案例去論證「技術成因與損失無關」，在方法上是循環的。更誠實的說法是：公開資料不足以建立關聯，而不是關聯不存在。另外JLR是極端值——高單價、JIT庫存極淺、供應商高度集中——把它當成一般製造業的基準會系統性高估損失。",
+            "en": "The £1.9bn is a modelled estimate, not a sum of reported results, and the CMC itself says it rests on assumptions — the largest of which is what actually happened to JLR. Using a case with unknown technical cause to argue that technical cause is unrelated to loss is methodologically circular. The honest statement is that public data is insufficient to establish the relationship, not that none exists. JLR is also an outlier — high unit value, very shallow JIT inventory, concentrated suppliers — so treating it as a benchmark for manufacturing generally will systematically overstate losses."
+          },
+          "source": "Cyber Monitoring Centre 2025/10/22評估（經Reuters、Insurance Journal、Computer Weekly、Infosecurity Magazine等轉述）",
+          "url": "https://www.computerweekly.com/news/366633395/Jaguar-Land-Rover-attack-to-cost-UK-19bn-say-cyber-monitors",
+          "terms": [
+            "CMC",
+            "OT",
+            "MTTR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "法遵時鐘正在把「停機」變成最安全的選項：NIS2第23條24小時早期預警把港口管理機構綁進附件一，台灣資安法施行細則1/5修正把主管機關移到數發部資安署",
+            "en": "The compliance clock is making 'shut down' the safest option: NIS2 Article 23's 24-hour early warning binds port managing bodies under Annex I, and Taiwan's enforcement rules amended 1/5 move oversight to MODA's cyber administration"
+          },
+          "summary": {
+            "zh": "歐盟NIS2指令把港口管理機構及其港埠設施、船舶交通服務業者列入附件一「高關鍵性」運輸部門，第21條課予風險管理義務、第20條把責任掛到管理階層、第23條要求重大事件須在知悉後24小時內提出早期預警、72小時內通報、一個月內提交結案報告。台灣方面，資通安全管理法施行細則2026/1/5修正發布，明確數位發展部資通安全署為資安專責機關，並增訂中央目的事業主管機關於指定關鍵基礎設施提供者前應給予陳述意見的機會；特定等級的關鍵基礎設施提供者須設置資安長與專職資安人員。同一期間，臺灣港務公司於2026年11月與法務部調查局簽署資安聯防與情資分享備忘錄，內容涵蓋情資共享、聯合演練與事件通報應變。查核範圍內沒有找到台灣港務對碼頭作業系統（TOS）或OT環境的具體防護要求公開文件。",
+            "en": "The EU's NIS2 directive places port managing bodies, their port facilities and vessel traffic service operators in the Annex I 'high criticality' transport sector: Article 21 imposes risk-management duties, Article 20 pins accountability on the management body, and Article 23 requires an early warning within 24 hours of becoming aware of a significant incident, a notification at 72 hours and a final report within one month. In Taiwan, the Cyber Security Management Act enforcement rules amended on 5 January 2026 designate MODA's Administration for Cyber Security as the responsible authority, add a right to be heard before an entity is designated a critical infrastructure provider, and require designated-tier providers to appoint a CISO and dedicated security staff. In November 2026 Taiwan International Ports Corporation signed a joint-defence and intelligence-sharing MOU with the Ministry of Justice Investigation Bureau covering intelligence sharing, joint exercises and incident notification. Within this check's reach, no public document sets out specific protection requirements for Taiwanese port terminal operating systems or OT environments."
+          },
+          "implication": {
+            "zh": "把這條放進前面的機制讀：監理建的是一套通報時鐘，而時鐘是從「知悉」那一刻起算的。這會產生一個沒人明說、但對決策者很實際的誘因結構——在證據不明的那幾個小時裡，「隔離並通報」的法律風險遠低於「繼續營運、事後才發現該通報」。於是合規設計本身就在補貼停機決策。對台灣，缺的那一塊很具體：法規建立了主體、責任人與通報義務，但沒有公開文件規範TOS與OT的降級運轉門檻。這正是Transnet事件暴露的那一層——你可以有資安長、有MOU、有通報流程，仍然沒有人事先寫下「在什麼情況下，高雄港改成人工作業、要撐幾天」。你跟各國決策者對談時，這是個好問題：你們的港口有沒有人工作業的壓力測試，不是有沒有資安預算。",
+            "en": "Read this into the mechanism above: regulators are building a notification clock, and the clock starts at the moment of awareness. That creates an incentive structure nobody states openly but every operator feels — in the hours when evidence is ambiguous, 'isolate and notify' carries far less legal risk than 'keep running and discover later that you should have notified'. Compliance design is quietly subsidising the shutdown decision. For Taiwan the missing piece is concrete: the rules establish the entity, the accountable officer and the notification duty, but no public document sets degraded-operation thresholds for TOS and OT. That is precisely the layer Transnet exposed — you can have a CISO, an MOU and a reporting workflow and still have nobody who wrote down in advance under what conditions Kaohsiung switches to manual operation and for how long it can hold. This is a good question to put to foreign policymakers: does your port stress-test manual operation, not does it have a cyber budget."
+          },
+          "counterpoint": {
+            "zh": "這條因果我沒有任何直接證據。沒有任何監理機關、法院或營運商說過通報義務導致了停機決策，NIS2要求的是通報、不是停機，兩者在法律上完全可以分開——營運商大可一邊通報一邊繼續跑。把合規時鐘讀成停機誘因，目前純屬我的推論，而且有一個明顯的反例：Transnet所在的南非並不受NIS2管轄，它照樣停了。如果停機在沒有這套時鐘的司法管轄區同樣發生，那驅動因素就是保險、董事責任或單純的風險趨避，跟NIS2無關。",
+            "en": "I have no direct evidence for this causal link. No regulator, court or operator has said notification duties drove a shutdown decision; NIS2 mandates reporting, not stopping, and an operator is perfectly free to notify and keep running. Reading the compliance clock as a shutdown incentive is my inference alone — and there is an obvious counterexample: South Africa, where Transnet sits, is not subject to NIS2, and it shut down anyway. If shutdowns happen identically in jurisdictions without this clock, the driver is insurance, director liability or plain risk aversion, not NIS2."
+          },
+          "source": "NIS2指令第20、21、23條與附件一；資通安全管理法施行細則2026/1/5修正；臺灣港務公司與法務部調查局資安聯防MOU（均經法規整理網站與媒體轉述）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030303",
+          "terms": [
+            "NIS2",
+            "CII",
+            "CSIRT",
+            "TOS",
+            "OT",
+            "ENISA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "unverified",
+          "title": {
+            "zh": "暴露面的數字本身就說明問題：Rockwell控制器全球約4,100到4,400台對外暴露、兩家掃描商口徑不同，而Censys稱70%暴露的ICS主機掛在消費級與行動網路上、連誰的資產都認不出來",
+            "en": "The exposure numbers are themselves the finding: 4,100-4,400 Rockwell controllers exposed worldwide depending on who scans, and Censys says 70% of exposed ICS hosts sit on consumer and mobile networks, making the owner unidentifiable"
+          },
+          "summary": {
+            "zh": "Censys 7/30情勢報告的快照顯示：指紋辨識為Rockwell／Allen-Bradley EtherNet/IP的主機4,148台、Siemens SIMATIC S7-1200的4,117台、Schneider Electric硬體的2,072台——這些是全廠商計數，不是水務部門計數。Forescout Vedere Labs 8/3以Shodan為基礎的掃描則得出全球4,407台對外暴露的Rockwell／Allen-Bradley PLC，與Censys數日前的計數不一致，差異與掃描方法、指紋規則及時點有關。Censys另在其2026年網際網路現況ICS篇指出，約70%對外暴露的ICS主機位於消費級與行動網路上，使資產歸屬難以判定。更廣的計數（如某些二手來源稱全球278萬台ICS裝置暴露）本期無法向原始資料驗證。另有研究註記稱，已確認受害城市中22台暴露裝置有19台執行存在CVE-2017-16740漏洞的韌體，但該註記自承為AI輔助產出，應視為未經查核。",
+            "en": "A Censys snapshot dated 30 July 2026 counts 4,148 hosts fingerprinting as Rockwell/Allen-Bradley EtherNet/IP, 4,117 as Siemens SIMATIC S7-1200 and 2,072 as Schneider Electric hardware — vendor-wide counts, not water-sector counts. A Shodan-based sweep by Forescout Vedere Labs on 3 August 2026 returned 4,407 internet-facing Rockwell/Allen-Bradley PLCs worldwide, inconsistent with the Censys count from days earlier; the gap reflects scan method, fingerprint rules and timing. Censys separately reports in its 2026 State of the Internet ICS edition that around 70% of exposed ICS hosts sit on consumer and mobile networks, which makes identifying the owning organisation difficult. Broader counts circulating in secondary sources (for example 2.78 million exposed ICS devices globally) could not be verified against primary data this week. One research note claims 19 of 22 exposed devices in confirmed victim cities run firmware vulnerable to CVE-2017-16740, but that note describes itself as AI-assisted and should be treated as unverified."
+          },
+          "implication": {
+            "zh": "兩個獨立掃描商對同一廠商、相隔四天給出4,148與4,407兩個數字，差距約6%——這個誤差本身比數字更有資訊量：連「有多少台暴露」都沒有一份各方同意的母體，所謂「暴露面收斂了幾成」在方法上就無法驗證。更關鍵的是那70%：如果多數暴露的ICS主機掛在消費級或行動網路上，那麼攻擊者看得到資產、防守方卻認不出資產屬於誰，連通知受害者都做不到。對provenance graph研究，這是在圖的最上游就斷了一條邊——你的因果鏈起點是一個無法歸屬的IP。對政策面，這解釋了為什麼CISA的處方只能是「把它下架」這種鈍器：在無法建立資產清冊的前提下，唯一可執行的動作就是全面斷線。",
+            "en": "Two independent scanners, same vendor, four days apart, produce 4,148 and 4,407 — a gap of about 6%. That error bar carries more information than the figure: there is no agreed population even for how many devices are exposed, so any claim that the exposed surface has shrunk by some percentage is methodologically unverifiable. More important is the 70%: if most exposed ICS hosts sit on consumer or mobile networks, the attacker can see the asset while the defender cannot tell whose it is — you cannot even notify the victim. For provenance-graph research this severs an edge at the very top of the graph: your causal chain begins at an unattributable IP. For policy, it explains why CISA's prescription can only be the blunt 'take it off the internet': with no reliable asset inventory, wholesale disconnection is the only executable action."
+          },
+          "source": "Censys 2026/7/30情勢報告與2026 State of the Internet（ICS篇）、Forescout Vedere Labs 8/3 Shodan掃描（均經二手轉述；censys.com原始頁面本期未能直讀，兩家口徑不一致）",
+          "url": "https://censys.com/blog/2026-state-of-the-internet-ics/",
+          "terms": [
+            "Censys",
+            "Forescout",
+            "EtherNet/IP",
+            "ICS",
+            "PLC",
+            "CVE",
+            "provenance graph"
+          ]
+        }
+      ]
+    }
+  ],
+  "narrative": {
+    "zh": "**上期推演校準**\n\n12/7報告留下六條指標，距今七天，沒有一條到期。指標三（3/31前Binance從28.4億美元凍結中實際返還是否破一成）本期重查，仍查不到任何經證實的「已返還」總額，唯一有數字的還是12/1那筆約2,782萬美元USD1；本期多出一份材料——有報導稱Binance已取得法院命令、可追回約45%的失竊資金，但那是「可追回的授權」而非「已返還的金額」，正好再一次印證我上期那條切分（凍結不等於返還）。指標二（台灣金管會穩定幣子法意見徵詢）要到12/16才截止，其餘四條本期均無新材料。真正該記的是另一件事：我上期把制裁執行層定位成「發行商手上的一把金鑰」，本期這個題目讓我看到同一結構的實體版——把一座港口關掉的那個開關，也不在攻擊者手上，是營運商自己按的。上期是發行商按下凍結、法律依據後補；本期是營運商按下停機、法律後果後算。\n\n往回再修一層。12/12報告把Transnet「僅費時約4天完成NAVIS復原」寫成正面訊號，這個讀法要修正：復原的是系統，不是法律狀態——12/11終端全面復工當天不可抗力依舊掛著，官方說法是「等客戶端連線恢復才解除」。那條brief量到的是MTTR，不是曝險窗口。同一篇brief寫TURNTAG「竄改全球逾2,300台PLC」，本期拆開是兩波、兩種機型、兩種效果（約2,000台MicroLogix被改密碼鎖出、約300台CompactLogix被無聲竄改設定），壓成一個數字會讓人誤以為是同一種攻擊。\n\n**問題是什麼**\n\n今年工業資安的數字有一個刺眼的矛盾。一邊是Dragos第三季：1,266起工業勒索、季增約11%，製造業佔69%、876家受害組織，全部創新高。另一邊是同一份統計裡的一句話：這一季沒有任何一起走到ICS Cyber Kill Chain第二階段，也沒有任何一起直接操控控制系統。產線確實停了，但攻擊者沒有碰到產線。那停機是誰按的？防守方自己。這就是本週的題目：癱瘓實體產能的成本已經崩掉，因為攻擊者不必造成破壞，他只要讓「偵測成立」發生，剩下的由防守方的圍堵程序自己完成。\n\n**機制怎麼運作**\n\n四個環節。第一，觸發：攻擊者需要的不是控制層存取權，是一個足以讓營運商不敢繼續跑的訊號。Transnet 12/4偵測到惡意軟體、隨即隔離Navis伺服器，五座貨櫃站停擺——是否有任何控制設備被碰到，至今未見說明。第二，放大：IT與OT的耦合不在網路層，在流程層。沒有TOS就沒有艙位指令、提領號、閘口放行；碼頭的鐵件沒壞，但沒有人知道哪一只櫃子該往哪裡走。第三，法律轉換：停機超過一定時數，營運商宣告不可抗力。這張開關是為颱風、罷工、戰爭寫的，它暫停履約義務但不自動免除責任，而典型港口條款本來就排除滯期費與利潤損失——出口商可能在不可抗力這題上贏，在賠償這題上一毛拿不到。第四，也最少被注意：這張開關的壽命與解除條件都不綁在貨物流上。損害在攻擊結束之後才開始往下游跑。\n\n**證據**\n\n三組數字把這條鏈釘住。第一，攻擊者碰不到控制層卻照樣關掉產能：Dragos第三季1,266起、製造業876家，零起進到Kill Chain第二階段；OT生態系供應商另有116起，與第二季117起幾乎相同。第二，當攻擊者真的碰到控制層時，他根本不需要漏洞：TURNTAG走的是暴露在公網、未經認證即接受CIP寫入的Rockwell控制器，Dragos稱約97%的目標控制器tag值被改；CISA 7/30的處方是把PLC下架、改走VPN或閘道、保留一份乾淨的PLC映像——這份官方處方本身就是一次降級，它預設你要能靠人工撐住。第三，代價的量級：英國CMC估算Jaguar Land Rover事件對英國經濟造成約19億英鎊損失、波及逾5,000家組織，為英國史上最昂貴資安事件，且明講主要損失來源是產出停擺；而JLR至今從未說明自己遭遇的是哪一種攻擊。最大一筆已知損失，技術成因欄位是空的。\n\n**各方自己怎麼說**\n\n華盛頓講的是暴露面：CISA與EPA 7/22、7/30把問題定義成「不該放在網路上的東西放在網路上」，處方是斷線、VPN、備份映像、人工運轉；EPA水務副署長Kramer談的是飲用水安全，不是契約責任。華府真正在意的是對手把水務當心理戰靶場——煮沸通知本身就是效果，而那通知是應變程序產生的，不是水被污染產生的。布魯塞爾講的是通報與問責：NIS2把港口管理機構列進附件一高關鍵性部門，第23條要24小時早期預警、72小時通報、一個月結案報告，第20條把責任掛到管理階層。歐洲在意的不是誰攻擊，是誰在期限內講了什麼。北京講的是「安全生產」：工信部《工業控制系統網路安全防護指南》把工控安全拆成管理、技術、運營、責任落實四塊、33項基線，2026年的年度通知仍掛在安全生產的框架下。用詞是關鍵——在中國的框架裡停產本身就是事故，預設解不是「停下來查」，是「不准中斷、責任到人」。普利托利亞講的是危機管理：運輸部稱事件「嚴重」、部長Creecy要求Transnet執行長親自簡報，TPT執行長Mdaki強調防護得當並稱Navis正遷往更安全的平台；出口商公會則直接說工廠停著、乾貨沒在動。台北講的是聯防：資安法施行細則今年1月修正把主管機關移到數位發展部資安署、特定等級關鍵基礎設施提供者須設資安長，臺灣港務公司11月與調查局簽資安聯防備忘錄。彼此最在意對方哪一點：華盛頓在意歐洲把資源放在通報而不是斷線；布魯塞爾在意美國企業出事後不按歐盟時鐘講話；北京在意西方把「預防性停機」正當化成常態，因為那套邏輯放進中國的產能體系等於自我制裁；普利托利亞在意誰替積壓埋單；台北在意同樣一套TOS與同樣一批暴露資產，在台灣的港口有沒有第二份名單。\n\n**未來 3–6 個月的推演與觀察指標**\n\n主判斷：工業資安的重心正從「阻止對手進到控制層」移到「讓自己不必為了安全而關機」，而對手的目標函數已不是最大化破壞，是最低成本觸發對方的圍堵決策。一、1/31前：Dragos第四季與年度回顧裡，「零起進到Kill Chain第二階段」是否再次出現；若出現第一起，本判斷立刻降一級。二、3/31前：是否出現第一起營運商公開說明「我們停機是因為偵測，不是因為控制層被碰」。目前所有大型事件的技術成因欄位都是空的，這是整個論證最脆弱處。三、3/31前：Transnet不可抗力的正式解除日期與理由，以及是否出現第一宗出口商求償——這會告訴你這張開關是責任移轉還是純粹的通知。四、6/30前：NIS2第23條下是否出現第一件因「通報了但沒停機」或「停機了但沒準時通報」而開罰的案子。五、6/30前：Censys或Forescout的下一輪掃描中，暴露在公網的Rockwell控制器數量是否實際下降——這是唯一能檢驗官方處方有沒有用的硬指標。六、6/30前：台灣是否出現第一份把「預防性停機」寫進關鍵基礎設施應變規範的文件，或港務公司是否公開其TOS的備援與人工作業門檻。\n\n**我可能錯在哪**\n\n第一也最重：本期所有數字都是搜尋引擎轉述。dragos.com與labs.cloudsecurityalliance.org在本期查核環境下DNS解析直接失敗，連續第十一期，Dragos季報、Censys報告、CISA公告、CMC報告的原始頁面我一頁都沒親眼讀到；Transnet宣告不可抗力的日期各來源有12/6與12/7兩說，TURNTAG的波次日期與台數也互有出入，請全部當待查核。第二，「沒有觀察到Kill Chain第二階段」是洩露網站與公開揭露的統計，不是母體量測；受害者最不想公開的恰恰就是控制層被碰到，這個零可能是揭露偏誤的產物。若是，我整個前提就垮了。第三，我把「停機是防守方自己按的」寫得像一種失誤，但它完全可能是正確決策——在不知道對手走到哪一層時停機，是用可計算的營運損失換掉不可計算的安全風險。真正的反面讀法是：停機不是機制漏洞，是風險定價正常運作。第四，我把通報時鐘與停機決策連起來，但這條因果沒有任何監理機關或營運商說過，純屬推論，而且南非並不受NIS2管轄、照樣停了。第五，保險那一層我沒做完：LMA5403把非惡意的網路事件寫回承保，而預防性停機是營運商在惡意事件之後自己做的決定，落在哪一邊我查不到明確解釋，這一層可能完全推翻「損失往下游傳導」的路徑。第六，Transnet這次四天完成復原、2021年那次不可抗力掛了11天，營運面明顯在進步；如果趨勢線是收斂的，那我把它寫成一個正在擴大的機制就是看錯了方向。",
+    "en": "**Calibrating last week's forecasts**\n\nThe 12/7報告 left six indicators; seven days on, none has matured. Indicator three — whether Binance recovers more than 10% of the $2.84bn frozen by 3/31 — was re-checked: still no confirmed figure for funds actually returned, the only sourced number remaining the roughly $27.8m in USD1 moved on 12/1. New this week: reporting that Binance has obtained a court order covering about 45% of the stolen funds. That is authorisation to recover, not money returned — exactly the distinction I drew last week. Indicator two, the consultation on Taiwan's stablecoin sub-rules, does not close until 12/16; the other four produced no new material. The useful observation is structural: last week I located the sanctions enforcement layer in an issuer's admin key; this week's subject is the physical version of the same design. The switch that shuts a port down is not in the attacker's hand either — the operator presses it. Last week an issuer froze first and found legal basis afterwards; this week an operator halts first and settles liability afterwards.\n\nOne correction to our own recent work. The 12/12報告 treated Transnet's roughly four-day NAVIS recovery as a positive signal. What recovered was the system, not the legal state: terminals were fully back on 12/11 with force majeure still in force, to be lifted only when customer-facing links return. That item measured MTTR, not the exposure window. The same brief wrote \"over 2,300 PLCs altered\"; split properly it was two waves, two device families, two effects — roughly 2,000 MicroLogix password-locked against their operators, and roughly 300 CompactLogix silently reconfigured.\n\n**The problem**\n\nIndustrial cyber numbers this year contain a glaring contradiction. Dragos counted 1,266 industrial ransomware incidents in Q3 2026, up about 11% quarter on quarter, manufacturing at 69% and 876 claimed victim organisations — all records. The same analysis states that not one case reached Stage 2 of the ICS Cyber Kill Chain or directly manipulated a control system. Production stopped; the attacker never touched production. So who pressed stop? The defender did. That is this week's subject: the cost of halting physical output has collapsed, because the attacker no longer has to cause damage. He only has to make detection credible; the defender's own containment doctrine does the rest.\n\n**How the mechanism works**\n\nFour links. First, the trigger: what the attacker needs is not control-layer access but a signal strong enough that the operator dares not keep running. Transnet detected malware on 12/4, isolated its Navis servers, and five container terminals stopped. Whether any control device was touched has never been explained. Second, amplification: IT/OT coupling is procedural, not network-level. Without a TOS there are no stowage instructions, no release numbers, no gate clearance — the cranes are fine, but nobody knows where the boxes go. Third, legal conversion: past a certain duration the operator declares force majeure, a switch written for storms, strikes and war. It suspends performance obligations without extinguishing liability, and standard port terms typically exclude demurrage and lost profit anyway, so an exporter can win the force majeure argument and still recover nothing. Fourth, and least noticed: neither the lifespan of that switch nor its release condition is tied to cargo. The damage starts moving downstream after the attack ends.\n\n**The evidence**\n\nThree sets of numbers pin the chain down. One: output stops without the attacker reaching control. Dragos Q3 — 1,266 incidents, 876 manufacturing victims, zero at Kill Chain Stage 2; OT-ecosystem suppliers logged 116 incidents, essentially flat against Q2's 117. Two: when an attacker does reach control, no exploit is required. TURNTAG worked against internet-exposed Rockwell controllers accepting unauthenticated CIP writes, with Dragos reporting tag values changed on roughly 97% of targeted devices. CISA's 7/30 prescription — take PLCs off the internet, route remote access through a VPN or gateway, keep a known-clean PLC image — is itself a downgrade: it assumes you can run manually. Three: the order of magnitude. The UK's CMC put the Jaguar Land Rover incident at about £1.9bn to the UK economy across more than 5,000 organisations, the costliest in British history, and said explicitly that the loss came from halted output. To this day JLR has never said what kind of attack it suffered. The largest known cyber loss on record has a blank in the technical-cause field.\n\n**How each side tells it**\n\nWashington frames this as exposure. CISA and EPA, on 7/22 and 7/30, defined the problem as things being on the internet that should not be, and prescribed disconnection, VPNs, clean images and manual operation. EPA's Jess Kramer talks about safe drinking water, not contractual liability. What Washington actually worries about is the adversary using water utilities as a psychological target — a boil-water notice is itself the effect, and that notice is generated by the response, not by contaminated water. Brussels frames this as notification and accountability: NIS2 places port managing bodies in the Annex I high-criticality transport sector, Article 23 demands a 24-hour early warning, a 72-hour notification and a one-month final report, and Article 20 pins responsibility on the management body. Europe's priority is not who attacked but who said what inside the deadline. Beijing frames this as production safety: MIIT's ICS Cybersecurity Protection Guide splits industrial cyber into management, technical controls, operations and accountability across 33 baseline requirements, and the 2026 annual circular still sits inside the \"safe production\" frame. That wording matters — in the Chinese framework a production stoppage is itself the accident, so the default is not \"shut down and investigate\" but \"do not interrupt, and name who is responsible.\" Pretoria frames this as crisis management: the Department of Transport called it serious, Minister Creecy demanded a direct briefing from Transnet's group CEO, and TPT's Jabu Mdaki defended the precautions and said Navis is migrating to a more secure platform — while the exporters' forum simply said factories are standing still. Taipei frames this as joint defence: the Cyber Security Management Act enforcement rules were amended in January to move the competent authority to MODA's Administration for Cyber Security and require CISOs at designated critical infrastructure providers, and Taiwan International Ports Corporation signed a joint-defence MOU with the Investigation Bureau in November. What each most resents in the other: Washington thinks Europe spends on reporting instead of disconnection; Brussels resents US firms not speaking on the EU clock; Beijing objects to precautionary shutdown being normalised, because that logic inside China's output system amounts to self-sanctioning; Pretoria asks who pays for the backlog; Taipei asks whether the same TOS and the same exposed asset classes have a second list sitting in Taiwanese ports.\n\n**Forecasts and indicators, 3–6 months**\n\nCore judgement: the centre of gravity in industrial cyber is moving from \"stop the adversary reaching the control layer\" to \"stop having to shut yourself down for safety\" — and the adversary's objective function is no longer maximum destruction but minimum-cost triggering of your containment decision. (1) By 1/31: whether \"zero cases at Kill Chain Stage 2\" survives into Dragos's Q4 and annual review. One Stage-2 case and this judgement drops a level. (2) By 3/31: whether any operator states publicly that it halted on detection rather than on control-layer compromise. Every large incident has a blank in that field, the weakest joint in the argument. (3) By 3/31: the formal lifting date and stated reason for Transnet's force majeure, and whether a first exporter claim appears — that tells you whether the switch transfers liability or merely notifies. (4) By 6/30: the first NIS2 Article 23 penalty for reporting without halting, or halting without reporting on time. (5) By 6/30: whether the next Censys or Forescout sweep shows the exposed Rockwell controller count actually falling — the only hard test of whether the official prescription works. (6) By 6/30: whether Taiwan writes precautionary shutdown into critical-infrastructure response rules, or the ports corporation discloses its TOS fallback and manual-operation thresholds.\n\n**Where I am most likely wrong**\n\nFirst and heaviest: every number here is search-engine paraphrase. dragos.com and labs.cloudsecurityalliance.org failed DNS resolution outright in this session — the eleventh consecutive edition — so I read no primary page from Dragos, Censys, CISA or the CMC. Sources disagree on whether Transnet declared force majeure on 12/6 or 12/7, and on TURNTAG's wave dates and device counts. Treat all of it as pending verification. Second, \"no Stage 2 observed\" is leak-site and disclosure tracking, not a population measurement, and control-layer compromise is precisely what a victim least wants to disclose. If that zero is disclosure bias, my premise collapses. Third, I describe the self-inflicted shutdown as a failure mode, but it may simply be correct: halting when you do not know how deep the adversary went trades computable operating loss for incomputable safety risk. The honest contrary reading is that this is risk pricing working, not a gap. Fourth, I linked the notification clock to the shutdown decision, but no regulator or operator has said that — and South Africa, not subject to NIS2, shut down anyway. Fifth, I did not finish the insurance layer: LMA5403 writes back non-malicious cyber events, and a precautionary shutdown is the operator's own decision following a malicious one. I found no clear statement of which side that falls on, and it could overturn the downstream-transmission path entirely. Sixth, Transnet recovered in about four days this time against 11 days of force majeure in 2021. If the trend is converging, I have written up a narrowing mechanism as a widening one."
+  }
+}

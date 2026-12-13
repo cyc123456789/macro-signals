@@ -2,6 +2,15 @@
   "updated": "2026-12-14",
   "reports": [
     {
+      "file": "reports/2026-12-14-weekly.json",
+      "kind": "weekly",
+      "date": "2026-12-14",
+      "title": {
+        "zh": "停機那一下是防守方自己按的：Dragos第三季1,266起工業勒索沒有一起碰到控制層，而Transnet五座貨櫃站12/11復工當天，不可抗力還掛著——解除條件綁的是客戶連線，不是貨動不動",
+        "en": "The shutdown is the defender's own hand on the switch: none of Dragos's 1,266 Q3 industrial ransomware cases reached the control layer, and Transnet's five terminals reopened 12/11 with force majeure still standing — lifted on IT links, not on cargo"
+      }
+    },
+    {
       "file": "reports/2026-12-14-brief.json",
       "kind": "brief",
       "date": "2026-12-14",

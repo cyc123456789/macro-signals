@@ -5346,6 +5346,138 @@
       },
       "category": "tech",
       "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Force Majeure",
+      "zh": "不可抗力",
+      "expansion": "Force Majeure (contractual clause)",
+      "def": {
+        "zh": "契約中約定的免責條款：當颱風、戰爭、罷工等當事人無法控制的事件使履約受阻時，暫停或免除履約義務。它暫停義務但不自動免除責任，且典型港口與運送條款往往另行排除滯期費與利潤損失，因此宣告不可抗力與取得賠償是兩件事。近年因資安事件而宣告者增加，但司法實務對「網路攻擊是否構成不可抗力」幾無判決可循，且宣告方自身防護是否足夠通常會成為爭點。",
+        "en": "A contractual clause suspending or excusing performance when events beyond a party's control — storms, war, strikes — prevent it. It suspends obligations without automatically extinguishing liability, and standard port and carriage terms often separately exclude demurrage and lost profit, so declaring force majeure and recovering damages are two different things. Declarations following cyber incidents are increasing, but there is almost no case law on whether a cyberattack qualifies, and the declaring party's own security adequacy is typically contested."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "ICS Cyber Kill Chain",
+      "zh": "工控網路攻擊鏈",
+      "expansion": "ICS Cyber Kill Chain (SANS two-stage model)",
+      "def": {
+        "zh": "SANS提出的兩階段工控攻擊模型。第一階段為傳統入侵與立足（偵察、投遞、利用、建立C2、資料竊取）；第二階段才是針對實體製程的作業：取得工程環境知識、開發並測試針對特定控制邏輯的能力、最終執行使實體設備行為改變的攻擊。分析報告說某案例「未進入第二階段」，意思是對手始終沒有具備或施展直接操控製程的能力。",
+        "en": "SANS's two-stage model of ICS intrusions. Stage 1 is conventional intrusion and foothold (reconnaissance, delivery, exploitation, C2, exfiltration); Stage 2 is the process-oriented work: acquiring engineering knowledge of the plant, developing and testing a capability against specific control logic, and finally executing an attack that changes physical equipment behaviour. When an analysis says a case 'did not reach Stage 2', it means the adversary never held or exercised the ability to manipulate the process directly."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "CIP",
+      "zh": "通用工業協定",
+      "expansion": "Common Industrial Protocol",
+      "def": {
+        "zh": "ODVA制定的工業自動化應用層協定，EtherNet/IP、DeviceNet、ControlNet皆以其為基礎，廣泛用於Rockwell／Allen-Bradley控制器。與Modbus、DNP3相同，CIP在設計上沒有原生的身分驗證與加密，若控制器直接暴露在網際網路上，讀寫tag、變更設定等操作可在未經認證的情況下完成——合法工程寫入與惡意寫入在封包層難以區分。",
+        "en": "An application-layer industrial automation protocol defined by ODVA, underlying EtherNet/IP, DeviceNet and ControlNet and widely used on Rockwell/Allen-Bradley controllers. Like Modbus and DNP3 it carries no native authentication or encryption, so a controller exposed directly to the internet can accept tag reads/writes and configuration changes without authentication — making legitimate engineering writes and malicious ones hard to distinguish at packet level."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "EtherNet/IP",
+      "zh": "工業乙太網路協定",
+      "expansion": "EtherNet/IP (Ethernet Industrial Protocol)",
+      "def": {
+        "zh": "把CIP封裝在標準乙太網路與TCP/UDP之上的工業網路協定，由ODVA維護，是Rockwell／Allen-Bradley生態系的主要通訊方式，預設埠為TCP/44818與UDP/2222。網路掃描商（如Censys、Shodan）常以其回應特徵辨識並計數對外暴露的Rockwell控制器。",
+        "en": "An industrial network protocol that encapsulates CIP over standard Ethernet and TCP/UDP, maintained by ODVA and the primary transport of the Rockwell/Allen-Bradley ecosystem, typically on TCP/44818 and UDP/2222. Internet scanners such as Censys and Shodan commonly fingerprint and count internet-exposed Rockwell controllers from its responses."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "NIS2",
+      "zh": "歐盟網路與資訊系統安全指令第二版",
+      "expansion": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union",
+      "def": {
+        "zh": "歐盟2022年通過、取代原NIS指令的網路安全法規架構。附件一列出「高關鍵性」部門，運輸類中包含港口管理機構及其港埠設施、船舶交通服務業者。第20條將資安責任掛到管理階層、第21條課予風險管理措施義務、第23條規定重大事件須於知悉後24小時內提出早期預警、72小時內正式通報、一個月內提交結案報告。各成員國須以國內法轉換，細節因國而異。",
+        "en": "The EU's 2022 cybersecurity framework replacing the original NIS Directive. Annex I lists 'high criticality' sectors, with transport including port managing bodies, their port facilities and vessel traffic service operators. Article 20 places accountability on the management body, Article 21 imposes risk-management measures, and Article 23 requires an early warning within 24 hours of awareness of a significant incident, a formal notification at 72 hours and a final report within one month. Member states transpose it into national law, so details vary."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Navis",
+      "zh": "Navis（碼頭作業系統產品）",
+      "expansion": "Navis (terminal operating system, now part of Accex/Kaleris lineage)",
+      "def": {
+        "zh": "全球市佔最高的碼頭作業系統（TOS）產品系列，用於貨櫃碼頭的船席規劃、堆場配置、機具調度、閘口放行與提領作業。碼頭的起重與搬運機具本身未必受影響，但失去TOS等於失去「哪一只櫃子該往哪裡去」的指令來源，因此TOS中斷通常直接等同碼頭停擺。Transnet於2021年與2026年兩度因資安事件隔離Navis伺服器而宣告不可抗力。",
+        "en": "The most widely deployed terminal operating system (TOS) product line, used at container terminals for berth planning, yard allocation, equipment dispatch, gate clearance and release. Cranes and handling equipment may be untouched, but losing the TOS means losing the source of instructions for where each box goes, so a TOS outage usually equals a terminal stoppage. Transnet isolated its Navis servers and declared force majeure after cyber incidents in both 2021 and 2026."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Dragos",
+      "zh": "Dragos（工控資安公司）",
+      "expansion": "Dragos, Inc.",
+      "def": {
+        "zh": "專注於工業控制系統與OT環境的美國資安公司，以威脅集群命名（如STRUVITE、BAUXITE、VOLTZITE，均採礦物名）、季度工業勒索分析與年度ICS威脅回顧著稱。其統計多來自洩露網站與公開揭露追蹤，屬於可觀測樣本而非母體普查，引用時須注意揭露偏誤。",
+        "en": "A US cybersecurity firm focused on industrial control systems and OT environments, known for naming threat clusters after minerals (STRUVITE, BAUXITE, VOLTZITE), for quarterly industrial ransomware analyses and an annual ICS threat review. Its counts come largely from leak-site and public-disclosure tracking — an observable sample rather than a census — so disclosure bias matters when citing them."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Forescout",
+      "zh": "Forescout（資安公司，研究單位為Vedere Labs）",
+      "expansion": "Forescout Technologies / Vedere Labs",
+      "def": {
+        "zh": "以裝置可視性與網路存取控制起家的美國資安公司，其研究單位Vedere Labs定期發布IoT與OT暴露面掃描與漏洞研究。不同掃描商因指紋規則、資料來源與掃描時點不同，對同一類裝置的暴露數量常有數個百分點的差距，比較時須注意口徑。",
+        "en": "A US cybersecurity company originating in device visibility and network access control; its research arm Vedere Labs regularly publishes IoT and OT exposure scans and vulnerability research. Different scanners produce counts for the same device class that diverge by several percent because of fingerprint rules, data sources and timing, so methodology matters when comparing."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "CMC",
+      "zh": "網路事件監測中心（英國）",
+      "expansion": "Cyber Monitoring Centre",
+      "def": {
+        "zh": "英國2025年2月成立的獨立機構，仿照颶風分級的做法，為英國境內的重大資安事件評定等級並估算經濟損失，供保險、企業與政策參考。其估算以建模為基礎、建立在對事件性質的假設之上，當受害企業未公開攻擊細節時，不確定性會顯著上升。",
+        "en": "An independent UK body established in February 2025 that categorises significant cyber events affecting the UK and estimates their economic cost, modelled loosely on hurricane classification, for insurers, businesses and policymakers. Its estimates are model-based and rest on assumptions about the nature of the event, so uncertainty rises sharply when the victim does not disclose attack details."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "TPT",
+      "zh": "Transnet港口碼頭公司",
+      "expansion": "Transnet Port Terminals",
+      "def": {
+        "zh": "南非國營運輸集團Transnet旗下負責碼頭裝卸作業的事業部，營運德班、開普敦、恩夸拉、伊莉莎白港等主要貨櫃站。2021年7月遭勒索軟體攻擊、2026年12月再度因惡意軟體隔離Navis系統，兩次均就多座貨櫃站宣告不可抗力。民營的Durban Gateway碼頭不在其營運範圍內。",
+        "en": "The division of South Africa's state-owned Transnet group responsible for terminal handling operations, running the main container terminals at Durban, Cape Town, Ngqura and Port Elizabeth. It suffered a ransomware attack in July 2021 and isolated its Navis system again after a malware incident in December 2026, declaring force majeure across multiple container terminals on both occasions. The privately run Durban Gateway terminal is outside its operations."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Demurrage",
+      "zh": "滯期費",
+      "expansion": "Demurrage",
+      "def": {
+        "zh": "船舶或貨櫃超過約定的免費作業或留置時間後，由承租方或貨主向船東、碼頭或承運人支付的補償費用。港口壅塞或碼頭停擺時金額可迅速累積，但許多港口與碼頭的標準條款在不可抗力條款之外另行排除滯期費與利潤損失的求償，因此出口商可能在不可抗力爭點上獲勝、在求償上一無所得。",
+        "en": "Compensation payable by a charterer or cargo interest to the shipowner, terminal or carrier when a vessel or container exceeds the agreed free working or detention time. It accrues fast during port congestion or a terminal stoppage, but many standard port and terminal terms separately exclude demurrage and lost-profit claims alongside the force majeure clause, so an exporter can win the force majeure point and still recover nothing."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Precautionary Shutdown",
+      "zh": "預防性停機",
+      "expansion": "Precautionary Shutdown (containment-driven outage)",
+      "def": {
+        "zh": "資安事件應變中，營運方在尚未確認對手是否觸及生產或控制系統的情況下，主動隔離網路、關閉系統或停止產線的決策。多數大型工業資安事件的產出中斷是由此產生，而非由惡意軟體直接造成；它用可計算的營運損失換掉不可計算的安全風險，但也使攻擊者只需讓偵測成立、無須造成實際破壞，即可取得癱瘓效果。",
+        "en": "The decision during incident response to isolate networks, shut systems down or stop production lines before it is established whether the adversary reached production or control systems. Most output interruption in large industrial cyber incidents is produced this way rather than by malware directly: it trades computable operating loss for incomputable safety risk, but it also means an attacker need only make detection credible, not cause actual damage, to achieve a disruptive effect."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-14"
     }
   ]
 }
