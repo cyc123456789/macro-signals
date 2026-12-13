@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5269,6 +5269,83 @@
       },
       "category": "cyber",
       "first_seen": "2026-12-12"
+    },
+    {
+      "term": "Kingdom Tower",
+      "zh": "Kingdom Tower（利雅德地標大樓）",
+      "expansion": "Kingdom Centre Tower, Riyadh",
+      "def": {
+        "zh": "利雅德市中心的地標摩天大樓，本站2026/12/14報告記錄胡塞武裝12/9以飛彈或無人機擊中該建築、造成13人受傷，是本輪交火以來第三次命中利雅德市中心地標（繼兩次命中Faisaliah Tower後）。",
+        "en": "A landmark skyscraper in central Riyadh; this site's 2026/12/14 report logs Houthi forces striking it with a missile or drone on 12/9, wounding 13 — the third hit on a central Riyadh landmark this round, after two earlier strikes on the Faisaliah Tower."
+      },
+      "category": "military",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "KN-23",
+      "zh": "KN-23（北韓短程彈道飛彈）",
+      "expansion": "KN-23 (North Korean short-range ballistic missile)",
+      "def": {
+        "zh": "北韓研發的近似俄製伊斯坎德爾（Iskander）彈道軌跡的短程彈道飛彈，具延伸射程與機動變軌能力；本站2026/12/14報告記錄南韓軍方研判北韓12/9試射的飛彈為其延伸射程版本。",
+        "en": "A North Korean short-range ballistic missile with a quasi-ballistic, maneuverable trajectory resembling Russia's Iskander, fielded in an extended-range variant; this site's 2026/12/14 report logs South Korea's military assessing North Korea's 12/9 test as this extended-range type."
+      },
+      "category": "military",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "IAEA",
+      "zh": "IAEA（國際原子能總署）",
+      "expansion": "International Atomic Energy Agency",
+      "def": {
+        "zh": "聯合國體系下負責核能安全與核不擴散核查的國際機構；本站2026/12/14報告記錄其總幹事Rafael Grossi公開表示北韓核武計畫「正快速成長」、不排除籌備第七次核試。",
+        "en": "The UN-system body responsible for nuclear safety and non-proliferation verification; this site's 2026/12/14 report logs Director General Rafael Grossi publicly saying North Korea's nuclear program is 'growing fast' and that a seventh test cannot be ruled out."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Shiyan-33",
+      "zh": "Shiyan-33（中國實驗衛星）",
+      "expansion": "Shiyan-33 (Chinese experimental satellite)",
+      "def": {
+        "zh": "中國2026年3月自酒泉發射的一顆實驗衛星；本站2026/12/14報告記錄美軍印太司令部指控該衛星10月間曾對一枚自地面發射的飛彈發射攔截彈，若屬實將是查核範圍內首次公開揭露的太空載具對地攔截測試，但證據鏈極薄、僅有軌道追蹤公司LeoLabs觀測到的軌道調整作為間接佐證。",
+        "en": "A Chinese experimental satellite launched from Jiuquan in March 2026; this site's 2026/12/14 report logs a US INDOPACOM allegation that the satellite fired an interceptor at an Earth-launched missile in October — if accurate, the first publicly disclosed space-based interception test within this check's reach, though the evidence chain is thin, resting only on an orbital adjustment tracking firm LeoLabs observed as circumstantial corroboration."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "SBI",
+      "zh": "SBI（天基攔截器）",
+      "expansion": "Space-Based Interceptor",
+      "def": {
+        "zh": "部署於軌道上、用於在飛彈助推或滑翔階段進行攔截的武器系統，是美國「金穹」（Golden Dome）飛彈防禦架構的核心構件之一；本站2026/12/14報告記錄美國空軍部長Meink宣布太空軍將於2027年進行原型SBI的在軌測試。",
+        "en": "A weapon system deployed in orbit to intercept a missile during its boost or glide phase, a core component of the US's Golden Dome missile-defense architecture; this site's 2026/12/14 report logs Air Force Secretary Meink announcing the Space Force will conduct an on-orbit test of a prototype SBI in 2027."
+      },
+      "category": "military",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "Golden Dome",
+      "zh": "金穹（美國飛彈防禦架構）",
+      "expansion": "Golden Dome (US missile defense architecture)",
+      "def": {
+        "zh": "美國正在推進的多層飛彈防禦架構，整合天基攔截器（SBI）等多種系統，用以應對彈道、巡弋與高超音速飛彈威脅；本站2026/12/14報告記錄其下一個可觀察的真實進度檢查點是國會2027財年撥款，而非官員的口頭宣示。",
+        "en": "A multi-layered US missile-defense architecture under development, integrating systems including Space-Based Interceptors (SBIs) to counter ballistic, cruise and hypersonic missile threats; this site's 2026/12/14 report logs that its next real, observable progress checkpoint is FY2027 congressional appropriations, not an official's forum remarks."
+      },
+      "category": "military",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "term": "LeoLabs",
+      "zh": "LeoLabs（商用太空追蹤公司）",
+      "expansion": "LeoLabs (commercial space-tracking company)",
+      "def": {
+        "zh": "一家以地面雷達網路追蹤低地球軌道物體的商用太空態勢感知公司；本站2026/12/14報告記錄其觀測到中國Shiyan-33衛星在據稱的攔截測試時間點附近出現軌道高度調整，但這僅為間接佐證，無法直接證明有物體自衛星釋放。",
+        "en": "A commercial space-situational-awareness company that tracks low-Earth-orbit objects via a ground-based radar network; this site's 2026/12/14 report logs its observation of an orbital altitude adjustment on China's Shiyan-33 satellite around the alleged interception-test window, though this is only circumstantial corroboration, not direct proof anything was released from the satellite."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-14"
     }
   ]
 }

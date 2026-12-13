@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "reports": [
+    {
+      "file": "reports/2026-12-14-brief.json",
+      "kind": "brief",
+      "date": "2026-12-14",
+      "title": {
+        "zh": "G20邁阿密峰會（12/14-15）倒數不到72小時，基輔市中心汽車炸彈炸死副司令官Sirchenko准將、札波羅熱一輛巴士遭蓄意擊中炸死20人，第六次確認「外交日曆是落後指標」；同一週，胡塞武裝12/9再度命中利雅德地標Kingdom Tower（13傷），沙特聯軍隨即對沙那、塔伊茲、薩達發動大規模空襲，兩個互不相關的戰場同步驗證同一個框架；金正恩結束其15年來首次中國國是訪問數日後，北韓12/9、12/10連兩天恢復中斷近40天的飛彈試射；路透12/4引述美軍印太司令部司令稱中國Shiyan-33衛星10月曾對地面飛彈發射攔截彈，美國空軍部長12/8隨即宣布2027年天基攔截器在軌測試計畫；Cisco 12/9揭露9月以來第三個遭實際利用的Secure Email Gateway root漏洞",
+        "en": "Less Than 72 Hours Before the Miami G20 (12/14-15), a Car Bomb Kills Brig. Gen. Sirchenko in Central Kyiv and a Deliberately Struck Bus Kills 20 in Zaporizhzhia — a Sixth Confirmation That 'the Diplomatic Calendar Is a Lagging Indicator'; the Same Week, Houthi Forces Again Hit Riyadh's Kingdom Tower on 12/9 (13 Wounded), Drawing Large-Scale Saudi-Coalition Airstrikes on Sanaa, Taiz and Saada — Two Unrelated Battlefields Confirming the Same Framework at Once; Days After Kim Jong Un's First State Visit to China in 15 Years, North Korea Resumes Missile Tests on Two Consecutive Days, 12/9 and 12/10, After a Nearly 40-Day Pause; Reuters Reports 12/4 That China's Shiyan-33 Satellite Fired an Interceptor at a Ground-Launched Missile in October, as the US Air Force Secretary Announces 12/8 a 2027 On-Orbit Space-Based Interceptor Test; and Cisco Discloses 12/9 the Third Exploited Secure Email Gateway Root Flaw Since September"
+      }
+    },
     {
       "file": "reports/2026-12-12-brief.json",
       "kind": "brief",
