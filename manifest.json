@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "reports": [
+    {
+      "file": "reports/2026-12-16-brief.json",
+      "kind": "brief",
+      "date": "2026-12-16",
+      "title": {
+        "zh": "G20邁阿密峰會同一個48小時給出兩個方向相反的答案：由中國、巴西、俄羅斯、印尼與非盟抵制的聯合宣言可能是2008年峰會機制創立以來首次難產，川普與普丁兩人就能拍板的停火卻多加了一段12/24-26耶誕節停火窗口；同一場峰會上，拉夫羅夫12/15反指基輔是「納粹政權」、義大利總理梅洛尼公開說澤倫斯基本該受邀；胡塞控制的沙巴通訊社稱沙特聯軍12/11空襲薩達一處拘留設施造成55至57人死亡，沙特未證實也未否認；CISA與FBI 12/1、12/5-6首度以政府名義列名ARTEX等「代理式攻擊框架」實際用於攻擊聯邦機關，一份顧問報告稱其中一起已歸因中國關聯駭客Storm-0940；F5 12/9揭露自家AI安全產品AI Guardrails本身即存在已遭利用的SSRF漏洞",
+        "en": "The Same 48 Hours at the Miami G20 Give Opposite Answers: a Joint Declaration Opposed by China, Brazil, Russia, Indonesia and the African Union May Be the First to Fail Since the Summit Format Began in 2008, While a Ceasefire Needing Only Trump and Putin's Say-So Gains a New 12/24-26 Christmas Window; at the Same Summit, Lavrov Calls Kyiv a 'Nazi Regime' on 12/15 and Italy's Meloni Publicly Says Zelensky Should Have Been Invited; Houthi-Run Saba News Says a 12/11 Saudi-Coalition Strike on a Saada Detention Facility Killed 55 to 57, Which Saudi Arabia Has Neither Confirmed nor Denied; CISA and FBI Jointly Name ARTEX and Other 'Agentic Offensive Frameworks' in Government Advisories for the First Time on 12/1 and 12/5-6, With a Consultancy Report Attributing One Campaign to China-Linked Storm-0940; and F5 Discloses 12/9 That Its Own AI-Safety Product AI Guardrails Itself Carries an Already-Exploited SSRF Flaw"
+      }
+    },
     {
       "file": "reports/2026-12-14-weekly.json",
       "kind": "weekly",

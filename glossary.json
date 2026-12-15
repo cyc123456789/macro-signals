@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5478,6 +5478,28 @@
       },
       "category": "cyber",
       "first_seen": "2026-12-14"
+    },
+    {
+      "term": "MFN",
+      "zh": "最惠國待遇",
+      "expansion": "Most-Favoured-Nation",
+      "def": {
+        "zh": "WTO體系核心的非歧視原則（源自GATT第一條）：一國對任一貿易夥伴提供的優惠待遇，必須同等適用於所有其他WTO會員，不得差別對待。單邊、針對特定國家的「對等關稅」在法理上即與此原則相牴觸。",
+        "en": "The WTO's core non-discrimination rule (GATT Article I): any trade concession one member grants to another must be extended to all other WTO members equally. Country-specific, unilateral 'reciprocal' tariffs sit in legal tension with this principle."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "term": "SSRF",
+      "zh": "伺服器端請求偽造",
+      "expansion": "Server-Side Request Forgery",
+      "def": {
+        "zh": "一類漏洞類型：攻擊者誘導伺服器對攻擊者指定的內部或外部位址發出請求，常被用來存取原本不應對外暴露的內部網路服務、雲端中介資料或管理介面。",
+        "en": "A vulnerability class in which an attacker induces a server to make requests to an attacker-chosen internal or external address, commonly used to reach internal network services, cloud metadata endpoints, or management interfaces that should not otherwise be exposed."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-16"
     }
   ]
 }
