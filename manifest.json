@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "reports": [
+    {
+      "file": "reports/2026-12-18-brief.json",
+      "kind": "brief",
+      "date": "2026-12-18",
+      "title": {
+        "zh": "G20多拉宣言12/15出爐：12/16報告預留的「若產出聯合文本就需立刻撤回」伏筆應驗——19個會員國與17個受邀國背書、只有巴西未署名、南非遭排除在外，中國反而簽了字；同一週，BIS背面供電新規12/15生效、取消台灣與以色列的STA例外資格，直接卡住台積電的EDA授權，Nvidia同日被路透曝自行喊停四款本身合法合規的對中晶片出貨；捷克總理Babis12/15證實內政部遭滲透17個月才被發現，入口是警察體系內一個工會伺服器；路透衛星影像證實胡塞稱遭空襲的薩達拘留設施確有新損毀，但55至57人死亡的數字仍只有衝突一方說法；俄國防部12/14公告的12/24-26耶誕停火窗口尚未到來，同一週烏克蘭能源部通報近150起對能源設施攻擊；阿姆斯特丹史基浦機場進場航線GPS干擾後，保險與備援產業已開始收費因應",
+        "en": "The G20's Doral Declaration Lands 12/15, Triggering the Exact Withdrawal Condition the 12/16 Report Set for Itself: 19 Members Plus 17 Guest Nations Endorse It, Only Brazil Declines to Sign and South Africa Is Excluded, While China Signs After All; the Same Week, a BIS Backside-Power-Delivery Rule Takes Effect 12/15 Stripping Taiwan and Israel of Their STA Exception and Squeezing TSMC's EDA Tool Licensing, as Reuters Reports the Same Day That Nvidia Has Itself Halted Shipments of Four Export-Rule-Compliant Chip Models to China; Czech PM Babis Confirms 12/15 That the Interior Ministry Was Penetrated for 17 Months Before Detection, Through a Trade-Union Server Sitting Inside Police Infrastructure; Reuters Satellite Imagery Confirms Fresh Damage at the Saada Detention Facility Houthi Media Says Saudi Arabia Bombed, but the Claimed 55-57 Deaths Remain a Single Party's Account; Russia's 12/14-Announced 12/24-26 Christmas Truce Window Has Not Yet Arrived, as Ukraine's Energy Ministry Reports Nearly 150 Strikes on Energy Infrastructure the Same Week; and After GPS Jamming Hit Amsterdam Schiphol's Approach Corridors, Insurers and Backup-System Vendors Have Already Started Charging For It"
+      }
+    },
     {
       "file": "reports/2026-12-16-brief.json",
       "kind": "brief",

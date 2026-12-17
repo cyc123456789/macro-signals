@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5500,6 +5500,61 @@
       },
       "category": "cyber",
       "first_seen": "2026-12-16"
+    },
+    {
+      "term": "Doral Declaration",
+      "zh": "多拉宣言",
+      "expansion": "Doral Declaration",
+      "def": {
+        "zh": "2026年G20邁阿密峰會（12/14-15，地點位於佛州Doral）閉幕後發布的峰會文件。因巴西拒絕背書、南非遭排除在背書名單之外，未能以傳統「全體20個會員國一致同意」規格發布為正式G20聯合宣言，改由美方主導、其餘19個會員國與17個受邀國背書發布。內容確認「各國有主權選擇自身能源組合」、反對以糧食作為地緣政治武器、呼籲建立AI風險防範機制，但未提及烏克蘭戰爭、伊朗戰爭或氣候變遷——是G20峰會史上首份不提氣候變遷的峰會文件。",
+        "en": "The document issued at the close of the 2026 G20 Miami summit (12/14-15, held in Doral, Florida). Because Brazil refused to endorse it and South Africa was excluded from the endorsing list, it could not be issued as a traditional full-consensus (all 20 members) G20 joint declaration; instead the US-led text was endorsed by the other 19 members plus 17 invited guest nations. It affirms each nation's sovereign right to choose its own energy mix, opposes using food as a geopolitical weapon, and calls for AI-risk safeguards, but omits any mention of the Ukraine war, the Iran war, or climate change — the first G20 summit document in the forum's history with no mention of climate change."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "term": "EDA",
+      "zh": "電子設計自動化",
+      "expansion": "Electronic Design Automation",
+      "def": {
+        "zh": "用於設計、模擬與驗證積體電路的軟體工具類別，由Cadence、Synopsys等美國業者主導。先進製程（如背面供電）高度仰賴這類工具，使其授權與出口管制成為晶片製造鏈中、wafer本身之外的另一個可被卡住的節點。",
+        "en": "The category of software tools used to design, simulate and verify integrated circuits, dominated by US vendors such as Cadence and Synopsys. Advanced process nodes (such as backside power delivery) depend heavily on these tools, making their licensing and export control another chokepoint in the chip-manufacturing chain distinct from the wafer itself."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "term": "STA",
+      "zh": "策略性貿易授權",
+      "expansion": "Strategic Trade Authorization",
+      "def": {
+        "zh": "美國出口管制架構下的一種授權例外，允許受信任的盟邦（原包含台灣、以色列等）在免逐案申請許可證的條件下取得特定受管制品項。2026年12/15生效的背面供電相關規則，將台灣與以色列排除在此例外之外，使其業者須逐案申請授權。",
+        "en": "A license exception within the US export-control framework that lets trusted allied destinations (previously including Taiwan and Israel) receive certain controlled items without a case-by-case license. A backside-power-delivery-related rule that took effect 12/15, 2026 excluded Taiwan and Israel from this exception, requiring their companies to seek case-by-case licenses instead."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "term": "NUKIB",
+      "zh": "捷克國家網路與資訊安全局",
+      "expansion": "National Cyber and Information Security Agency (Czech Republic)",
+      "def": {
+        "zh": "捷克負責國家層級網路安全事務的主管機關。2025年5月曾正式將一起鎖定外交部的網路攻擊歸因於中國國家背景駭客集團APT31。在2026年12月內政部遭入侵一案中，反對黨公開批評總理Babis將矛頭指向該機關與前朝政府的處理方式。",
+        "en": "The Czech Republic's national cybersecurity authority. In May 2025 it formally attributed an attack on the Foreign Ministry to the China-state-linked threat actor APT31. In the December 2026 Interior Ministry intrusion, opposition parties publicly criticized Prime Minister Babis for directing blame toward this agency and the previous government's handling of it."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "term": "LVNL",
+      "zh": "荷蘭空中航管局",
+      "expansion": "Luchtverkeersleiding Nederland (Air Traffic Control the Netherlands)",
+      "def": {
+        "zh": "荷蘭負責空域與機場航管的法定機構。在2026年11月與12月兩度公開將史基浦機場進場航線的GPS訊號異常定性為「不排除是蓄意干擾」，並通報荷蘭數位基礎設施監理機關（RDI）展開調查。",
+        "en": "The statutory authority responsible for airspace and airport air-traffic control in the Netherlands. In November and December 2026 it twice publicly described GPS signal anomalies on approach routes to Schiphol Airport as plausibly deliberate jamming, and referred the matter to the Dutch digital-infrastructure regulator (RDI) for investigation."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-18"
     }
   ]
 }
