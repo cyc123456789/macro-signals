@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "reports": [
+    {
+      "file": "reports/2026-12-20-brief.json",
+      "kind": "brief",
+      "date": "2026-12-20",
+      "title": {
+        "zh": "荷姆茲與曼德海峽同週同步升溫：全球能源航運的兩個咽喉點首次疊加承壓",
+        "en": "Hormuz and Bab el-Mandeb flare up in the same week: the world's two energy-shipping chokepoints come under pressure at once for the first time"
+      }
+    },
     {
       "file": "reports/2026-12-18-brief.json",
       "kind": "brief",

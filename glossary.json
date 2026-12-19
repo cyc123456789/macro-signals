@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5555,6 +5555,28 @@
       },
       "category": "tech",
       "first_seen": "2026-12-18"
+    },
+    {
+      "term": "AFP",
+      "zh": "菲律賓武裝部隊",
+      "expansion": "Armed Forces of the Philippines",
+      "def": {
+        "zh": "菲律賓的正規軍事武裝力量，下轄陸海空三軍，是南海主權爭端中負責監測與通報中國海警、海上民兵船隻動態的主要官方機關。",
+        "en": "The regular military forces of the Philippines, comprising army, navy and air force branches; the principal official body that monitors and reports on Chinese coast guard and maritime-militia vessel activity in the South China Sea sovereignty dispute."
+      },
+      "category": "military",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "term": "WPS",
+      "zh": "西菲律賓海",
+      "expansion": "West Philippine Sea",
+      "def": {
+        "zh": "菲律賓官方對其專屬經濟區內南海海域的稱呼，涵蓋黃岩島、仁愛礁等爭議島礁，用以在論述上與中國的「南海」主權主張區隔。",
+        "en": "The Philippines' official name for the portion of the South China Sea within its exclusive economic zone, covering disputed features such as Scarborough Shoal and Second Thomas Shoal; used to rhetorically distinguish Manila's claims from China's broader South China Sea sovereignty assertions."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-20"
     }
   ]
 }
