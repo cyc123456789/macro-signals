@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-21",
+  "kind": "weekly",
+  "title": {
+    "zh": "管制從「貨」挪到「怎麼做」：12/15生效的晶背供電規則不碰晶片、不碰機台，只管EDA與配方——而台灣拿不到豁免的理由，是它永遠進不了瓦聖納",
+    "en": "The control moved from the good to the know-how: the 12/15 backside-power rule touches neither chips nor tools, only EDA and recipes — and Taiwan's missing exemption comes down to a regime it can never join"
+  },
+  "focus": {
+    "zh": "大家都在問台積電A16會不會被卡。問錯了層次：規則明文不管成品晶片、沒動外國直接產品規則、也沒納入機台，所以它卡不住台灣的量產線；它卡的是客戶的設計流程——把美國EDA工具與製程技術輸往台灣改成逐案審查。真正的約束不是否准，是時間（BIS 2025年平均62天，2022年是37天）與可交易性（2025年5月開、7/2關，換到的是中國加速稀土審批）。而台灣拿不到豁免不是因為不夠可信，是因為A:5那張表的底層是瓦聖納與北約的正式會籍，台灣因為主權爭議結構性地進不去。",
+    "en": "Everyone is asking whether TSMC's A16 gets blocked. Wrong layer: the rule explicitly leaves finished chips alone, does not amend the foreign direct product rules and does not cover equipment, so it cannot stop production in Taiwan. What it does is insert case-by-case review into the act of shipping American EDA tools and process technology into Taiwan. The binding constraint is not denial but time (BIS averaged 62 days in 2025 against 37 in 2022) and tradability (the same valve was switched on in May 2025 and off on 7/2, in exchange for faster Chinese rare-earth approvals). And Taiwan's missing exemption is not a trust rating: Country Group A:5 rests on Wassenaar and NATO membership, which Taiwan is structurally barred from holding."
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "台灣拿不到豁免的真正理由不是信任評等，是會籍：豁免綁在Country Group A:5，而A:5的底層是瓦聖納與北約正式會員——經濟部12/17自己把這句話說了出來",
+            "en": "Taiwan's missing exemption is not a trust rating, it is a membership problem: the carve-out is tied to Country Group A:5, whose underlying logic is Wassenaar and NATO membership — and Taiwan's own economics ministry said so out loud on 12/17"
+          },
+          "summary": {
+            "zh": "美國商務部BIS 12/11發布、12/15生效的暫行最終規則（Federal Register文件編號2026-25447），把晶背供電（BSPDN）的EDA軟體與開發生產技術列為新ECCN，原則上輸往全球都需要個案許可，只有部分國家可用許可例外。經濟部12/17發出四點說明：台灣既非瓦聖納協定成員也非北約成員，因此不適用該例外；美國法規中A:5多為國際出口管制體制的正式會員，台灣所在的A:6屬「夥伴」；台積電本身也在研發晶背供電並將率先在台量產；經濟部將透過既有管道向美方反映產業需求、爭取「更便利的措施」。以色列與新加坡同樣落在A:6，南韓與日本則在A:5那一側。",
+            "en": "BIS issued an interim final rule on 12/11, effective 12/15 (Federal Register doc 2026-25447), creating new ECCNs for backside power delivery (BSPDN) EDA software and for the technology to develop or produce such chips. A licence is required worldwide, with a carve-out for a limited group of allies. Taiwan's Ministry of Economic Affairs put out a four-point statement on 12/17: Taiwan belongs to neither the Wassenaar Arrangement nor NATO, so the exception does not reach it; Country Group A:5 is largely formal members of the multilateral regimes while Taiwan sits in A:6, a 'partner' tier; TSMC is developing its own backside power technology and will be first to mass-produce it in Taiwan; and the ministry will press Washington through existing channels for 'more convenient measures'. Israel and Singapore sit in A:6 as well. South Korea and Japan are on the other side of the line."
+          },
+          "implication": {
+            "zh": "這條線不是政策偏好，是法律資格，而台灣結構性地取不到那個資格——瓦聖納有俄羅斯這個參加國，且多數成員不承認中華民國，台灣不可能入會。換句話說，台灣最先進節點的設計流程要不要多一道逐案審查，取決於一個1996年為冷戰後常規武器管制設計、且以主權國家會籍為門檻的多邊機制。你在跟外國對話時可以直接用這句話：台灣不是被判定不可信，是被判定不是會員；而這兩件事在法律文本裡長得一模一樣，在政治意涵上完全不同。注意經濟部用的詞是「爭取更便利的措施」，不是「爭取豁免」——台北很清楚豁免要改的是會籍，不是政策。",
+            "en": "The line is drawn by legal eligibility, not by policy preference, and Taiwan cannot acquire that eligibility: Russia is a Wassenaar participating state and most members do not recognise the ROC, so membership is closed. Whether Taiwan's most advanced design flows carry an extra case-by-case licence step therefore rests on a 1996 arrangement built for post-Cold-War conventional arms control, gated on sovereign statehood. Use this line directly in a room with foreign officials: Taiwan was not judged untrustworthy, it was judged a non-member — identical in the regulatory text, entirely different in meaning. Note the ministry asked for 'more convenient measures', not for an exemption. Taipei knows an exemption would require changing membership, not policy."
+          },
+          "counterpoint": {
+            "zh": "「A:5＝瓦聖納＋北約」是方便的簡化，不完全準確：南非是瓦聖納參加國卻列在A:6，賽普勒斯與馬爾他是歐盟成員也在A:6，所以這條線更接近「北約＋」而不是任何單一條約的會員名冊。另外，A:6在EAR 740.20(c)(2)下本來就有一條較窄的STA通道，本期來源對「這批新ECCN是否完全排除A:6」說法互相矛盾——若通道仍在，「台灣完全沒有例外」這個前提就要修正。",
+            "en": "'A:5 equals Wassenaar plus NATO' is a convenient simplification and not strictly right: South Africa is a Wassenaar participating state yet sits in A:6, and Cyprus and Malta are EU members also in A:6, so the line is closer to 'NATO-plus' than to any single treaty's roster. A:6 also has a narrower STA route under EAR 740.20(c)(2), and this week's sources contradict each other on whether the new ECCNs close it. If that route survives, the premise that Taiwan has no exception at all needs correcting."
+          },
+          "source": "經濟部（中央社轉述）／MOEA statement via CNA",
+          "url": "https://news.cts.com.tw/cna/money/202612/202612173113121.html",
+          "terms": [
+            "STA",
+            "Wassenaar Arrangement",
+            "MOEA",
+            "Country Group A:5",
+            "Country Group A:6",
+            "EAR",
+            "BSPDN",
+            "ECCN",
+            "BIS"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "這條閥門2025年已經被示範過一次：5/23至5/29開、7/2關，換到的是中國加速稀土出口審批——EDA管制是目前所有管制工具裡最容易開關、也最容易被拿去交易的那一種",
+            "en": "This valve was already demonstrated once in 2025: switched on between 5/23 and 5/29, switched off on 7/2, and what it bought was faster Chinese rare-earth approvals — EDA controls are the most reversible, and most tradeable, instrument in the toolbox"
+          },
+          "summary": {
+            "zh": "2025年5月下旬，BIS分別去函Synopsys、Cadence與Siemens EDA，要求對中國銷售的特定EDA軟體與技術取得許可；Cadence說法是5/23，Synopsys說法是5/29，兩家公司公告的日期本身就不一致。同年7/2，Synopsys表示收到BIS來函，相關限制即刻撤銷；Cadence與Siemens EDA同步恢復對中供應。多家報導指出撤銷是美中貿易框架的一部分，美方同意放行EDA、乙烷與噴射引擎，交換條件是中國先加速關鍵礦物的出口審批。從實施到撤銷約六週。",
+            "en": "In late May 2025 BIS wrote to Synopsys, Cadence and Siemens EDA requiring licences for certain EDA software and technology sold into China; Cadence dates the action to 5/23 and Synopsys to 5/29, so the companies' own statements already disagree. On 7/2 Synopsys said it had received a BIS letter rescinding the restrictions with immediate effect, and all three resumed supply. Reporting ties the reversal to a trade framework in which Washington released EDA, ethane and jet engines in exchange for Beijing speeding up approvals for critical minerals. Six weeks from switch-on to switch-off."
+          },
+          "implication": {
+            "zh": "這是本期最值得你帶進對話的一條。所有人討論出口管制時預設的是棘輪——只會越收越緊。EDA這條線證明不是：它是目前唯一被公開示範可以在六週內反向操作的管制工具，因為軟體授權不像機台那樣有實體交付與安裝週期，開與關都只是一封信。對台灣的意義有兩層：第一，12/15的新規同樣是一封信就能改的東西，意見期之後完全可能出現對A:6的快速通道；第二，也是比較不舒服的那一層——既然這個閥門可以拿去換稀土，它也可以拿去換別的東西，而台灣的A16設計流程現在就在這個閥門後面。你要追蹤的不是管制清單，是交換清單。",
+            "en": "This is the line worth carrying into a conversation. Everyone discusses export controls as a ratchet that only tightens. The EDA track shows otherwise: it is the one instrument publicly demonstrated to run in reverse within six weeks, because software licensing has no physical delivery or installation cycle — switching it on or off is a letter. Two consequences for Taiwan. First, the 12/15 rule is equally a letter, and a fast lane for A:6 after the comment period is entirely possible. Second, and less comfortable: a valve that can be traded for rare earths can be traded for other things, and Taiwan's A16 design flows now sit behind it. Track the swap list, not the control list."
+          },
+          "counterpoint": {
+            "zh": "同一個先例也直接反駁本報告的悲觀讀法。2025年那次證明的是管制可以撤銷，而且撤銷得比實施更快；如果你據此推論「軟體管制本質上不穩定」，那麼對台灣而言合理的預期就不是封鎖，而是波動——而波動是可以用庫存、提前取證、雙軌設計流程去對沖的，封鎖不行。把這條規則讀成永久性的結構改變，可能高估了它的壽命。",
+            "en": "The same precedent also cuts against this report's pessimistic reading. 2025 showed controls can be rescinded, and rescinded faster than they were imposed. If software controls are inherently unstable, then the reasonable expectation for Taiwan is volatility rather than blockade — and volatility can be hedged with inventory, early licensing and dual design flows, while blockade cannot. Reading this rule as a permanent structural change may be overestimating its lifespan."
+          },
+          "source": "Synopsys／Cadence 公司說明（CNBC、Caixin Global 轉述）",
+          "url": "https://www.cnbc.com/2025/07/03/us-lifts-chip-software-curbs-on-china-amid-trade-truce-synopsys-says-.html",
+          "terms": [
+            "EDA",
+            "BIS",
+            "REE",
+            "EAR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "規則明文不碰成品晶片、沒動FDPR、也沒管機台：被管制的其實是Cadence與Synopsys，不是台積電——12/18報告那句「鎖住台積電的EDA授權」本期必須修正",
+            "en": "The rule explicitly leaves finished chips alone, does not touch the FDPR and does not cover equipment: the controlled parties are Cadence and Synopsys, not TSMC — and this site's 12/18 wording, that it 'locks up TSMC's EDA licensing', has to be corrected"
+          },
+          "summary": {
+            "zh": "新規建立兩個ECCN：3D007涵蓋「為具備晶背供電結構的IC專門設計的EDA軟體」，3E005涵蓋「開發或生產此類IC所需的技術」，包含製程配方。規則文本明示不改變成品IC的管制範圍——用BSPDN做出來的晶片不會因此被管。查核範圍內的分析一致指出，這條規則並未修改EAR第734部的外國直接產品規則，而是對「已受EAR管轄之物項」加上全球許可要求；同時BIS沒有把晶圓接合機、晶圓薄化設備等硬體納入。EDA市場高度集中：TrendForce 2024年數字為Synopsys 31%、Cadence 30%、Siemens EDA 13%，三家合計約74%，且三家的軟體都受EAR管轄。",
+            "en": "The rule creates two ECCNs: 3D007 for EDA software specially designed for ICs with backside power delivery structures, and 3E005 for technology required to develop or produce such ICs, process recipes included. The text states it does not change the scope of controls on finished ICs — a chip built with BSPDN is not caught because of it. Analyses within this week's check consistently note the rule does not amend the foreign direct product rules in EAR Part 734; it adds a worldwide licence requirement to items already subject to the EAR. BIS also left hardware such as wafer-to-wafer bonders and thinning systems out. EDA is concentrated: TrendForce's 2024 figures put Synopsys at 31%, Cadence at 30% and Siemens EDA at 13%, roughly 74% combined, and all three ship software subject to the EAR."
+          },
+          "implication": {
+            "zh": "把這三件事放在一起，結論是台積電在台灣量產A16並不需要美國的許可：台積電的Super Power Rail是台灣自己開發的技術，FDPR沒動，成品晶片沒被管。被加上一道手續的是美國EDA供應商把受管制軟體與技術送進台灣這個動作。對你做台股判斷的意義很具體：風險不在台積電的產能或資本支出那一欄，而在設計服務與IP這一層——世芯、創意這類做A16設計定案的公司，以及用A16投片的IC設計商，承受的是工具與PDK更新節奏被逐案審查打斷的風險。這也是本站需要自我修正的地方：12/18報告寫「卡住台積電的EDA授權」，把被管制人寫錯了一邊。",
+            "en": "Put the three together and TSMC does not need an American licence to mass-produce A16 in Taiwan: Super Power Rail is Taiwan-developed, the FDPR is untouched, and finished chips are out of scope. What gained a procedural step is the act of a US EDA vendor shipping controlled software and technology into Taiwan. For equity work the exposure sits in a specific place: not in TSMC's capacity or capex line, but one layer down, in design services and IP — the firms doing A16 tape-outs, such as Alchip and GUC, and the fabless customers taping out on A16, who carry the risk that tool and PDK refresh cycles get interrupted by case-by-case review. It is also where this site needs to correct itself: the 12/18 brief said the rule 'locks up TSMC's EDA licensing', which puts the controlled party on the wrong side."
+          },
+          "counterpoint": {
+            "zh": "反過來說，這個區分也可能被我做得太乾淨。台積電的製程技術確實是台灣開發的，但它的設計生態系不是：PDK、標準元件庫、EDA認證流程是台積電與美國EDA商共同開發的產物，其中有多少內容本身構成「受EAR管轄的美國技術」，沒有任何公開文件回答。如果共同開發的部分被判定為3E005，那麼「台積電不受管」這句話就會從正確變成天真。",
+            "en": "The distinction may also be too clean. TSMC's process technology is Taiwan-developed, but its design ecosystem is not: PDKs, standard cell libraries and EDA certification flows are co-developed with American vendors, and no public document says how much of that co-developed content is itself US technology subject to the EAR. If those pieces are classified as 3E005, 'TSMC is not the controlled party' moves from accurate to naive."
+          },
+          "source": "Federal Register 2026-25447（經 Tom's Hardware、SemiWiki 等二手分析轉述）",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+          "terms": [
+            "3D007",
+            "3E005",
+            "BSPDN",
+            "FDPR",
+            "ECCN",
+            "SPR",
+            "A16",
+            "Interim Final Rule",
+            "EDA",
+            "EAR"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "約束不是否准，是62天：BIS 2025年平均處理時間從2022年的37天拉長到62天，而美中貿易全國委員會調查中有66%的企業說等待超過法定的90天",
+            "en": "The constraint is not denial, it is 62 days: BIS's average licence processing time stretched from 37 days in 2022 to 62 in 2025, and 66% of firms in a USCBC survey say they waited past the 90-day statutory benchmark"
+          },
+          "summary": {
+            "zh": "BIS向國會提交的年度報告數字顯示，2025年處理約30,500件出口許可申請，平均處理時間62天，2024年為60天，2022與2023年分別是37天與38天——三年之內接近翻倍。15 CFR 750.4訂的法定基準是90天，BIS強調62天仍低於基準，並稱期間還經歷43天的政府停擺。但產業端的數字不一樣：美中貿易全國委員會的問卷顯示，95%的受訪企業在過去18個月遭遇冗長審查，66%表示等待時間已超過90天的法定要求；參議院銀行委員會少數黨則指2025年的處理件數比2019至2023年五年平均少了20%。新規的審查政策是逐案審查，BIS同時在規則中徵詢「外國可得性」意見。",
+            "en": "BIS's annual report to Congress shows roughly 30,500 licence applications processed in calendar 2025 at an average of 62 days, against 60 in 2024 and 37 and 38 days in 2022 and 2023 — close to a doubling in three years. The statutory benchmark under 15 CFR 750.4 is 90 days; BIS stresses that 62 is below it and notes a 43-day government shutdown in the period. Industry numbers differ: a US-China Business Council survey found 95% of respondents hit long reviews over the previous 18 months and 66% said waits had exceeded the 90-day requirement, while Senate Banking Committee Democrats say BIS processed 20% fewer applications in 2025 than the 2019-2023 five-year average. The new rule's review policy is case-by-case, and BIS is simultaneously soliciting comment on foreign availability."
+          },
+          "implication": {
+            "zh": "這是整個機制最實際的一環，也是最少被報導的一環。晶片設計的時間單位是tape-out排程、工具版本與PDK更新，這些事情的節奏以週計；一道平均62天、產業實感可能更久的審查插進去，不需要任何一件申請被否准，就能把一個節點的客戶導入時程整段往後推。你評估這件事時該問的不是「美國會不會准」，而是「准得夠不夠快、而且每次工具改版是不是都要重跑一次」。後面那個問題決定了這是一次性成本還是永久性稅。另外值得記住：BIS自己在規則裡徵詢外國可得性意見，等於官方承認還不確定這些東西在美國以外能不能取得。",
+            "en": "This is the most practical link in the chain and the least reported. Chip design runs on tape-out schedules, tool releases and PDK refreshes, measured in weeks. Insert a review averaging 62 days — and felt as longer by industry — and you can push a node's customer ramp back without a single application ever being denied. The question to ask is not whether Washington will approve, but whether it approves fast enough, and whether every tool revision restarts the clock. That second question decides whether this is a one-off cost or a permanent tax. Also worth keeping: BIS solicited comment on foreign availability inside the rule itself, which is the agency conceding it does not yet know whether these items can be had outside the United States."
+          },
+          "source": "BIS向國會年度報告（Export Compliance Daily、Legal 500 轉述）與美中貿易全國委員會調查",
+          "url": "https://www.legal500.com/intelligence/united-states/international-law/bis-fy2025-annual-report-signals-major-increase-in-export-enforcement",
+          "terms": [
+            "BIS",
+            "ECCN",
+            "EAR"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "unverified",
+          "title": {
+            "zh": "Nvidia同週停運本身合法的對中晶片，而且沒給理由——12/20報告寫的「四款」是SCMP的數字，路透原文用的是「數款」，本站先修正自己",
+            "en": "Nvidia halted China shipments of chips that are themselves legal, in the same week, and gave no reason — and the 'four models' figure this site printed on 12/20 is SCMP's, not Reuters', which said 'several'"
+          },
+          "summary": {
+            "zh": "路透12/14至12/15引述兩名知情人士報導，Nvidia已告知中國客戶暫停數款符合美國出口管制的AI晶片出貨，並取消新開發的RTX Pro 5500原定12月的交付；消息人士沒有說明原因，也沒說會停多久。SCMP另行報導稱至少四款機型受影響，「四款」這個數字來自SCMP而非路透。部分轉述提到L20與RTX Pro 6000D受影響、逾350億美元訂單受波及，Nvidia本身未公開說明，也未確認。同一週美國商務部長Lutnick原定12/17赴參議院銀行委員會就Nvidia與對中AI晶片管制作證。",
+            "en": "Reuters reported on 12/14-15, citing two people familiar with the matter, that Nvidia told Chinese customers it was suspending shipments of several AI chips that comply with US export controls, and cancelled December deliveries of the newly developed RTX Pro 5500. The sources gave no reason and no duration. SCMP separately reported at least four models affected; the 'four' is SCMP's figure, not Reuters'. Some relays name the L20 and RTX Pro 6000D and put more than $35bn of orders at risk. Nvidia has neither explained nor confirmed the halt. Commerce Secretary Lutnick was due before the Senate Banking Committee on 12/17 on Nvidia and AI chip controls."
+          },
+          "implication": {
+            "zh": "把這條放在本期主線旁邊會看到一個共同形狀：法律允許的事情，當事人自己先停了。原因不難理解——當審查是逐案、標準是個案判斷、而國會聽證與傳票正在進行，企業的風險函數會比法條本身更緊。對你的意義是，評估管制效果時只讀規則文本會系統性低估實際收縮幅度：真正決定出貨與不出貨的，是企業法務對「下一次解釋會怎麼寫」的預期。但要注意這一條的證據強度明顯低於本期其他各條——匿名消息來源、公司未證實、原因未知，我把它標為unverified，而它同樣可能是純商業決策。",
+            "en": "Set beside this report's main line and a shape repeats: the party stops doing what the law still permits. The reason is not mysterious — when review is case-by-case, standards are discretionary, and congressional hearings and subpoenas are live, a company's risk function binds tighter than the statute. The lesson for assessing controls is that reading only the rule text systematically understates the real contraction: what decides whether a shipment moves is counsel's expectation about how the next interpretation will read. But the evidence here is clearly weaker than elsewhere in this report — anonymous sources, no company confirmation, no stated reason — so it is marked unverified, and it may simply be a commercial decision."
+          },
+          "source": "路透（Reuters）獨家，經 CNBC 轉述；「四款」為 SCMP 數字",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "terms": [
+            "GPU",
+            "BIS",
+            "EAR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "當管制對象變成知識，海關就查不到了——美國的解法是授權紀錄，台灣的解法是刑法：2奈米洩密案4/27一審重判10年、Tokyo Electron台灣子公司罰1.5億新台幣，是國安法首件法人判決",
+            "en": "Once the controlled object is know-how, customs cannot inspect it — Washington's answer is licence records, Taipei's is criminal law: the 2nm leak case drew a 10-year sentence on 4/27 and a NT$150m corporate fine on Tokyo Electron's Taiwan subsidiary, the first corporate conviction under the National Security Act"
+          },
+          "summary": {
+            "zh": "3D007管的是軟體，3E005管的是「技術」，包含製程配方與開發know-how。這類物項沒有實體過境行為可供查驗：它可以經由一次螢幕分享、一份簡報、一個雲端EDA工作階段或一名換工作的工程師移轉。美國的執法基礎因此落在授權申請、分類紀錄、視同出口規範與供應商自身的使用紀錄上。值得注意的是，新規附帶的一般許可對視同出口的排除只針對最近國籍或永久居留地在Country Group D:1或D:5的外國人，台灣不在其中。台灣面對同一個「不可查驗」問題的答案是刑事化：智慧財產及商業法院4/27就台積電2奈米製程外洩案判決，主要被告陳力銘合併執行10年、陳韋傑6年、吳秉駿3年、戈一平2年，Tokyo Electron在台子公司被科罰金新台幣1.5億元（含給付台積電1億、政府5,000萬）。另有單一來源稱最高法院7/30駁回上訴定讞，本期未能確認。",
+            "en": "3D007 controls software; 3E005 controls 'technology', recipes and development know-how included. Such items cross no border in any inspectable way: they move through a screen share, a slide deck, a cloud EDA session or an engineer changing jobs. Enforcement therefore rests on licence applications, classification records, deemed-export rules and vendors' own usage logs. Note that the rule's general licence excludes deemed exports only for foreign persons whose most recent citizenship or permanent residency is in Country Group D:1 or D:5 — Taiwan is in neither. Taiwan's answer to the same unverifiability problem is criminalisation: on 4/27 the Intellectual Property and Commercial Court sentenced the principal defendant in the TSMC 2nm leak case to a combined ten years, with six, three and two years for three others, and fined Tokyo Electron's Taiwan subsidiary NT$150m, including NT$100m to TSMC and NT$50m to the state. A single source reports the Supreme Court dismissed the appeal on 7/30; this could not be confirmed."
+          },
+          "implication": {
+            "zh": "這一條是給你本行的。兩個互不相干的法域，面對同一個結構問題——被管制的東西無法在邊境查驗——都走向了同一種解法：用紀錄重建事實。美方要的是誰在什麼時候把哪一份技術釋出給誰（授權卷宗、視同出口紀錄、雲端EDA工作階段），台方要的是誰接觸過、誰帶走了什麼、證據鏈能不能在法庭上站住。這兩套需求在技術上就是provenance graph的需求，而且兩邊都還沒有一套能同時滿足可稽核與可採證的系統。你的研究題目在這裡有一個非常具體的政策落點：當管制對象從物件轉為知識，稽核層就是執法層，而稽核層目前是由EDA供應商的商業遙測、而不是由任何公開標準在支撐。順帶一提，這也意味著那層遙測本身成為高價值的情報目標——它是一張「誰正在用哪個節點設計什麼」的全球地圖。",
+            "en": "This one is for your own field. Two unrelated jurisdictions facing the same structural problem — a controlled item that cannot be inspected at a border — have converged on the same answer: reconstruct the fact from records. Washington wants to know who released which technology to whom and when (licence files, deemed-export records, cloud EDA sessions); Taipei wants to know who had access, who took what, and whether the chain holds up in court. Technically both are provenance-graph requirements, and neither side has a system that is auditable and admissible at once. There is a concrete policy hook for your research here: once the controlled object becomes knowledge, the audit layer is the enforcement layer — and that audit layer today rests on EDA vendors' commercial telemetry rather than on any public standard. Which also makes that telemetry a high-value intelligence target: it is a global map of who is designing what on which node."
+          },
+          "counterpoint": {
+            "zh": "兩點反駁。第一，台灣的刑事路線其實證明了可查證性沒有那麼糟——2奈米案是由內部察覺、檢方起訴、法院定罪，整條鏈走完了，而且連境外法人都罰到了；相較之下，許可制至今沒有任何公開案例顯示它攔下過一次技術外流。若要排序，刑事＋內部稽核可能比許可制更有效。第二，我上面暗示的「管制會伸進人事」對台灣並不成立：新規的視同出口排除只針對D:1與D:5國籍者，台灣籍工程師在美國接觸BSPDN技術並不因此需要許可，把這條寫成台灣的風險會是錯的。",
+            "en": "Two objections. First, Taiwan's criminal route actually shows verifiability is not hopeless: the 2nm case was detected internally, prosecuted and convicted all the way through, including a foreign corporate defendant — whereas no public case shows the licensing system intercepting a single technology transfer. On effectiveness, criminal law plus internal audit may beat licensing. Second, the hint above that controls reach into staffing does not hold for Taiwan: the deemed-export exclusion targets D:1 and D:5 nationals, so a Taiwanese engineer touching BSPDN technology in the United States does not thereby need a licence, and writing this up as a Taiwan risk would be wrong."
+          },
+          "source": "智慧財產及商業法院判決（Taipei Times、科技新報 轉述）",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/04/28/2003856358",
+          "terms": [
+            "provenance graph",
+            "Deemed Export",
+            "National Core Key Technology",
+            "3D007",
+            "3E005",
+            "EDA"
+          ]
+        }
+      ]
+    }
+  ],
+  "narrative": {
+    "zh": "**上期推演校準**\n\n12/14週報六條指標七天內全未到期（Dragos第四季回顧1/31、營運商停機說明與Transnet不可抗力解除3/31、NIS2開罰與Rockwell掃描6/30），本期無新材料。該修的是自己剛寫過、本期剛好能驗的兩句。一、12/18報告寫新規「卡住台積電的EDA授權」：被管制人放錯邊。3D007與3E005管的是美國EDA軟體與美國技術的輸出行為，被加上手續的是Cadence、Synopsys與Siemens EDA；Super Power Rail是台灣自己開發的技術，規則未動外國直接產品規則，成品晶片明文不在範圍。正確說法是：台積電在台量產A16不需要美國許可，被卡的是客戶取得設計工具的節奏。二、12/20報告寫Nvidia「喊停四款」，四款是SCMP的數字，路透原文為「數款」——與12/14週報修過的TURNTAG「2,300台」是同一種壓縮錯誤。\n\n**問題是什麼**\n\n這條12/15生效的規則被普遍讀成「美國出手卡台積電A16」，那是錯的層次。真正發生的是管制落點再上移一格：2022年管設備、2023到2024年管晶片與記憶體頻寬、2025年管遠端存取與子公司；這次第一次被寫進出口管制分類編號的，是一個電晶體供電拓樸——製程架構特徵本身。被管的不再是你賣了什麼，是你會怎麼做。凡能在海關查驗的管制，執法成本都可控；一份製程配方、一次螢幕分享，沒有任何邊境攔得住。管制對象一旦變成知識，執法就只能塌陷到兩處：許可紀錄，與人。\n\n**機制怎麼運作**\n\n四個環節。一、誰被管：3D007管晶背供電專用的EDA軟體，3E005管開發與生產此類IC所需的技術（含製程配方）；被管制人是美國EDA供應商，而這個產業夠窄——TrendForce 2024年數字為Synopsys 31%、Cadence 30%、Siemens EDA 13%，合計約74%，三家軟體都受EAR管轄。二、信任怎麼分層：豁免綁在Country Group A:5，台灣在A:6；經濟部12/17自己講了原因——非瓦聖納、非北約。重點在於這個會籍台灣取不到：瓦聖納參加國包含俄羅斯，多數成員不承認中華民國。於是最先進節點的信任層級，由一個1996年為後冷戰常規武器管制而設、以主權國家會籍為門檻的機制決定；南韓與日本在線的另一邊。三、成本怎麼產生：逐案審查。BIS 2025年處理約30,500件、平均62天，2022與2023年分別是37與38天，法定基準90天，美中貿易全國委員會調查中66%的企業說實際等待已超過90天；而設計流程以週計。不需要任何一件申請被否准。四、閥門可反轉也可交易：2025年5月下旬BIS去函三家EDA商限制對中銷售，7/2撤銷，換到的是中國加速稀土出口審批，前後六週。軟體管制沒有實體交付，開與關都只是一封信。\n\n**證據**\n\n規則文本最值得記的一點：BIS在規則中徵詢外國可得性意見，等於官方承認還不確定這些東西在美國以外能否取得。時間面：62天對37天，2025年處理件數較2019至2023年五年均少20%。產業面：A16初期產能落在2026年第四季、廣泛量產2027年。反向證據在以色列：Intel自家以色列廠同樣落在A:6，部署18A與PowerVia需要個案許可，轉往愛爾蘭卻可走STA——這條規則打到的第一個對象，是美國公司自己。\n\n**各方自己怎麼說**\n\n華盛頓把這批管制包進一份以量子為名的規則，對外講的是防止對手取得可破解加密的量子系統，對晶背供電給的理由則是軍事應用上的「disruptive advantages」；而晶背供電與加密毫無關係，它是搭便車出去的，針對它本身的外國可得性辯論從未公開發生。台北的經濟部12/17四點：非瓦聖納非北約故不適用、A:5是正式會員A:6是夥伴、台積電自己也在研發且將率先在台量產、將爭取「更便利的措施」——要的是通道不是名分，因為名分要改的是會籍。北京商務部12/14說將全面評估影響、敦促美方糾正錯誤做法，批評泛化國家安全、把出口管制政治工具化，未宣布反制；它在意的不是這次拿不到什麼，是「架構可以被列管」這個先例會被複製到下一代節點。首爾與東京沒有正式表態，但三星SF2Z與Rapidus結構上落在豁免側，這是豁免線第一次與產業競爭線重合。彼此最在意對方哪一點：華盛頓在意台北把豁免當成政治承諾的溫度計，台北在意競爭對手在線的另一邊，北京在意這套方法論被制度化，以色列與歐洲在意美國公司的海外佈局被自己國家的規則綁住。\n\n**未來 3–6 個月的推演與觀察指標**\n\n主判斷：管制落點會持續往架構與知識的上游移動，實際被約束的是美國自己的供應商；台灣承受的不是封鎖，是延遲與不確定性定價。一、2/16前（暫行最終規則意見期截止，僅單一第三方來源）：EDA三巨頭或SIA是否公開主張把A:6納入豁免。二、3/31前：經濟部的「更便利的措施」是否具體化成A:5等級的快速通道，或VEU式的整廠授權。三、3/31前：是否出現第一件公開揭露的晶背供電個案許可。四、6/30前：A16的量產與客戶導入時程是否出現任何與授權有關的語言；時程不動，本期「約束是延遲不是封鎖」就成立。五、6/30前：是否出現第二個「架構型ECCN」——CFET、玻璃基板或高NA製程配方；若出現，這就不是一次性措施，而是新範式。六、6/30前：2025年那個開關是否再次出現在美中任何一輪交換清單上。\n\n**我可能錯在哪**\n\n第一也最重：本期federalregister.gov、bis.gov、regulations.justia.com、steptoe.com與news.nextapple.com的DNS解析全部失敗，WebFetch實質不可用，規則原文（Federal Register文件2026-25447）我一頁都沒親眼讀到，所有條文、許可例外與審查政策都來自搜尋引擎對二手分析的摘要，請全部當待查核。第二，A:6在EAR 740.20(c)(2)下本有一條較窄的STA通道，本期來源說法互相矛盾；通道若仍在，「台灣完全沒有例外」這個前提就要修。第三，我把台積電與被管制人切得太乾淨：PDK、標準元件庫與EDA認證流程是共同開發的產物，其中多少構成受EAR管轄的美國技術，沒有公開文件回答；若落進3E005，本篇的核心區分就垮了。第四，最該提防的是我自己的模式配適——12/7週報寫發行商先凍結、12/14週報寫營運商先停機、本期寫企業先停運，連續三期同一個形狀，通常代表我在挑證據而不是讀證據；何況本期主線其實是國家先動、私人跟進，方向與前兩期相反。第五，我假設62天會真的咬進設計流程，但EDA的常態是整包年約與既有授權延續，新規對「已在手的工具」如何適用、有無過渡安排，我查不到；既有授權若不受影響，延遲這條論證會弱很多。第六，若BIS在意見期後對A:6開出快速通道或把台灣寫進例外，本篇結論三個月內就會過期——而2025年的先例說明這完全可能。",
+    "en": "**Calibration of last week's forecasts**\n\nNone of the six indicators in the 12/14週報 came due in seven days — the Dragos Q4 review by 1/31, an operator's account of why it shut down and Transnet's force majeure release by 3/31, NIS2 penalties and the Rockwell exposure scan by 6/30 — and nothing new surfaced on any of them. So the audit falls on what I wrote days ago that this week can test. Two corrections. The 12/18報告 said the new rule \"locks up TSMC's EDA licensing\": that puts the controlled party on the wrong side. ECCNs 3D007 and 3E005 control the export of American EDA software and American technology; the firms that gained a procedural step are Cadence, Synopsys and Siemens EDA. Super Power Rail is Taiwan-developed, the rule does not amend the foreign direct product rules, and finished chips are explicitly out of scope. TSMC needs no American licence to mass-produce A16 in Taiwan; what is constrained is the pace at which its customers get design tools. And the 12/20報告's \"four models\" halted by Nvidia is SCMP's figure — Reuters said \"several\".\n\n**What the problem is**\n\nThe rule that took effect on 12/15 is being read as Washington blocking A16. Wrong layer. The control point moved one notch upstream again: equipment in 2022, chips and memory bandwidth in 2023-24, remote access and subsidiaries in 2025 — and now, for the first time, what is written into an Export Control Classification Number is a transistor power-delivery topology, a process architecture feature itself. The controlled thing is no longer what you sell, but how you would build it. Any control enforceable at a border has bounded cost. A process recipe or a screen share crosses no border. Once the controlled object is knowledge, enforcement collapses onto two things: licence records, and people.\n\n**How the mechanism works**\n\nFour links. Who is controlled: 3D007 covers EDA software specially designed for backside-power ICs, 3E005 the technology to develop or produce them, recipes included — so the controlled parties are American EDA vendors, and that industry is narrow enough to work as a chokepoint (TrendForce 2024: Synopsys 31%, Cadence 30%, Siemens EDA 13%, about 74% combined, all subject to the EAR). How trust is tiered: the carve-out attaches to Country Group A:5 and Taiwan sits in A:6. Taipei explained why itself on 12/17 — not a Wassenaar member, not NATO. The weight of that is that the membership is unobtainable: Russia is a Wassenaar participating state and most members do not recognise the ROC. The trust tier of the world's most advanced node is therefore set by a 1996 arrangement built for post-Cold-War arms control and gated on sovereign statehood. South Korea and Japan are on the other side of that line. Where the cost comes from: case-by-case review. BIS processed about 30,500 applications in 2025 at an average of 62 days, against 37 and 38 in 2022 and 2023, with a 90-day statutory benchmark, while 66% of firms in a US-China Business Council survey say their waits already exceed 90 days. Design flows run on weeks. Nothing has to be denied. And the valve reverses, and trades: in late May 2025 BIS wrote to the three EDA vendors restricting China sales, rescinded on 7/2 in exchange for faster Chinese rare-earth approvals. Six weeks on, six weeks off. Switching software controls either way is a letter.\n\n**Evidence**\n\nThe most telling line in the rule is that BIS solicited comment on foreign availability — the agency conceding it does not know whether these items can be had outside the United States. On time: 62 days against 37, with 20% fewer applications processed in 2025 than the five-year average. On industry: A16 initial output in Q4 2026, broad volume in 2027. The inverse evidence is Israel: Intel's own Israeli fabs sit in A:6, so deploying 18A and PowerVia there needs individual licences while transfers to Ireland can use STA. The first party this rule hits is an American company.\n\n**How each side tells it**\n\nWashington bundled these controls into a rule framed around quantum, justified publicly as denying adversaries systems that could break encryption; for backside power the stated ground is \"disruptive advantages\" in military applications. Backside power has nothing to do with encryption — it rode along, so the foreign-availability argument specific to it never happened in public. Taipei's four points on 12/17: not Wassenaar, not NATO, hence no exception; A:5 are formal members and A:6 partners; TSMC is developing the technology itself and will mass-produce it in Taiwan first; and it will seek \"more convenient measures.\" Taipei wants a lane, not a status, because it knows the status requires changing membership. Beijing's commerce ministry said on 12/14 it would assess the impact and urged Washington to correct its error, accusing it of over-stretching national security and politicising export controls, with no countermeasure announced; its concern is not what it fails to get this round but that \"the architecture itself can be listed\" gets replicated at the next node. Seoul and Tokyo said nothing on record, yet Samsung's SF2Z and Rapidus sit structurally on the exempt side — the first time the exemption line and the competitive line coincide. What each minds in the other: Washington dislikes Taipei reading the exemption as a thermometer of political commitment; Taipei minds its competitor being on the other side; Beijing minds the methodology being institutionalised; Israel and Europe mind American firms' overseas footprints bound by their own government's rule.\n\n**What to watch over the next 3-6 months**\n\nCore judgement: the control point keeps moving upstream into architecture and know-how, the parties actually constrained are American suppliers, and Taiwan absorbs delay and uncertainty pricing rather than blockade. (1) By 2/16, when the comment period closes on a single third-party source's date: do the three EDA majors or SIA publicly argue for extending the carve-out to A:6? (2) By 3/31: does Taipei's \"more convenient measures\" become an A:5-equivalent fast lane or a VEU-style authorisation? (3) By 3/31: the first publicly disclosed backside-power licence case. (4) By 6/30: any licensing language attached to A16's ramp and customer schedule — if the schedule holds, \"delay not blockade\" stands. (5) By 6/30: a second architecture-level ECCN, whether CFET, glass substrates or high-NA recipes; if one appears, this is a paradigm and not a one-off. (6) By 6/30: whether the 2025 valve reappears on a US-China swap list.\n\n**Where I could be wrong**\n\nFirst and heaviest: DNS resolution failed this week for federalregister.gov, bis.gov, regulations.justia.com, steptoe.com and news.nextapple.com, WebFetch was effectively unusable, and I read not one page of the rule itself (Federal Register doc 2026-25447). Every clause, exception and review policy here comes from search-engine summaries of secondary analysis; treat all of it as unverified. Second, A:6 has a narrower STA route under EAR 740.20(c)(2) and my sources contradict each other on whether the new ECCNs close it; if it survives, \"Taiwan has no exception\" needs revising. Third, I separated TSMC from the controlled parties too cleanly: PDKs, cell libraries and EDA certification flows are co-developed, no public document says how much of that is US technology subject to the EAR, and if it falls under 3E005 the core distinction here collapses. Fourth, the thing to guard hardest is my own pattern-fitting — the 12/7週報 said the issuer freezes first, the 12/14週報 said the operator stops first, and this week says the firm halts what the rule still permits. Three weeks of one shape usually means selecting evidence rather than reading it, and this week's substance actually runs the other way, with the state moving first. Fifth, I assume 62 days bites into design flows, but EDA sells on multi-year bundles and continuing licences, and I could find nothing on how the rule treats tools already in hand; if existing licences are untouched, the delay argument weakens badly. Sixth, if BIS opens a fast lane for A:6 or writes Taiwan into the exception after the comment period, this piece expires within three months — and the 2025 precedent says that is entirely possible."
+  }
+}

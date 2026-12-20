@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "reports": [
+    {
+      "file": "reports/2026-12-21-weekly.json",
+      "kind": "weekly",
+      "date": "2026-12-21",
+      "title": {
+        "zh": "管制從「貨」挪到「怎麼做」：12/15生效的晶背供電規則不碰晶片、不碰機台，只管EDA與配方——而台灣拿不到豁免的理由，是它永遠進不了瓦聖納",
+        "en": "The control moved from the good to the know-how: the 12/15 backside-power rule touches neither chips nor tools, only EDA and recipes — and Taiwan's missing exemption comes down to a regime it can never join"
+      }
+    },
     {
       "file": "reports/2026-12-20-brief.json",
       "kind": "brief",

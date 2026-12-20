@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5577,6 +5577,127 @@
       },
       "category": "geo",
       "first_seen": "2026-12-20"
+    },
+    {
+      "term": "BSPDN",
+      "zh": "晶背供電網路",
+      "expansion": "Backside Power Delivery Network",
+      "def": {
+        "zh": "把供電網路從晶片正面移到晶圓背面的電晶體架構，使訊號繞線與供電繞線分層，降低電壓降並釋放正面繞線資源；Intel稱PowerVia、台積電稱Super Power Rail。2026年12月起，其EDA軟體與製程技術被美國列入出口管制。",
+        "en": "A transistor architecture that moves the power delivery network from the front of the die to the back of the wafer, separating signal routing from power routing, cutting IR drop and freeing front-side routing resources. Intel calls its version PowerVia, TSMC calls its own Super Power Rail. From December 2026 the EDA software and process technology for it are under US export control."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "SPR",
+      "zh": "超級電軌",
+      "expansion": "Super Power Rail (TSMC)",
+      "def": {
+        "zh": "台積電的晶背供電實作，用於A16節點，將背面供電網路直接接到電晶體的源極與汲極；台積電宣稱相對N2P可帶來約8-10%速度或15-20%功耗改善。",
+        "en": "TSMC's backside power delivery implementation, used on the A16 node, connecting the backside power network directly to each transistor's source and drain. TSMC claims roughly 8-10% speed or 15-20% power improvement versus N2P."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "PowerVia",
+      "zh": "英特爾晶背供電技術",
+      "expansion": "Intel PowerVia",
+      "def": {
+        "zh": "Intel的晶背供電實作，隨18A節點導入，是業界最早進入量產的背面供電方案之一。",
+        "en": "Intel's backside power delivery implementation, introduced with the 18A node, among the first such schemes to reach volume production."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "A16",
+      "zh": "台積電1.6奈米級節點",
+      "expansion": "TSMC A16 (1.6nm-class node)",
+      "def": {
+        "zh": "台積電搭載Super Power Rail的1.6奈米級製程節點；初期產能約落在2026年第四季，廣泛量產預期在2027年。",
+        "en": "TSMC's 1.6nm-class node carrying Super Power Rail. Initial output falls around Q4 2026 with broad volume production expected in 2027."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "3D007",
+      "zh": "出口管制分類編號3D007",
+      "expansion": "ECCN 3D007 — EDA software for ICs with backside power delivery structures",
+      "def": {
+        "zh": "美國商務部2026年12月新增的出口管制分類編號，涵蓋「為具備晶背供電結構的積體電路專門設計的電子設計自動化軟體」，原則上輸往全球均需個案許可。",
+        "en": "An ECCN created by the US Commerce Department in December 2026 covering EDA software specially designed for integrated circuits with backside power delivery structures, requiring a licence for essentially any destination."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "3E005",
+      "zh": "出口管制分類編號3E005",
+      "expansion": "ECCN 3E005 — technology for development or production of backside-power ICs",
+      "def": {
+        "zh": "與3D007同批新增的出口管制分類編號，涵蓋開發或生產具備晶背供電結構積體電路所需的「技術」，包含製程配方與開發know-how。",
+        "en": "An ECCN created alongside 3D007 covering the technology required to develop or produce integrated circuits with backside power delivery structures, process recipes and development know-how included."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "Country Group A:5",
+      "zh": "出口管制國家群組A:5",
+      "expansion": "EAR Country Group A:5",
+      "def": {
+        "zh": "美國出口管理條例附錄中的國家分組，約含38個盟邦，多為北約成員與主要多邊出口管制體制的正式會員；許可例外STA的主要適用對象。南韓與日本在此組，台灣不在。",
+        "en": "A country grouping in the EAR's country-group supplement comprising roughly 38 allies, mostly NATO members and formal members of the main multilateral export control regimes. It is the primary beneficiary of License Exception STA. South Korea and Japan are in it; Taiwan is not."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "Country Group A:6",
+      "zh": "出口管制國家群組A:6",
+      "expansion": "EAR Country Group A:6",
+      "def": {
+        "zh": "美國出口管理條例中的次一級夥伴分組，包含台灣、以色列、新加坡、南非、賽普勒斯、馬爾他等；在EAR 740.20(c)(2)下僅享較窄的STA通道，對部分管制項目可能完全不適用。",
+        "en": "The EAR's second-tier partner grouping, including Taiwan, Israel, Singapore, South Africa, Cyprus and Malta. It gets only the narrower STA route under EAR 740.20(c)(2), which for some controlled items may not apply at all."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "Interim Final Rule",
+      "zh": "暫行最終規則",
+      "expansion": "Interim Final Rule (IFR)",
+      "def": {
+        "zh": "美國行政機關可先行生效、再徵求公眾意見的規則形式；生效日即具法律效力，意見期結束後機關可據以修正。2026年12月的晶背供電管制即以此形式發布。",
+        "en": "A US rulemaking form that takes legal effect immediately while the agency collects public comment, after which it may be revised. The December 2026 backside-power controls were issued this way."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "National Core Key Technology",
+      "zh": "國家核心關鍵技術",
+      "expansion": "National Core Key Technology (Taiwan, National Security Act)",
+      "def": {
+        "zh": "台灣國家安全法下的法定類別，將特定關鍵技術的域外洩漏入罪化，刑度高於一般營業秘密罪，並可對法人科罰金；台積電2奈米製程外洩案為首批適用案例。",
+        "en": "A statutory category under Taiwan's National Security Act criminalising the offshore leakage of designated critical technologies, carrying heavier penalties than ordinary trade-secret offences and allowing corporate fines. The TSMC 2nm leak case was among the first applications."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "term": "CFET",
+      "zh": "互補式場效電晶體",
+      "expansion": "Complementary Field-Effect Transistor",
+      "def": {
+        "zh": "把n型與p型電晶體上下堆疊的下一代元件架構，被視為環繞閘極之後的接續路線；與玻璃基板、高數值孔徑微影同屬可能成為下一波出口管制對象的架構特徵。",
+        "en": "A next-generation device architecture stacking n-type and p-type transistors vertically, seen as the successor path after gate-all-around. Along with glass substrates and high-NA lithography, it is an architecture feature that could become a future export-control target."
+      },
+      "category": "tech",
+      "first_seen": "2026-12-21"
     }
   ]
 }
