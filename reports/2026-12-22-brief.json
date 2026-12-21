@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-22",
+  "kind": "brief",
+  "title": {
+    "zh": "美軍網戰司令部兩個內部網路遭「外國對手」入侵、疑用改造版ARTEX——12/16報告寫的「聯邦機關正在疲於應付AI驅動入侵」這句話，本期要修正成「疲於應付的機關裡包括網戰司令部自己」；同一週Cisco坦承一個CVSS滿分的ASA/FTD未授權RCE已遭利用數月、修補版早在9月就存在卻拖到12/16才公告；DOJ同週宣布12國聯合拿下Akira勒索集團但洩密站仍在運作；Lutnick國會聽證證實Megaspeed至今未列實體清單、眾院同日二度卡住國防授權法案裡的晶片管制條款；北韓12月已兩度單日連發飛彈、分析指與G20時程有關；菲律賓武裝部隊12/17首次把壓力座標精確到黃岩島本身",
+    "en": "Two Internal US Cyber Command Networks Breached by a 'Foreign Adversary' Reportedly Using a Modified ARTEX — This Site's 12/16 Report Said Federal Agencies Were 'Struggling to Keep Up' With AI-Driven Intrusions; This Period Corrects That to Include the Command Built to Fight Them; the Same Week Cisco Admits a CVSS-10.0 Unauthenticated ASA/FTD RCE Has Been Exploited for Months Though the Fix Has Existed Since September; DOJ Announces a 12-Nation Takedown of the Akira Ransomware Group Whose Leak Site Stays Online; Lutnick's Senate Testimony Confirms Megaspeed Is Still Not on the Entity List as the House Blocks NDAA Chip-Export Language a Second Time; North Korea Fires Missiles on Back-to-Back Days Twice This Month, Analysts Link the Timing to the G20; and the Philippine Military's 12/17 Briefing Is the First to Pin Pressure Precisely on Scarborough Shoal Itself"
+  },
+  "focus": {
+    "zh": "本期7條，較密集的一週：NBC引述消息人士稱「外國對手」12/10前入侵美軍網戰司令部兩個內部網路、疑似動用改造版ARTEX，國防部同時下線多個軟體工廠因應更大範圍的供應鏈入侵——這把12/16報告「ARTEX已升級為國安層級防禦對象」的判斷，又往前推了一格：被入侵的不只是聯邦文職機關，是網戰司令部自己。同一週Cisco公告CVSS 10.0的ASA/FTD未授權RCE（CVE-2026-131524）已遭利用數月，修補版本9月就已存在；DOJ 12/14宣布12國聯合行動拿下Akira勒索集團基礎設施，但其洩密網站並未真正停止運作。地緣政策方面，Lutnick 12/17國會作證證實Megaspeed仍未列入實體清單、同日眾院二度卡住NDAA晶片管制語言，直接檢驗12/12報告「監督施壓不會自動擴大究責軌道」的判斷。軍事方面，北韓12月已第二度單日連發飛彈，南海方面菲律賓武裝部隊12/17首次把中國壓力座標精確定位到黃岩島本身。",
+    "en": "Seven items this period, a denser week: NBC, citing sources, reports a 'foreign adversary' breached two internal US Cyber Command networks before 12/10, reportedly using a modified ARTEX, while the Pentagon separately took several software engineering platforms offline amid a wider supply-chain intrusion campaign — pushing this site's 12/16 judgment that ARTEX had 'graduated to a national-security-grade defensive target' one notch further: the breached party this time is not just federal civilian agencies but the command built to fight in cyberspace itself. The same week Cisco disclosed a CVSS 10.0 unauthenticated ASA/FTD RCE (CVE-2026-131524) exploited for months though the fix existed since September, and DOJ announced a 12-nation operation on 12/14 that seized Akira ransomware infrastructure, though its leak site has not actually gone dark. On policy, Lutnick's 12/17 Senate testimony confirmed Megaspeed remains off the Entity List as the House blocked NDAA chip-export language for a second time the same day — a direct test of the 12/12 report's judgment that oversight pressure doesn't automatically widen the accountability track. On the military side, North Korea fired missiles on back-to-back days for the second time this month, and the Philippine military's 12/17 briefing was the first to pin China's pressure precisely on Scarborough Shoal itself."
+  },
+  "sections": [
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "critical",
+          "confidence": "unverified",
+          "title": {
+            "zh": "美軍網戰司令部兩個內部網路遭「外國對手」入侵、國防部同時下線多個軟體工廠——疑用改造版ARTEX，12/16報告「AOF已升級為國安層級防禦對象」這句話必須修正：被滲透的不是聯邦機關疲於應付的外圍，是網戰司令部自己",
+            "en": "Two Internal US Cyber Command Networks Breached by a 'Foreign Adversary' as the Pentagon Takes Several Software Platforms Offline — Reportedly via a Modified ARTEX; the 12/16 Report's 'AOF Has Graduated to a National-Security-Grade Target' Judgment Must Be Revised: the Penetrated Party This Time Is Not the Periphery Federal Agencies Were Struggling to Defend, It Is the Cyber Command Itself"
+          },
+          "summary": {
+            "zh": "NBC News 12/10引述兩名知情人士報導，一個「外國對手」近期入侵了美軍網戰司令部（US Cyber Command）兩個內部網路，並同步嘗試滲透國防部的軟體平台；消息人士稱入侵規模與受影響資料範圍目前不明，網戰司令部與國防部均未對外說明細節。部分消息來源指攻擊者可能使用了改造版的ARTEX——正是CISA與FBI 12/1、12/5-6正式通報、本站12/16報告記錄過的那套「代理式攻擊框架」。消息人士懷疑中國關聯駭客涉入本輪針對網戰司令部的入侵嘗試，但NBC明確表示：尚未建立這批疑似中國關聯的行為者與網戰司令部這起入侵之間的直接關聯，這是兩條目前應分開看待的線索。與此同時，國防部上週五已下令將數個用於國防軟體供應鏈的「軟體工廠」平台下線，以因應另一波鎖定國防軟體供應鏈本身的入侵嘗試。",
+            "en": "NBC News reported on 12/10, citing two people familiar with the matter, that a foreign adversary recently breached two internal US Cyber Command networks and separately attempted to target Pentagon software platforms. Sources said the scope of the intrusion and what data, if any, was accessed remain unclear, and neither Cyber Command nor the Pentagon has released further detail. Some sources said the attackers may have used a modified version of ARTEX — the same 'agentic offensive framework' CISA and FBI formally named in advisories on 12/1 and 12/5-6, which this site's 12/16 report recorded. Sources suspect China-linked hackers in the broader campaign targeting the command, but NBC explicitly states no link has been established between that suspected China-linked activity and the Cyber Command breach itself — two threads that should, for now, be kept separate. Separately, the Defense Department last Friday ordered several software engineering platforms used for the defense software supply chain taken offline, in response to a different wave of intrusion attempts aimed at the supply chain itself."
+          },
+          "implication": {
+            "zh": "12/16報告把CISA與FBI正式列名ARTEX這件事，讀成「代理式AI攻擊框架從廠商部落格案例升級為國安層級防禦對象」，理由是聯邦機關自己開始「疲於應付」數量龐大的入侵——但那個框架隱含一個未明說的假設：被疲於應付的是周邊的聯邦文職機關，核心的網戰防禦能力本身仍是安全的。本條提供的新事實，直接推翻這個隱含假設：不到兩週後，被滲透的對象換成了美軍自己最硬的目標之一——網戰司令部，而且疑似用的是同一套工具家族的改造版本。這不是「量變」的延伸，是「質變」：如果連負責攻防這套工具的司令部自己都可能被同一套工具打穿，那麼CISA/FBI通報當時暗示的「工具不變、只是數量加速」這個定性描述，需要加上一句——加速到最後，連最難打的目標也進了攻擊範圍。對你的provenance graph研究而言，具體的方法論提醒是：任何「某攻擊框架已被政府正式列名」的訊號，下一步要追蹤的不是列名本身的規格升級，而是被滲透目標清單是否也同步升級到防禦鏈最上游——如果連防禦者自己的防禦機構都進了受害者名單，代表威脅評估模型需要從「这套工具很危险」升級到「這套工具已經讓傳統上『誰才是硬目標』的假設失效」。",
+            "en": "The 12/16 report read CISA and FBI formally naming ARTEX as agentic AI attack frameworks graduating from vendor-blog case studies to national-security-grade defensive targets, on the theory that federal agencies themselves were starting to struggle with intrusion volume — but that framing carried an unstated assumption: the agencies struggling were the periphery, federal civilian bodies, while core cyber-defense capability itself remained secure. This item's new fact directly overturns that assumption: less than two weeks later, the penetrated target switched to one of the US military's own hardest targets, Cyber Command, reportedly using a modified version of the same tool family. This is not a quantitative extension but a qualitative break: if the very command responsible for fighting with and against this tool can itself be breached by it, the CISA/FBI advisory's implicit framing — same tools, just faster and more numerous — needs an addendum: scaled up far enough, even the hardest targets enter the blast radius. The concrete methodological lesson for your provenance-graph research is this: once a government formally names an attack framework, the next thing to track is not the naming's own escalation in formality, but whether the list of breached targets climbs to the top of the defensive chain — once the defenders' own defensive institution appears on the victim list, the threat model needs to move from 'this tool is dangerous' to 'this tool has broken the assumption of what counts as a hard target.'"
+          },
+          "counterpoint": {
+            "zh": "三點保留，必須誠實列在前面。第一，整起報導完全建立在NBC「兩名知情人士」的匿名轉述上，網戰司令部與國防部均未證實任何細節，入侵規模、受影響系統種類、乃至於入侵是否真的成功造成資料外洩，目前都只是消息來源的陳述，本條因此標為unverified而非likely。第二，「疑似使用改造版ARTEX」與「疑似中國關聯行為者涉入」是查核範圍內兩條不同強度的推測，NBC自己明確拒絕把兩者綁在一起，本站在implication裡做的「同一套工具家族」推論，同樣應被當成待驗證的假設，而不是已確認的攻擊鏈。第三，「國防部下線軟體工廠」與「網戰司令部網路遭入侵」這兩起事件，查核範圍內的報導本身也沒有明確說兩者是同一波攻勢、還是恰好同週爆發的兩條獨立線索；把它們寫成同一個供應鏈入侵故事的兩個端點，是本站自己的分析併接，下一期應優先查核國防部是否公開說明這兩起事件的關聯。",
+            "en": "Three caveats, stated up front. First, the entire story rests on NBC's anonymous 'two people familiar with the matter'; neither Cyber Command nor the Pentagon has confirmed any detail, and the scope of the breach, which systems were affected, or even whether data was actually exfiltrated remain source claims only — this item is therefore marked unverified rather than likely. Second, 'reportedly a modified ARTEX' and 'suspected China-linked actors' are two claims of different strength within this check's reach, and NBC itself explicitly declines to tie them together; this report's own inference in the implication section, that the same tool family is involved, should likewise be treated as an unverified hypothesis rather than a confirmed attack chain. Third, available reporting does not clearly establish whether 'the Pentagon took software factories offline' and 'Cyber Command's networks were breached' are two ends of the same campaign or two independent threads that simply surfaced the same week; treating them as one supply-chain story is this site's own analytical splice, and the next report should prioritize checking whether the Pentagon has publicly linked the two."
+          },
+          "source": "NBC News（經Nextgov/FCW、US News、sofrep等轉述）",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/",
+          "terms": [
+            "ARTEX",
+            "USCYBERCOM",
+            "Storm-0940"
+          ]
+        },
+        {
+          "severity": "high",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "Cisco坦承：ASA/FTD防火牆一個CVSS滿分10.0、免驗證即可取得root的VPN漏洞，已遭利用數月，而修補版本其實9月就已存在——CISA同日列入KEV、是12月單批22個已遭利用漏洞（含F5、SAP、FortiWeb、Veeam、VMware vCenter）紀錄中的一個",
+            "en": "Cisco Admits a CVSS-10.0, Unauthenticated, Root-Granting VPN Flaw in ASA/FTD Firewalls Has Been Exploited for Months — While the Fix Has Existed Since September; CISA Adds It to KEV the Same Day, One Entry in a Record December Batch of 22 Exploited Flaws Spanning F5, SAP, FortiWeb, Veeam and VMware vCenter"
+          },
+          "summary": {
+            "zh": "Cisco 12/16發布安全公告，揭露CVE-2026-131524：存在於Secure Firewall ASA與FTD軟體VPN網頁伺服器的一項緩衝區處理錯誤，CVSS評分滿分10.0，攻擊者無需任何身分驗證即可利用，可在裝置上取得root層級的遠端程式碼執行或使裝置當機。受影響範圍限定在啟用SSL VPN（webvpn）或啟用用戶端服務的IKEv2遠端存取VPN的裝置。Cisco說法是：該公司是在處理一起支援案件時發現此漏洞遭利用，確認攻擊者自2026年11月起便已在實際利用；但同一份公告也承認，真正修補這項缺陷的軟體版本，其實早在公司9月發布的一輪安全強化更新中就已存在，只是當時未被公開揭露為安全性修補——換言之，從「修補版本存在」到「漏洞公開並要求強制修補」，中間隔了約三個月的空窗期。CISA 12/16同日將其列入已知遭利用漏洞目錄（KEV），聯邦機關修補期限訂在12/19。這項揭露同時落在12月一批總數22個、被多家媒體稱為「破紀錄」的KEV新增名單中，同批另含F5、SAP、FortiWeb、Veeam與VMware vCenter等廠商的已遭利用漏洞。查核範圍內無法取得任何受害組織名單或入侵指標細節。",
+            "en": "Cisco published a security advisory on 12/16 disclosing CVE-2026-131524: an improper buffer-handling flaw in the VPN web server of Secure Firewall ASA and FTD software, scoring a maximum 10.0 on CVSS, exploitable without any authentication to achieve root-level remote code execution or crash the device. Exposure is limited to devices running SSL VPN (webvpn) or an IKEv2 remote-access VPN with client services enabled. Cisco says it discovered the flaw while working a support case and confirmed attackers have been actively exploiting it since November 2026 — but the same advisory also acknowledges that the software release which actually fixes the flaw had already existed since a hardening update Cisco shipped in September, simply not disclosed at the time as a security fix. In other words, roughly three months separated 'the fix already existing' from 'the flaw being disclosed and mandatory patching required.' CISA added it to its Known Exploited Vulnerabilities (KEV) catalog the same day, 12/16, with a federal remediation deadline of 12/19. The disclosure landed within a December batch of 22 KEV additions that multiple outlets called record-breaking, alongside exploited flaws from F5, SAP, FortiWeb, Veeam and VMware vCenter. Within this check's reach, no confirmed victim list or indicator-of-compromise detail was available."
+          },
+          "implication": {
+            "zh": "這條值得你和12/16報告記錄的F5 AI Guardrails SSRF案例放在一起讀，兩者共享同一個結構：漏洞本身都已遭利用，廠商都只承認「已遭利用」卻不公布規模，而且都落在同一波CISA KEV紀錄性大批次裡。但本條多了一層F5案例沒有的資訊：修補版本與公開揭露之間，存在一段長達約三個月、廠商自己承認的空窗期。這給你一個可以直接拿來用的資產管理提問框架：當你評估任何企業的邊界防護裝置（尤其是VPN閘道、防火牆這類「本該最先被patch」的資產）時，不該只問「最新版本有沒有裝」，還要問「廠商宣稱的『最新安全強化版』，距離它被公開列為安全性修補，中間隔了多久」——如果這段空窗期存在，代表有能力追蹤廠商版本差異、而非等公開CVE公告的攻擊者，實際上享有一段公開情報之外的優勢視窗。對威脅獵捕工作而言，這也是一個可反向操作的方法：監控廠商「靜默修補」（即版本更新但未附安全公告）與事後才補發CVE之間的時間差，本身可以當成偵測「攻擊者已經在利用什麼」的領先指標，而不必等CISA的KEV公告。",
+            "en": "This item is worth reading alongside the F5 AI Guardrails SSRF case the 12/16 report recorded; both share the same structure — the flaw was already being exploited, the vendor admits only to exploitation without disclosing scale, and both landed in the same record-setting CISA KEV batch. But this item carries a layer the F5 case did not: a roughly three-month gap, acknowledged by the vendor itself, between the fix existing and the flaw being publicly disclosed. That gives you a directly usable asset-management question: when assessing any enterprise's perimeter devices — VPN gateways and firewalls especially, the assets that should be patched first — don't just ask whether the latest version is installed, ask how long elapsed between the vendor's 'latest hardening release' and that release being publicly identified as a security fix. Where that gap exists, an attacker capable of tracking vendor version diffs, rather than waiting on public CVE announcements, enjoys an advantage window that sits outside public threat intelligence entirely. For threat-hunting work, this is also a reusable method in reverse: monitoring the time lag between a vendor's silent patch (a version bump with no security advisory) and its later-published CVE can itself serve as a leading indicator of what attackers are already exploiting, without waiting for a CISA KEV announcement."
+          },
+          "counterpoint": {
+            "zh": "一點保留：Cisco公告本身並未明確說明9月那一輪「安全強化更新」是否刻意包含這項修補、還是事後回溯才發現剛好涵蓋了它——如果是後者，所謂「三個月空窗期」就不是廠商刻意延遲揭露，而是廠商自己當時也不知道那次更新修了這個洞，兩種情況對廠商究責的意涵完全不同，查核範圍內沒有證據可以區分。另外，這項漏洞的觸發條件要求裝置開啟SSL VPN或IKEv2用戶端服務，並非所有ASA/FTD部署都符合這個條件，不應把CVSS滿分直接讀成「所有ASA/FTD裝置都處於立即風險」。",
+            "en": "One caveat: Cisco's advisory does not clarify whether the September hardening release deliberately included this fix, or whether the fix was only identified in retrospect as having happened to be covered by that update — if the latter, the 'three-month gap' is not deliberate delayed disclosure but the vendor itself not knowing at the time what that update had fixed, and the two scenarios carry very different implications for vendor accountability; nothing in this check's reach distinguishes them. Also, triggering this flaw requires the device to have SSL VPN or IKEv2 client services enabled, which not all ASA/FTD deployments do, so the maximum CVSS score should not be read as meaning every ASA/FTD device is under immediate risk."
+          },
+          "source": "Cisco公司安全公告／CISA KEV（經BleepingComputer、The Hacker News、HelpNetSecurity轉述）",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+          "terms": [
+            "KEV"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "DOJ 12/14宣布12國聯合行動「Operation Dystopia」拿下Akira勒索集團，查扣逾300台伺服器與約300萬美元贖金、羅馬尼亞逮捕1人——但集團洩密網站並未真正下線，查核範圍內它仍在運作",
+            "en": "DOJ Announces 'Operation Dystopia,' a 12-Nation Takedown of the Akira Ransomware Group, Seizing 300-Plus Servers and About $3 Million in Ransom With One Arrest in Romania — but the Group's Leak Site Has Not Actually Gone Dark"
+          },
+          "summary": {
+            "zh": "美國司法部12/14宣布，聯合北美、歐洲與亞洲共12個執法機關的跨國行動「Operation Dystopia」已拿下Akira勒索軟體集團的核心基礎設施：查扣或接管逾300台伺服器與網域、對逾750台伺服器進行鏡像保全、查扣約300萬美元加密貨幣贖金，並在羅馬尼亞逮捕1名嫌疑人。FBI估計Akira與美國境內至少約1,830起入侵事件有關，造成美國受害者合計約4億美元贖金損失，受影響對象涵蓋醫院、學區與金融機構等關鍵基礎設施部門；當局已向逾1,000名潛在受害者發出通知。值得記錄的是：儘管基礎設施遭到大規模查扣，查核範圍內的報導一致指出，Akira的洩密勒索網站並未真正下線，集團本身似乎仍在持續運作。",
+            "en": "The US Department of Justice announced on 12/14 that a 12-nation law enforcement operation spanning North America, Europe and Asia, 'Operation Dystopia,' had taken down core infrastructure of the Akira ransomware group: seizing or taking over more than 300 servers and domains, imaging more than 750 servers for preservation, seizing roughly $3 million in ransom cryptocurrency, and arresting one suspect in Romania. The FBI links Akira to at least about 1,830 intrusions in the United States, with roughly $400 million paid in ransom by American victims, across sectors including hospitals, school districts and financial institutions. Authorities have issued notices to more than 1,000 potential victims. Worth recording: despite the large-scale infrastructure seizure, reporting within this check's reach consistently notes that Akira's extortion leak site has not actually gone dark, and the group itself appears to still be operating."
+          },
+          "implication": {
+            "zh": "這條值得你當成一個可重複套用的檢驗框架，而不只是一則「執法單位打擊犯罪」的例行新聞：任何勒索集團遭查獲的新聞稿，第一個該問的問題不是查扣了多少伺服器或多少贖金，而是集團自己運作所需的三個環節——金流（贖金收取與洗錢管道）、基礎設施（指揮控制伺服器）、人（核心開發與營運人員）——這次行動實際打到了哪幾個環節。Operation Dystopia明確打到的是基礎設施與部分金流，羅馬尼亞1人遭捕代表人的環節只觸及周邊；而洩密網站仍在運作這個事實，恰好印證了「基礎設施可以重建、只要核心人員與金流管道還在」這個勒索產業早已反覆驗證過的韌性邏輯。對你評估任何未來類似的「國際聯合行動拿下某勒索集團」新聞，這給出一個現成的檢查清單：查扣規模的新聞稿數字（伺服器數、金額）只回答「這次行動的聲勢多大」，真正決定集團是否真的瓦解的，是核心開發者與金流管道是否同步被打掉——而這部分的資訊，公開新聞稿通常最晚揭露、甚至完全不揭露。",
+            "en": "This item is worth treating as a reusable evaluation framework rather than a routine 'law enforcement fights crime' story: for any ransomware-group takedown announcement, the first question is not how many servers or how much ransom was seized, but which of the three operational layers a group needs — money flow (ransom collection and laundering channels), infrastructure (command-and-control servers), and people (core developers and operators) — this particular action actually hit. Operation Dystopia clearly hit infrastructure and part of the money flow; one arrest in Romania means the 'people' layer was only touched at the periphery, and the fact that the leak site remains operational is exactly consistent with the resilience logic the ransomware industry has repeatedly demonstrated: infrastructure can be rebuilt as long as the core people and money channels survive. For evaluating any future 'international operation takes down a ransomware group' headline, this gives a ready-made checklist: the seizure numbers in a press release (server counts, dollar amounts) only answer how big the operation looked; what actually determines whether the group is genuinely dismantled is whether the core developers and money channels were hit at the same time — and that information is usually the last thing, or never, disclosed in the public announcement."
+          },
+          "counterpoint": {
+            "zh": "一點保留：「洩密網站仍在運作」這個事實本身，也可能只是反映洩密網站的網域與主要指揮控制基礎設施本來就分屬不同系統，查扣後者不必然立即影響前者的可用性，不應過早解讀成「這次行動基本無效」；司法部過往多起勒索集團行動（包括Hive、LockBit）事後也都觀察到類似「基礎設施遭拿下、品牌短期內改名重組」的模式，本次是否走向同樣結局，仍需等待未來數週到數月的觀察，查核範圍內目前沒有足夠證據下定論。",
+            "en": "One caveat: the fact that the leak site remains operational may simply reflect that the leak site's domain and the group's main command-and-control infrastructure were already on separate systems, so seizing the latter does not necessarily immediately affect the former's availability — this should not be over-read as 'the operation was essentially ineffective.' Several past DOJ ransomware takedowns (including Hive and LockBit) were followed by a similar pattern of the brand rebranding and reorganizing within a short period after infrastructure seizure; whether this case follows the same path requires weeks to months of further observation, and there isn't yet enough evidence within this check's reach to conclude either way."
+          },
+          "source": "美國司法部（DOJ）官方公告（經SecurityWeek、BleepingComputer、Europol轉述）",
+          "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+          "terms": [
+            "Operation Dystopia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "北韓12月已二度單日連發彈道飛彈：12/9-10與12/16接連升級，分析指時機疑與G20邁阿密峰會及俄中技援測試有關——南韓總統府12/10曾為此召開緊急安保會議",
+            "en": "North Korea Fires Ballistic Missiles on Back-to-Back Days Twice in December: 12/9-10 and Again on 12/16, With Analysts Linking the Timing to the Miami G20 and to Testing Russian- or Chinese-Supplied Technology — Seoul's Presidential Office Convened an Emergency Security Meeting on 12/10"
+          },
+          "summary": {
+            "zh": "南韓軍方通報，北韓12/9向海面發射多枚短程彈道飛彈，是其39天以來首次彈道飛彈試射；日本防衛省同步偵測到疑似彈道飛彈的物體落海。隔日12/10北韓再度發射，南韓總統府為此召開緊急安全會議並公開要求北韓立即停止試射。相隔約一週後，南韓軍方12/16再度偵測到北韓朝黃海方向發射數枚短程彈道飛彈，前一日北韓官方甫公開誓言因應所謂「美國主導的威脅」將強化核武力量。據韓聯社統計，12/9這一輪試射是北韓2026年內第20輪飛彈發射。多名分析人士對試射動機看法分歧：一說認為12/9這輪試射是北韓刻意選在G20邁阿密峰會前夕進行的外交姿態，意在吸引國際關注；另一說則指北韓可能正在測試經由中俄軍事支援管道取得的武器系統。",
+            "en": "South Korea's military reported North Korea fired multiple short-range ballistic missiles toward the sea on 12/9, its first ballistic-missile test in 39 days; Japan's defense ministry simultaneously detected a suspected ballistic projectile falling into the sea. Launches continued the next day, 12/10, prompting South Korea's presidential office to convene an emergency security meeting and publicly call on Pyongyang to halt testing immediately. About a week later, on 12/16, South Korea's military again detected several short-range ballistic missiles fired toward the Yellow Sea, a day after North Korea had publicly vowed to strengthen its nuclear forces in response to what it called US-led threats. Per a Yonhap tally, the 12/9 round marked North Korea's 20th round of missile launches in 2026. Analysts disagree on motive: one view holds the 12/9 round was a deliberate diplomatic gesture timed to the Miami G20 summit to draw international attention; another suggests North Korea may be testing weapons systems obtained through Russian or Chinese military-support channels."
+          },
+          "implication": {
+            "zh": "這給你一個可以直接拿來用的時間軸對照：12/9-10這輪試射，恰好落在G20邁阿密峰會（12/14-15）倒數的同一週，而12/16這輪試射，則緊接在G20峰會結束、北韓公開誓言強化核武力量的隔天——如果其中一派分析者「試射是為了在峰會前爭取國際關注」的判斷成立，你應該追蹤的後續指標是：北韓下一輪重大外交場合（例如與中俄的高層互動、或下一場多邊峰會）前夕，是否再度出現類似的試射叢集；如果這個模式在未來幾次場合重複出現，代表北韓已經把「飛彈試射」當成一種可預期、可重複使用的外交訊號工具，而不是單純的軍事測試。另一派「測試中俄軍援技術」的解讀，對你評估北韓飛彈能力的實質精進速度更重要，但查核範圍內沒有任何技術細節（彈種、射程、精準度數據）可以驗證這個假設，兩種解讀目前都停留在分析推測層級，你應該分開追蹤而非合併成單一敘事。",
+            "en": "This gives you a directly usable timeline comparison: the 12/9-10 round of tests landed in the exact week counting down to the Miami G20 summit (12/14-15), while the 12/16 round came the day after North Korea publicly vowed to strengthen its nuclear forces, right after the summit concluded. If the analytical view that 'testing is meant to draw international attention ahead of a summit' holds, the indicator to track going forward is whether a similar cluster of tests recurs ahead of North Korea's next major diplomatic occasion — a high-level interaction with China or Russia, or the next multilateral summit. If that pattern repeats across several such occasions, it would mean North Korea has turned missile testing into a predictable, reusable diplomatic signaling tool rather than simple military testing. The other reading — testing Russian- or Chinese-supplied technology — matters more for assessing the real pace of North Korea's missile-capability advancement, but within this check's reach no technical detail (missile type, range, accuracy data) is available to verify that hypothesis. Both readings remain at the level of analyst speculation for now and should be tracked separately rather than merged into a single narrative."
+          },
+          "counterpoint": {
+            "zh": "兩點保留。第一，「試射與G20時機相關」這個判斷完全來自單一分析人士的推測性發言，查核範圍內沒有北韓官方或任何一手情報文件證實試射決策與峰會本身存在因果關聯，更可能的情況是北韓的試射排程本就有自己的節奏、恰好與峰會撞期。第二，「測試中俄軍援技術」這個說法同樣只是另一名分析人士的猜測，沒有任何公開的彈道數據或殘骸分析可以支持，兩種解讀都不應該被當成已查核的結論。",
+            "en": "Two caveats. First, the judgment that the timing of the tests is linked to the G20 comes entirely from one analyst's speculative comment; nothing within this check's reach from North Korean officials or any primary intelligence document confirms a causal link between the testing decision and the summit itself — it is at least as likely that North Korea's testing schedule follows its own rhythm and simply happened to coincide with the summit. Second, the claim about testing Russian- or Chinese-supplied technology is likewise only another analyst's guess, unsupported by any public trajectory data or debris analysis; neither reading should be treated as a verified conclusion."
+          },
+          "source": "南韓軍方／JCS（經Al Jazeera、Aerotime轉述）",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
+          "terms": [
+            "JCS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "Lutnick 12/17國會作證證實Megaspeed至今未列入實體清單、眾院同日二度卡住NDAA晶片出口語言——12/12報告「監督施壓能逼出政策調整，但不會自動擴大究責軌道」的判斷，本期得到比上次更強的確認",
+            "en": "Lutnick's 12/17 Senate Testimony Confirms Megaspeed Still Isn't on the Entity List as the House Blocks NDAA Chip-Export Language for a Second Time the Same Day — the 12/12 Report's Judgment That Oversight Pressure Forces Policy Tweaks but Doesn't Automatically Widen the Accountability Track Gets a Stronger Confirmation This Round"
+          },
+          "summary": {
+            "zh": "美國商務部長Lutnick 12/17在參議院銀行委員會一場題為「美國出口管制監督」的聽證會上，就Nvidia AI晶片流入中國一案接受跨黨派議員質詢。聽證焦點是：商務部為何至今未將新加坡資料中心業者Megaspeed列入出口管制實體清單——若列入，將阻斷其取得高階AI晶片的管道。Lutnick為此辯護，稱自己只是在執行一個由財政部長Bessent與貿易代表Greer主導的跨部會小組所訂的政策，將責任上交。民主黨參議員Andy Kim公開稱商務部的出口管制執行「徹底失敗」並要求Lutnick辭職；共和黨參議員John Kennedy則告訴他「你正在傷害你的國家」。Lutnick反覆主張Nvidia對客戶自訂的內部限制「實質上等同於」政府出口管制，遭議員當場反駁——私人企業政策不能替代具法律約束力的管制。委員會主席Tim Scott宣布將致函Bessent與Greer要求作證。聽證會召開數小時前，眾院再度未能推進本應納入更嚴格AI晶片出口限制的國防授權法案（NDAA）。",
+            "en": "Commerce Secretary Howard Lutnick testified on 12/17 before the Senate Banking Committee at a hearing titled 'Oversight of US Export Controls,' facing bipartisan questioning over Nvidia AI chips reaching China. The hearing centered on why Commerce has still not added Singapore-based data-center firm Megaspeed to the Entity List — doing so would cut off its access to advanced AI chips. Lutnick defended the inaction by saying he was merely executing policy set by an interagency group led by Treasury Secretary Bessent and Trade Representative Greer, shifting responsibility upward. Democratic Sen. Andy Kim publicly called Commerce's export-control enforcement 'an absolute failure' and called for Lutnick's resignation; Republican Sen. John Kennedy told him 'you're hurting your country.' Lutnick repeatedly argued that Nvidia's own internal customer restrictions are 'effectively identical' to government export controls, which senators disputed on the spot — a private company's policy cannot substitute for legally binding controls. Committee Chair Tim Scott said he would send letters seeking testimony from Bessent and Greer. Hours before the hearing, the House again failed to advance the National Defense Authorization Act (NDAA), which would have included tighter AI-chip export restrictions."
+          },
+          "implication": {
+            "zh": "12/12報告建立的判斷是：國會監督工具（機密聽證室、傳票）升到最高檔之後，換到的只是Nvidia在事實層面的讓步，而司法起訴軌道完全沒有跟著擴大——結論是監督施壓能逼出當事人的政策調整，但不會自動擴大另一條獨立運作的軌道。本條提供的是這個判斷迄今最強的一次確認：這次監督工具升級到了更高一級——從閉門聽證升到公開的跨黨派參院聽證、從質詢企業升到直接質詢內閣閣員、甚至出現公開要求閣員辭職的言論——但換到的結果，依然只是口頭交鋒與互踢皮球（Lutnick把責任推給Bessent與Greer），Megaspeed這個具體的、本該由行政部門直接決定的實體清單列名動作，至今仍未發生；而立法部門想透過NDAA把這個決定寫進法律、繞過行政裁量，同一天也再度失敗。對你評估美國出口管制這整套機制的可信度而言，這給出一個很具體的量尺：當監督工具已經升到「公開要求閣員辭職」這個檔位、政策結果卻仍然原地不動時，代表真正卡住這件事的，不是資訊不透明或問責力道不足，而是行政部門內部本身就存在利益分歧（商務部與財政部、貿易代表之間），而國會目前的工具箱裡，沒有一項能強制解決部會間的分歧。這個結構性瓶頸，比任何一次聽證會的措辭都更值得你放進對話框架。",
+            "en": "The 12/12 report established that after congressional oversight tools escalated to their highest setting (a classified hearing room, subpoena authority), the result was only Nvidia's factual concession, with the judicial-accountability track showing no corresponding expansion — oversight pressure forces the subject's policy adjustment but doesn't automatically widen a separately-operating track. This item offers the strongest confirmation yet of that judgment: oversight tools escalated a further notch this time — from a closed-door hearing to a public, bipartisan Senate hearing; from questioning a company to directly questioning a cabinet secretary; even to public calls for his resignation — yet the outcome remained verbal confrontation and buck-passing (Lutnick pointing at Bessent and Greer), with the concrete action that should be a straightforward executive-branch decision, listing Megaspeed on the Entity List, still not having happened; and the legislature's attempt to write that decision into law through the NDAA, bypassing executive discretion, also failed again the same day. For assessing the credibility of the entire US export-control apparatus, this gives a concrete gauge: when oversight tools have escalated to 'publicly demanding a cabinet secretary's resignation' and the policy outcome still hasn't moved, what's actually blocking it is not a lack of transparency or accountability pressure, but a genuine divergence of interests inside the executive branch itself (between Commerce, Treasury and the Trade Representative's office) — and Congress's current toolkit has nothing that can force inter-agency disagreement to resolve. That structural bottleneck is worth more in your conversation framework than the rhetoric of any single hearing."
+          },
+          "counterpoint": {
+            "zh": "一點保留：Lutnick把責任歸咎於跨部會小組，查核範圍內沒有任何證據可以獨立證實或反駁這個說法——不排除這本身也是一種政治卸責策略，Bessent與Greer是否真的主導了「不列入Megaspeed」這個具體決定，仍待Tim Scott去信後是否真的取得兩人證詞來驗證；在那之前，「究竟是誰在卡住這件事」這個問題，目前仍然只有Lutnick的單方說法。",
+            "en": "One caveat: Lutnick's attribution of responsibility to the interagency group cannot be independently confirmed or refuted within this check's reach — it cannot be ruled out that this is itself a political deflection, and whether Bessent and Greer actually drove the specific decision not to list Megaspeed remains to be tested by whether Tim Scott's letters actually produce their testimony. Until then, the question of who is actually blocking this remains, for now, Lutnick's account alone."
+          },
+          "source": "參議院銀行委員會聽證會（經Roll Call、OPB、CFO Dive、techpolicy.press逐字稿轉述）",
+          "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+          "terms": [
+            "Megaspeed",
+            "NDAA",
+            "Entity List"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "菲律賓武裝部隊12/17簡報首次把壓力座標精確定位到黃岩島本身：12/8-14一週內偵測10艘中國海警／海軍船隻——12/20報告記錄的「南海灰色地帶施壓升溫」，本期找到了具體落點",
+            "en": "The Philippine Military's 12/17 Briefing Is the First to Pin Pressure Precisely on Scarborough Shoal Itself: 10 Chinese Coast Guard and Navy Vessels Detected There in the 12/8-14 Window — the 12/20 Report's 'Gray-Zone Pressure Intensifying' Now Has a Concrete Location"
+          },
+          "summary": {
+            "zh": "菲律賓武裝部隊西菲律賓海發言人Trinidad少將12/17簡報指出，中國在南海的活動範圍已延伸至黃岩島（Scarborough Shoal）本身，12/8至12/14一週內在該處偵測到10艘中國海警與海軍船隻；12/20報告記錄的「26艘船一週監測」數字，是涵蓋西菲律賓海多處島礁的總數，本條則是其中首次被單獨點名、聚焦在黃岩島這一個地點的子集數字。這落在中國此前公告黃岩島「自然保護區」及「管理措施」（禁漁、禁止未經許可進入）之後；菲律賓已正式拒絕承認這些措施，並指控中國的實際控制範圍已從領海基線向外延伸超過24浬。中國11/29發布的月度戰機與轟炸機巡弋報告，同樣顯示其在該礁周邊的空中巡弋活動。",
+            "en": "Philippine Armed Forces spokesperson for the West Philippine Sea, Rear Adm. Trinidad, briefed on 12/17 that Chinese activity in the South China Sea has extended specifically to Scarborough Shoal itself, with 10 Chinese coast guard and navy vessels detected there in the 12/8-14 window. The '26 vessels monitored in a week' figure the 12/20 report recorded was a total across multiple West Philippine Sea features; this item is the first to isolate a subset figure focused specifically on Scarborough Shoal alone. This follows China's earlier declaration of a Scarborough Shoal 'nature reserve' and 'management measures' (fishing bans, entry-permission requirements), which the Philippines has formally rejected, alleging China's actual control now extends more than 24 nautical miles beyond the shoal's territorial baseline. China's own monthly fighter and bomber patrol report, released 11/29, likewise showed aerial patrol activity around the shoal."
+          },
+          "implication": {
+            "zh": "12/20報告當時面對的問題是：26艘船這個數字涵蓋整個西菲律賓海，無法判斷壓力是均勻分布、還是集中在特定地點；本條把這個模糊的「南海整體升溫」敘事，收斂成一個具體、可追蹤的座標——黃岩島本身。這個收斂本身帶有一層訊號：中國選擇把「自然保護區」與「管理措施」這類行政管制工具，優先套用在黃岩島而非其他爭議礁岩，加上同一時期軍機巡弋也集中在這裡，代表黃岩島很可能正在從「爭議漁場」轉型為中國測試「用行政治理工具取代軍事對峙、實現實質控制」這套模式的示範地點。對你判斷南海局勢的實際走向，這給出一個更精確的追蹤指標：不要再問「中國在南海整體上有沒有升溫」，改問「黃岩島周邊的船隻監測數字與空中巡弋頻率，是否持續高於西菲律賓海其他爭議礁岩的平均值」——如果這個落差持續存在且擴大，代表黃岩島已經被北京選定為某種政策實驗場，其後續發展（例如是否出現更明確的驅離行動、或實體設施建設）值得優先於其他礁岩追蹤。",
+            "en": "The 12/20 report faced the problem that the '26 vessels' figure covered the entire West Philippine Sea, making it impossible to tell whether pressure was evenly distributed or concentrated at a specific location. This item converges that vague 'South China Sea-wide escalation' narrative onto one concrete, trackable coordinate: Scarborough Shoal itself. That convergence carries its own signal: China choosing to apply administrative-control tools like a 'nature reserve' and 'management measures' to Scarborough Shoal ahead of other contested features, combined with aerial patrols concentrating there in the same period, suggests the shoal may be transitioning from a contested fishing ground into a demonstration site where Beijing is testing a model of substituting administrative governance tools for military standoff to achieve de facto control. For judging where the South China Sea situation is actually heading, this gives a sharper tracking metric: stop asking whether China is escalating in the South China Sea overall, and instead ask whether vessel-monitoring counts and aerial patrol frequency around Scarborough Shoal keep running above the average for other contested features in the West Philippine Sea. If that gap persists and widens, it would mean Beijing has selected Scarborough Shoal as a policy test site, and its subsequent developments — a more explicit expulsion action, or physical infrastructure construction — deserve tracking priority over other features."
+          },
+          "counterpoint": {
+            "zh": "一點保留：「黃岩島被特別選定為示範地點」這個推論是本站自己的分析建構，AFP的簡報本身只給出船隻數字與地點，並未說明中國為何選擇優先在此處套用行政管制工具；黃岩島本來就是中菲爭議中最具代表性、法律地位也最明確（常設仲裁法院2016年裁決已認定為菲律賓傳統漁場）的地點之一，壓力集中於此也可能只是延續既有爭議熱點、而非刻意選定的新戰略示範，兩種解讀目前都缺乏直接證據區分。",
+            "en": "One caveat: the inference that Scarborough Shoal was specifically selected as a demonstration site is this site's own analytical construction. The AFP briefing itself gives only vessel counts and location, without explaining why China chose to apply administrative tools there first; Scarborough Shoal has long been one of the most prominent and legally clearest flashpoints in the China-Philippines dispute (the 2016 Permanent Court of Arbitration ruling already recognized it as a traditional Philippine fishing ground), so concentrated pressure there may simply continue an existing hotspot rather than reflect a deliberately chosen new strategic showcase. Nothing currently available distinguishes between the two readings."
+          },
+          "source": "菲律賓武裝部隊（AFP）官方簡報（經The Defense Post轉述）",
+          "url": "https://thedefensepost.com/2026/12/17/chinese-forces-philippines-pacific-side/",
+          "terms": [
+            "AFP",
+            "WPS",
+            "Scarborough Shoal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "同一種結構，兩個不相干領域：Cisco修補版本9月就存在、12/16才公開揭露；BIS的EDA新規本期平均審查62天——「已經決定但尚未生效或尚未揭露」的空窗期，是攻擊者與貿易談判雙方共同鎖定的同一種資產",
+            "en": "The Same Structure, Two Unrelated Domains: Cisco's Fix Existed Since September but Was Only Disclosed on 12/16; BIS's EDA Rule Averages a 62-Day Review — the Window Between 'Already Decided' and 'Actually in Effect or Disclosed' Is the Same Asset Both Attackers and Trade Negotiators Target"
+          },
+          "summary": {
+            "zh": "本期兩條各自獨立的訊號，共享同一個骨架。第一條（見本期cyber條目）：Cisco在一次支援案件中發現ASA/FTD防火牆一項CVSS滿分漏洞已遭利用，但真正修補該漏洞的軟體版本，其實早在9月的例行安全強化更新裡就已存在，只是當時未被公開認定為安全性修補，直到12/16才正式揭露並要求強制修補——已修補與已揭露之間，隔了約三個月。第二條（見12/21週報）：BIS對台灣晶背供電EDA工具與技術的新規，核心約束不是否准，是審查時間本身——2025年平均62天，法定基準90天，而晶片設計流程以週計；同一份週報同時記錄，2025年5月同一套EDA管制曾在六週內完整經歷「實施、交易、撤銷」一輪循環。兩條訊號的共同點是：真正的風險與機會，都不在「規則本身寫了什麼」，而在「規則從決定到生效、或從存在到被公開承認」這段中間地帶能拖多久、以及誰有能力搶先利用這段時間差。",
+            "en": "Two independent signals this period share the same skeleton. The first (see this period's cyber item): Cisco discovered during a support case that a maximum-CVSS flaw in its ASA/FTD firewalls had been exploited, but the software release that actually fixed it had existed since a routine September hardening update — simply not publicly identified as a security fix at the time — only formally disclosed and made mandatory to patch on 12/16. Roughly three months separated the fix existing from its disclosure. The second (see the 12/21 weekly): BIS's new rule on backside-power-delivery EDA tools and technology for Taiwan constrains not through denial but through review time itself — averaging 62 days in 2025 against a 90-day statutory benchmark, while chip design runs on weeks; that same weekly also recorded that the same EDA control track completed a full implement-trade-rescind cycle in six weeks back in May 2025. What the two signals share: the real risk and the real opportunity sit not in what a rule's text says, but in how long the gap runs between a decision and its effect, or between something existing and being publicly acknowledged — and in who is positioned to exploit that gap first."
+          },
+          "implication": {
+            "zh": "這給你一個可以跨領域套用的分析框架，而且是本站本期自己做的串接，不是轉述任何單一報導：任何一套「規則／修補已存在，但尚未對外生效或揭露」的機制，都會自動產生一個資訊不對稱的視窗——在Cisco案例裡，這個視窗對能追蹤廠商版本差異的攻擊者有利；在BIS案例裡，這個視窗對能預判審查節奏、提前布局許可申請或替代供應商的企業有利。兩者的共同啟示是：評估任何「規則」或「修補」本身的強弱，意義有限，真正該追問的是這段空窗期的長度，以及誰的情報能力或資源，足以讓他們在空窗期內搶先行動。對你做威脅獵捕與台股量化投資的雙重工作而言，這其實是同一套方法論在兩個場景的應用——無論是追蹤CVE揭露前的廠商版本差異，還是追蹤出口管制規則生效前的企業申請動作，你要盯的指標都不是「規則內容」，是「決定時間」與「生效或揭露時間」之間那段落差本身，而且這段落差，往往比規則內容更能預測誰會是贏家。",
+            "en": "This gives you a cross-domain framework, and it is this report's own synthesis this period, not a relay of any single story: any mechanism where 'a rule or fix already exists but has not yet taken public effect or been disclosed' automatically generates a window of information asymmetry. In the Cisco case, that window favors attackers capable of tracking vendor version diffs; in the BIS case, it favors firms capable of anticipating review tempo and pre-positioning licence applications or alternate suppliers. The shared lesson: assessing the strength of a rule or a fix in isolation has limited value — what actually deserves the question is how long that gap runs, and whose intelligence capability or resources let them move first inside it. For your dual work in threat-hunting and Taiwan-equity quant investing, this is the same methodology applied to two scenes: whether you're tracking vendor version diffs ahead of a CVE disclosure, or tracking corporate licence filings ahead of an export-control rule taking effect, the metric to watch is never the rule's content — it's the gap itself between the decision date and the effective-or-disclosure date, and that gap routinely predicts the winner better than the rule's content does."
+          },
+          "counterpoint": {
+            "zh": "一點保留，而且是本條最根本的限制：這個對照是本站自己在兩則各自獨立、彼此沒有因果關聯的新聞之間做的結構類比，Cisco的揭露時程與BIS的審查節奏分屬完全不同的治理體系（企業資安揭露慣例 vs. 聯邦行政許可程序），背後的誘因結構也不同——Cisco延後揭露的理由查核範圍內未知，而BIS的審查時程是法定程序的自然結果，不應把兩者的相似性過度解讀成某種普遍規律，更合理的定位是：這是一個值得你保留、用來檢驗未來類似案例的分析透鏡，而不是已經被證實的因果機制。",
+            "en": "One caveat, and the most fundamental limit on this item: this comparison is this site's own structural analogy between two independent news items with no causal relationship to each other. Cisco's disclosure timeline and BIS's review tempo belong to entirely different governance systems (corporate security-disclosure practice versus federal administrative licensing procedure), with different underlying incentive structures — the reason for Cisco's delayed disclosure is unknown within this check's reach, while BIS's review timeline is the natural product of statutory process. The similarity should not be over-read as some general law; the more honest framing is that this is an analytical lens worth keeping to test future similar cases against, not an already-proven causal mechanism."
+          },
+          "source": "本站分析（綜合本期Cisco／CISA KEV揭露與12/21週報BIS審查時間數據）",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+          "terms": [
+            "KEV",
+            "BIS",
+            "EDA"
+          ]
+        }
+      ]
+    }
+  ]
+}

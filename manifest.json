@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "reports": [
+    {
+      "file": "reports/2026-12-22-brief.json",
+      "kind": "brief",
+      "date": "2026-12-22",
+      "title": {
+        "zh": "美軍網戰司令部兩個內部網路遭「外國對手」入侵、疑用改造版ARTEX——12/16報告寫的「聯邦機關正在疲於應付AI驅動入侵」這句話，本期要修正成「疲於應付的機關裡包括網戰司令部自己」；同一週Cisco坦承一個CVSS滿分的ASA/FTD未授權RCE已遭利用數月、修補版早在9月就存在卻拖到12/16才公告；DOJ同週宣布12國聯合拿下Akira勒索集團但洩密站仍在運作；Lutnick國會聽證證實Megaspeed至今未列實體清單、眾院同日二度卡住國防授權法案裡的晶片管制條款；北韓12月已兩度單日連發飛彈、分析指與G20時程有關；菲律賓武裝部隊12/17首次把壓力座標精確到黃岩島本身",
+        "en": "Two Internal US Cyber Command Networks Breached by a 'Foreign Adversary' Reportedly Using a Modified ARTEX — This Site's 12/16 Report Said Federal Agencies Were 'Struggling to Keep Up' With AI-Driven Intrusions; This Period Corrects That to Include the Command Built to Fight Them; the Same Week Cisco Admits a CVSS-10.0 Unauthenticated ASA/FTD RCE Has Been Exploited for Months Though the Fix Has Existed Since September; DOJ Announces a 12-Nation Takedown of the Akira Ransomware Group Whose Leak Site Stays Online; Lutnick's Senate Testimony Confirms Megaspeed Is Still Not on the Entity List as the House Blocks NDAA Chip-Export Language a Second Time; North Korea Fires Missiles on Back-to-Back Days Twice This Month, Analysts Link the Timing to the G20; and the Philippine Military's 12/17 Briefing Is the First to Pin Pressure Precisely on Scarborough Shoal Itself"
+      }
+    },
     {
       "file": "reports/2026-12-21-weekly.json",
       "kind": "weekly",

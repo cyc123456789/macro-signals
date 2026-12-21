@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5698,6 +5698,61 @@
       },
       "category": "tech",
       "first_seen": "2026-12-21"
+    },
+    {
+      "term": "USCYBERCOM",
+      "zh": "美軍網戰司令部",
+      "expansion": "United States Cyber Command",
+      "def": {
+        "zh": "美軍十一個聯合作戰司令部之一，負責規劃、協調並執行美國軍方的網路空間作戰，包含防禦美軍自身網路、以及必要時對外執行攻勢性網路行動；與NSA（國家安全局）共用同一位四星上將首長並設於同一基地，兩者職能密切交織但法律授權不同。",
+        "en": "One of the US military's eleven unified combatant commands, responsible for planning, coordinating and conducting US military cyberspace operations — defending the military's own networks and, where authorized, conducting offensive cyber operations abroad. It shares a dual-hatted four-star commander and co-location with the NSA, with closely intertwined functions but distinct legal authorities."
+      },
+      "category": "military",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "term": "Operation Dystopia",
+      "zh": "「反烏托邦行動」",
+      "expansion": "Operation Dystopia",
+      "def": {
+        "zh": "美國司法部主導、12個國家執法機關參與的跨國聯合行動代號，2026年12月用以查扣Akira勒索軟體集團的伺服器、網域與加密貨幣贖金基礎設施。",
+        "en": "Codename for a multinational law-enforcement operation led by the US Department of Justice with 12 participating countries, used in December 2026 to seize servers, domains and cryptocurrency-ransom infrastructure belonging to the Akira ransomware group."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "term": "JCS",
+      "zh": "南韓參謀本部聯合會議",
+      "expansion": "Joint Chiefs of Staff (Republic of Korea)",
+      "def": {
+        "zh": "南韓國防部下轄的軍事指揮機構，統合陸海空三軍作戰，是南韓對外公布北韓飛彈試射等軍事動態的例行官方發布單位。",
+        "en": "South Korea's military command body under the Ministry of National Defense, coordinating joint operations across the army, navy and air force; it is the routine official source for South Korea's public announcements on North Korean missile launches and related military activity."
+      },
+      "category": "military",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "term": "Entity List",
+      "zh": "實體清單",
+      "expansion": "Entity List (US Commerce Department, Bureau of Industry and Security)",
+      "def": {
+        "zh": "美國商務部工業與安全局（BIS）維護的出口管制名單，列入清單的外國企業或組織，原則上無法在未取得特別許可的情況下，取得受美國出口管理條例（EAR）管轄的技術與產品，是美國行政部門用以切斷特定對象取得敏感技術管道的核心工具之一。",
+        "en": "A list maintained by the US Commerce Department's Bureau of Industry and Security (BIS); foreign companies or organizations placed on it generally cannot obtain items subject to the Export Administration Regulations (EAR) without a specific license. It is one of the executive branch's core tools for cutting off a named party's access to sensitive US technology."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "term": "Scarborough Shoal",
+      "zh": "黃岩島",
+      "expansion": "Scarborough Shoal (Bajo de Masinloc / Huangyan Dao)",
+      "def": {
+        "zh": "南海一處環礁，中國與菲律賓均主張主權，2012年起由中國實質控制至今；常設仲裁法院2016年「南海仲裁案」裁決認定其海域為菲律賓傳統漁場，但中國不承認該裁決效力。",
+        "en": "A reef in the South China Sea claimed by both China and the Philippines, under de facto Chinese control since 2012; the 2016 Permanent Court of Arbitration ruling in the South China Sea arbitration recognized its waters as a traditional Philippine fishing ground, a ruling China does not accept."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-22"
     }
   ]
 }
