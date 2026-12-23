@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5753,6 +5753,28 @@
       },
       "category": "geo",
       "first_seen": "2026-12-22"
+    },
+    {
+      "term": "Export Controls Modernization Act",
+      "zh": "出口管制現代化法案",
+      "expansion": "Export Controls Modernization Act of 2026 (S. 6088)",
+      "def": {
+        "zh": "2026年底美國國會通過的出口管制立法，整併MATCH Act、AI Overwatch Act與Chip Security Act三項此前各自獨立推進的提案，並納入BLADE Act條文；核心規定是境外實體若透過雲端或網路連線方式遠端存取實體留在美國或第三地的受管制AI晶片算力，同樣須取得美國出口許可，同時要求商務部建立晶片出口追蹤機制、提高違規民事罰則。",
+        "en": "A US export-control law passed by Congress in late 2026 (S. 6088), merging three previously separate proposals — the MATCH Act, AI Overwatch Act and Chip Security Act — with BLADE Act provisions folded in; its core rule requires a foreign entity accessing controlled AI-chip compute remotely over the cloud or network, even when the hardware itself stays in the US or a third country, to hold a US export licence, and directs Commerce to build chip-export tracking and raise civil penalties for violations."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "term": "ECC",
+      "zh": "橢圓曲線密碼學",
+      "expansion": "Elliptic Curve Cryptography",
+      "def": {
+        "zh": "一種以橢圓曲線代數結構為基礎的公鑰加密技術，廣泛用於Bitcoin、Ethereum等區塊鏈系統的錢包簽章與TLS金鑰交換；其安全性仰賴橢圓曲線離散對數問題在古典電腦上難以求解，與後量子密碼學所屬的格基數學是完全不同的數學基礎。",
+        "en": "A public-key cryptography technique based on the algebraic structure of elliptic curves, widely used for wallet signatures in Bitcoin and Ethereum and for TLS key exchange; its security rests on the elliptic curve discrete logarithm problem being hard to solve on classical computers, a mathematical foundation entirely different from the lattice-based math behind post-quantum cryptography."
+      },
+      "category": "cyber",
+      "first_seen": "2026-12-24"
     }
   ]
 }

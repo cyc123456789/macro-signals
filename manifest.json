@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "reports": [
+    {
+      "file": "reports/2026-12-24-brief.json",
+      "kind": "brief",
+      "date": "2026-12-24",
+      "title": {
+        "zh": "國會跳過卡住的行政部門：《出口管制現代化法案》參院無異議、眾院12/21以331比0通過送交川普簽署——12/22報告「監督施壓不會自動擴大究責軌道」的判斷本期要部分修正；同一週，俄國防部確認的「聖誕停火」其實是三段式48小時分段停火的第一段，12/24才真正開始，12/18報告設下的測試窗口剛起跑；荷姆茲海峽12/20再添一輪不明拋射物攻擊、胡塞無人機同日首次打中吉達天然氣設施；清華大學一名研究者12/17公開的AI輔助橢圓曲線密碼攻擊，查核範圍內估計仍比既有演算法慢上數百萬倍",
+        "en": "Congress Bypasses the Stalled Executive Branch: the Export Controls Modernization Act Clears the Senate by Unanimous Consent and the House 331-0 on 12/21, Heading to Trump's Desk — the 12/22 Report's 'Oversight Pressure Doesn't Automatically Widen the Accountability Track' Judgment Needs a Partial Correction This Period; the Same Week, Russia's Confirmed 'Christmas Ceasefire' Turns Out to Be the First of Three Separate 48-Hour Pauses, Only Actually Starting on 12/24, Just as the 12/18 Report's Test Window Begins; the Strait of Hormuz Takes Another Round of Unidentified Projectile Strikes on 12/20 as a Houthi Drone Hits a Jeddah Gas Facility for the First Time the Same Day; and a Tsinghua Researcher's AI-Assisted Attack on Elliptic-Curve Cryptography, Published 12/17, Is Estimated Within This Check's Reach at Several Million Times Slower Than the Established Classical Method"
+      }
+    },
     {
       "file": "reports/2026-12-22-brief.json",
       "kind": "brief",
