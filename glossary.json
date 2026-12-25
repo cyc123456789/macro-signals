@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5775,6 +5775,17 @@
       },
       "category": "cyber",
       "first_seen": "2026-12-24"
+    },
+    {
+      "term": "EUCOM",
+      "zh": "美軍歐洲司令部",
+      "expansion": "United States European Command",
+      "def": {
+        "zh": "美軍負責歐洲及部分大西洋、北極地區的地理戰鬥指揮部之一，總部位於德國斯圖加特。本站12/26報告記錄其首度為俄烏聖誕停火建立監督小組。",
+        "en": "One of the US military geographic combatant commands, responsible for Europe and parts of the Atlantic and Arctic, headquartered in Stuttgart, Germany. This site's 12/26 report logs it standing up a monitoring mission for the Russia-Ukraine Christmas ceasefire for the first time."
+      },
+      "category": "military",
+      "first_seen": "2026-12-26"
     }
   ]
 }

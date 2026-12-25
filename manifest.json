@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "reports": [
+    {
+      "file": "reports/2026-12-26-brief.json",
+      "kind": "brief",
+      "date": "2026-12-26",
+      "title": {
+        "zh": "聖誕停火12/24如期生效，雙方卻同日互控逾百次違規、美軍歐洲司令部首度設監督小組——12/18報告「外交日曆是落後指標」這次要上修一級；川普拿到參眾兩院無異議通過的《出口管制現代化法案》卻不鬆口簽署、親口向華爾街日報坦承顧慮壓低晶片股價，法定時鐘最晚跑到1/1；同一週，Lutnick聽證會隔天商務部悄悄把47個實體（含Megaspeed印尼子公司）送進實體清單、聯邦公報12/22正式刊登——同一套「不需要同意就加速」的機制，這次在「誰的同意」上分裂成兩種速度；胡塞飛彈12/20擊中吉贊港務碼頭，沙特能源部首度自行證實一名菲律賓籍工人死亡；CISA同期再添Mitel MiCollab與Acronis Backup共10項已遭利用漏洞；Cloudflare則把後量子遷移全面轉換目標從2029年提前到2027年",
+        "en": "The Christmas Truce Takes Effect 12/24 on Schedule, Yet Both Sides Immediately Trade Over a Hundred Violation Claims as US European Command Stands Up Its First Monitoring Mission — the 12/18 Report's 'Diplomatic Calendar Is a Lagging Indicator' Gets Upgraded a Notch; Trump Holds the Export Controls Modernization Act, Passed Unanimously by Both Chambers, Without Committing to Sign It, Telling the Wall Street Journal He Has Reservations About Chip-Stock Prices, as the Statutory Clock Runs to 1/1 at the Latest; the Same Week, One Day After Lutnick's Hearing, Commerce Quietly Adds 47 Entities Including a Megaspeed Indonesia Unit to the Entity List, Formally Published 12/22 — the Same 'Needs No One's Consent, Therefore Accelerates' Mechanism Splits Into Two Speeds Over Whose Consent Is at Stake; a Houthi Missile Hits Jazan Port's Pier on 12/20, With Saudi Arabia's Energy Ministry Itself Confirming a Filipino Worker's Death for the First Time; CISA Adds Ten More Exploited Flaws Spanning Mitel MiCollab and the Acronis Backup Plugin; and Cloudflare Pulls Its Full Post-Quantum Migration Target Forward From 2029 to 2027"
+      }
+    },
     {
       "file": "reports/2026-12-24-brief.json",
       "kind": "brief",
