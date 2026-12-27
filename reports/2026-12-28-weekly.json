@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-28",
+  "kind": "weekly",
+  "title": {
+    "zh": "船停在不會被計數的那條線外面：台海軍機架次掉48%、公務船卻創歷史新高，東沙37次巡邏沒有一次進12浬",
+    "en": "Parked just outside the line that gets counted: PLA sorties around Taiwan fell 48% while government-vessel counts hit all-time highs, and 37 patrols at Pratas never once crossed 12 nautical miles"
+  },
+  "focus": {
+    "zh": "大家在數架次。對手已經換了計量單位：施壓正從「可被計數的事件」改成「不會被計數的佔據日」，而且刻意停在每一條會觸發計數的界線外側——東沙37次巡邏進24浬、零次進12浬，釣魚台連續在鄰接區待了創紀錄的357天、侵入領海次數卻從39降到27。被優化的不是強度，是可計數性；而台北、東京、馬尼拉與市場手上的每一個指標，量的都是事件。",
+    "en": "Everyone is counting sorties. The other side has changed the unit of account: coercion is shifting from the countable event to the uncountable occupancy-day, and the ships are deliberately parked outside every line that would trigger a count — 37 patrols inside Pratas's 24-mile zone and none inside 12, a record 357 days in the Senkaku contiguous zone while territorial-sea intrusions fell from 39 to 27. What is being optimised is not intensity but uncountability — and every indicator Taipei, Tokyo, Manila and the markets hold measures events."
+  },
+  "sections": [
+    {
+      "id": "military",
+      "items": [
+        {
+          "severity": "critical",
+          "confidence": "likely",
+          "title": {
+            "zh": "台海2026年軍機架次腰斬48%，共艦只降7%，而台灣記錄到的中國公務船創下歷史新高——降的是指標，不是施壓",
+            "en": "PLA air sorties around Taiwan halved in 2026 while naval sightings fell only 7% and Chinese government-vessel counts hit records — the indicator fell, the pressure did not"
+          },
+          "summary": {
+            "zh": "台灣國防部2026/1/1至12/27偵獲共機2,700架次，較2025年同期5,236架次下降約48%，日均從15.1降到7.5；同一比較窗口內共艦目擊只下降約7%（另一組統計為231天內架次自3,603降至1,763、降幅51.1%）。但台灣海巡署記錄的中國公務船（海警、科研與其他政府船舶，不含共艦）2026年7月達244艘次，為有紀錄以來單月最高，對比2025年7月的58艘次，以及2026年5月的30、6月的55；若納入金門、馬祖與東沙周邊，7月數字接近倍增至425。CSIS另記錄10月國防部通報165艘公務船為歷史新高、6/1至11/12累計713艘。",
+            "en": "Taiwan's MND detected 2,700 PLA aircraft sorties from 1/1 to 12/27 2026, about 48% below the 5,236 of the same 2025 window, with the daily average down from 15.1 to 7.5; over a comparable window PLAN vessel sightings fell only about 7% (one dataset has sorties down 51.1%, from 3,603 to 1,763, across 231 days). Meanwhile Taiwan's Coast Guard Administration logged 244 Chinese government vessels — coast guard, research and other state hulls, excluding navy — around the main island in July 2026, an all-time monthly high, against 58 in July 2025, and 30 in May and 55 in June of 2026; including Kinmen, Matsu and Pratas nearly doubles July to 425. CSIS separately records a record 165 official ships reported in October and 713 cumulatively from 6/1 to 11/12."
+          },
+          "implication": {
+            "zh": "這一條直接作廢一項本站七天前發布的判斷：12/20報告寫「台海周邊解放軍架次維持在低檔」，並據此把台海與南海讀成一冷一熱。該判讀必須撤回——不是因為數字錯，是因為架次不再是台海施壓的有效代理變數。更一般的失效範圍是：任何以「每日共機架次」當作台海緊張度唯一輸入的指標（包含媒體敘事、多數地緣風險模型，以及你自己做台股部位時會順手看的那條線），在2026年都已經系統性低估。正確的最小修正是改用雙序列：軍機架次量的是演訓與威懾，公務船艘次量的是常態化管轄，兩者可以反向移動。",
+            "en": "This invalidates a judgment this site published seven days ago: the 12/20 brief said PLA sorties around Taiwan were \"holding at low levels\" and read the Strait as cool while the South China Sea heated up. That reading has to be withdrawn — not because the numbers were wrong but because sorties are no longer a valid proxy for pressure on Taiwan. More broadly, any index that takes daily PLA sortie counts as its sole input for Taiwan tension — media narratives, most geopolitical risk models, and the line you glance at when sizing a Taiwan equity position — has been structurally understating 2026. The minimum correction is two series, not one: sorties measure exercises and deterrence signalling, government-vessel counts measure normalised jurisdiction, and the two can move in opposite directions."
+          },
+          "counterpoint": {
+            "zh": "架次下降至少有四種互斥解釋，而且都不需要「策略替代」：解放軍高層整肅打亂大型聯合行動規劃、兩會前的慣例性收斂、改為少而精的高階聯合戰備警巡（此類任務頻次確實大致持平）、以及中美外交節奏。若主因是整肅，那是能力受限而非計量單位改變，本條的因果就反了。另外，公務船與軍機由不同機關以不同口徑發布，兩者不可直接相加或相減，「此消彼長」在資料上並未被證實，只是兩條曲線剛好反向。",
+            "en": "At least four mutually exclusive explanations for the sortie decline require no substitution at all: the purge of senior PLA leadership disrupting planning for large joint operations, the customary lull before the Two Sessions, a shift to fewer but more sophisticated joint readiness patrols (whose frequency has indeed held roughly flat), and the rhythm of US-China diplomacy. If the purge is the main driver, this is a capacity constraint rather than a change of unit, and the causation here is backwards. Separately, government-vessel and aircraft counts come from different agencies on different definitions and cannot be added or netted; no data here establishes substitution, only two curves moving opposite ways."
+          },
+          "source": "PLA Tracker／Taiwan Times 彙整台灣國防部每日公告；台灣海巡署數字經CNN與Taipei Times轉述；CSIS 分析",
+          "url": "https://pla-tracker.skyfaring.net/en/",
+          "terms": [
+            "PLA",
+            "PLAN",
+            "CCG",
+            "CGA"
+          ]
+        },
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "東沙兩年37次海警巡邏進入24浬限制水域，進入12浬領海者為零——界線不是被試探，是被精確避開",
+            "en": "37 coast-guard patrols inside Pratas's 24-mile restricted waters across two years, zero inside the 12-mile territorial sea — the line is not being probed, it is being precisely avoided"
+          },
+          "summary": {
+            "zh": "商業船舶追蹤業者Windward統計2025至2026年共37次中國海警巡邏進入台灣在東沙島主張的24浬限制水域，其中進入12浬領海者為零。台灣海巡署的描述是，中國海警船已從偶發通過轉為年逾30航次的常態巡邏；另有統計指2026年截至10月中旬，海巡署在東沙已執行11次驅離。台灣已在東沙增派一艘100噸級巡防艇並常態派駐較大型巡防船。金門方向呈現同一形狀：2026年初至今約8次海警進入禁限制水域，每次2至4艘、停留數小時，且反覆出現同一批船殼編號，顯示是專責輪值而非臨時派遣；12/8四艘進入後遭海巡署驅離，其中兩艘自4月起即固定成組在金門周邊活動。",
+            "en": "The commercial tracking firm Windward counts 37 China Coast Guard patrols inside the 24-nautical-mile restricted waters Taiwan claims around Pratas across 2025 and 2026, and zero inside the 12-mile territorial sea. Taiwan's Coast Guard Administration describes the shift from occasional transits to a standing pattern of more than 30 a year; one tally puts CGA expulsions at Pratas at eleven by mid-October 2026. Taiwan has added a 100-tonne patrol boat there and now routinely stations larger cutters. Kinmen shows the same shape: roughly eight CCG entries into prohibited and restricted waters so far in 2026, two to four hulls at a time for a few hours, with the same hull numbers recurring — a dedicated rotation rather than ad hoc tasking. Four cutters entered on 12/8 and were expelled; two of them have patrolled together near Kinmen since April."
+          },
+          "implication": {
+            "zh": "這是「最大化佔據、最小化可計數事件」最乾淨的一組證據，因為它顯示的是一個被精算過的空集合。12浬是會產生外交抗議、國際報導與第三國表態的那條線；24浬不會。零不是巧合，是約束條件。對你做威脅獵捕的直接類比：這等同於攻擊者把行為全部壓在偵測規則的門檻值下緣——不是繞過規則，是讀懂規則之後貼著它操作。防守方真正該做的不是調高告警，是改量「停留時間」而不是「觸發次數」。",
+            "en": "This is the cleanest evidence for maximising occupancy while minimising countable events, because what it shows is a carefully engineered empty set. Twelve miles is the line that produces a protest, international coverage and third-country statements; twenty-four produces none. The zero is not coincidence, it is the constraint. The direct analogy for threat hunting: this is an adversary holding every action just under the detection threshold — not evading the rule but operating flush against it after reading it. The defender's answer is not a louder alert but a different measurement: dwell time rather than trigger count."
+          },
+          "counterpoint": {
+            "zh": "「零」也可能不是精算的結果。不進12浬同樣能用兩種平淡的理由解釋：前線指揮官的授權層級不足以批准進入他國主張的領海，或北京單純不願在台灣問題上製造可被美方引用的具體先例。而且37次分攤到兩年約每月1.5次，以中國海警的規模而言並不算密集，把它當成「常態化佔據」可能高估。更關鍵的是，這份計數建立在AIS資料上，而AIS由被量測方自行開關；「零次進入12浬」與「進入12浬時未開AIS」在資料上無法區分。",
+            "en": "The zero may not be engineered at all. Staying outside twelve miles has two mundane explanations: front-line commanders may lack delegated authority to enter waters another party claims as territorial sea, or Beijing may simply not want to hand Washington a citable precedent on Taiwan. And 37 patrols over two years is about 1.5 a month, which is not dense for a fleet this size, so calling it normalised occupancy may overstate it. More fundamentally, the count rests on AIS, which the measured party switches on and off: \"never entered 12 miles\" and \"entered with AIS off\" are indistinguishable in this data."
+          },
+          "source": "Windward 船舶追蹤分析；台灣海巡署公開說明；AMTI 2026年3月東沙分析",
+          "url": "https://windward.ai/blog/china-coast-guard-cutters-at-kinmen-now-operate-as-one-group/",
+          "terms": [
+            "CCG",
+            "CGA",
+            "Pratas",
+            "Kinmen",
+            "Gray Zone",
+            "AIS"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "台灣東側自6/1起維持每月約兩艘海警輪替、涵蓋27,100平方浬——輪替表本身就是訊號，而它完全落在ADIZ架次統計之外",
+            "en": "Two coast-guard cutters a month east of Taiwan since 6/1, covering 27,100 square nautical miles — the duty roster is the signal, and it falls entirely outside the ADIZ sortie count"
+          },
+          "summary": {
+            "zh": "2026/6/1中國海警派出大型巡邏船「岱山」與「白沙」前往台灣東部海域，此後維持平均每月約兩艘的節奏，並以接力方式輪替：8月起為「普陀山」、9月起為「朱家尖」（11月起中方稱加強管控）、10/31由「胡石」帶隊。活動範圍據船舶追蹤資料約27,100平方浬，最近時距台灣東岸約30浬，但停留在台方主張水域之外。台灣海巡署判讀為對方企圖「建立東部海域常態化存在的新常態」。中國海警對外一律稱例行執法巡查並表示將持續。日本8/4定案的《2026防衛白皮書》則明寫海警前沿部署可在灰色地帶對台形成封鎖。",
+            "en": "On 6/1 2026 the China Coast Guard sent the large cutters Daishan and Baita into waters east of Taiwan, and has since averaged about two hulls a month there, handing over in relays: Putuoshan from August, Zhujiajian from September (with Chinese statements claiming strengthened control from November), and Hushi leading on 10/31. Ship-tracking data puts the area covered at roughly 27,100 square nautical miles, approaching within about 30 nautical miles of Taiwan's east coast while staying outside waters Taipei claims. Taiwan's Coast Guard Administration reads it as an effort to establish a \"new normal\" of permanent presence to the east. Beijing calls them routine law-enforcement patrols that will continue. Japan's Defense of Japan 2026, approved 8/4, states that forward-deployed coast-guard vessels could impose a gray-zone blockade of Taiwan."
+          },
+          "implication": {
+            "zh": "輪替是這條裡最重要的細節，不是船數。一旦在場被寫成排班表，持續佔據的邊際成本趨近於零，而且每一次換班都不是事件——沒有任何一方會為「某艘船回港、另一艘接手」提出抗議。對台灣而言還有一層結構問題：ADIZ架次統計的框架覆蓋不到東側這片海域，所以這整套活動在官方每日公布的主力數字裡近乎不可見。把它放回你的模型，意義是：第一島鏈東側的封鎖前置作業，正在一個沒有指標在看的位置累積。",
+            "en": "The rotation, not the hull count, is the detail that matters. Once presence is written as a duty roster the marginal cost of staying approaches zero, and no handover is an event — nobody protests that one ship went home and another took over. There is a structural problem for Taiwan on top of that: the ADIZ sortie framework does not cover these eastern waters, so the whole activity is close to invisible in the headline number the government publishes daily. Put back into your model: the logistical groundwork for a blockade on the Pacific side of the first island chain is accumulating in a place where no indicator is looking."
+          },
+          "source": "Taiwan News 引彭博報導；新華社、CGTN 與人民日報海外版公告；日本防衛省《2026防衛白皮書》",
+          "url": "https://www.taiwannews.com.tw/news/6435563",
+          "terms": [
+            "CCG",
+            "CGA",
+            "ADIZ",
+            "First Island Chain",
+            "Gray Zone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "釣魚台的同一個簽名早在兩年前就出現：鄰接區2025年357天連續第四年創紀錄，侵入領海次數卻從39降到27",
+            "en": "The same signature appeared at the Senkakus two years earlier: a fourth straight record of 357 contiguous-zone days in 2025, while territorial-sea intrusions fell from 39 to 27"
+          },
+          "summary": {
+            "zh": "日本海上保安廳統計顯示，中國海警船2025年在釣魚台鄰接區出現357天，為連續第四年創紀錄；同年侵入日本主張的領海27次，低於2024年的39次，另有8起在領海內追逐日本漁船。2024/11/19起的連續在場紀錄達335天，2025年10月因海象中止、10/24恢復，此前最長紀錄為2023年12月至2024年7月的215天。2026年的侵入次數目前僅見於聚合網站的21至24次之說，文本殘缺、未經證實，本期不作為論據，但方向與2025年一致。",
+            "en": "Japan Coast Guard figures show China Coast Guard ships in the Senkaku contiguous zone on 357 days of 2025, a fourth consecutive annual record, alongside 27 intrusions into the territorial sea Japan claims — down from 39 in 2024 — and eight episodes of pursuing Japanese fishing boats inside it. An unbroken run beginning 19 November 2024 reached 335 days before rough weather ended it in October 2025, with ships returning on 24 October; the previous record was 215 days from December 2023 to July 2024. For 2026 only an aggregator figure of 21 to 24 intrusions appears, with garbled text and no confirmation; it is not used as evidence here, though the direction matches 2025."
+          },
+          "implication": {
+            "zh": "這條的價值在於它證明台海看到的不是新戰術，而是一套已經成熟兩年的方法被外推。對指標設計的意義更直接：東京若只看「侵入領海次數」，2025年讀到的是降溫；只有改看「鄰接區日數」才會看到連續第四年創紀錄。同一組原始資料，兩種讀數，方向相反。你在跟日方或任何第三國對話時，這是最省力的一個切入點——不必爭論意圖，只要問對方用的是哪一個計數欄位。",
+            "en": "The value here is that it shows what Taiwan is seeing is not a new tactic but the extrapolation of a method already two years mature. The lesson for indicator design is more direct: if Tokyo reads only territorial-sea intrusions, 2025 looks like cooling; only the contiguous-zone day count reveals a fourth consecutive record. One dataset, two readings, opposite directions. In conversation with Japanese counterparts or any third country this is the cheapest way in — you do not have to argue about intent, only ask which column they are counting."
+          },
+          "source": "Stars and Stripes 與 RIPS 轉述日本海上保安廳年度統計",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2025-10-22/china-coast-guard-senkaku-japan-19503582.html",
+          "terms": [
+            "CCG",
+            "Senkaku",
+            "Contiguous Zone"
+          ]
+        },
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "黃岩島在佔據日之上疊了一層行政法：國務院自然保護區、四部門16條管理辦法，而共同發布者之一就是執法的海警局本身",
+            "en": "At Scarborough, administrative law is stacked on top of occupancy: a State Council nature reserve and sixteen articles of management measures co-issued by four bodies — one of them the coast guard that enforces them"
+          },
+          "summary": {
+            "zh": "中國國務院2025年9月批准設立「黃岩島國家級自然保護區」，面積約3,523.67公頃，依1994年《自然保護區條例》劃為核心區與實驗區；8/1由自然資源部、國家林業和草原局、中國海警局與海南省人民政府四方聯合發布16條管理辦法，建立協調機制並強化對「非法活動」的監督執法。此前中國已於2024年11月在菲律賓通過《海洋區域法》後公布黃岩島領海基線。中方媒體描述為24小時常態化不間斷巡航，編隊航渡中演練臨檢拿捕、攔阻衝闖與強制拖離，並對漁船開展漁業執法與普法宣傳、加強無人機空中偵察；中方分析自述這是「從反應式驅離到主動式管控」的轉變。AMTI依AIS資料指出，2026年黃岩島的協同海警在場強度超過其2019年開始追蹤以來在南海觀察到的任何水準。菲律賓武裝部隊12/1-7與12/8-14兩週均通報26艘中國海軍與海警船分布於四個地物，其中黃岩島10艘。",
+            "en": "China's State Council approved a Huangyan Dao National Nature Reserve of about 3,523.67 hectares in September 2025, zoned into core and experimental areas under the 1994 Regulations on Nature Reserves. On 8/1 sixteen articles of management measures were issued jointly by the Ministry of Natural Resources, the National Forestry and Grassland Administration, the China Coast Guard and the Hainan provincial government, creating a coordination mechanism and strengthening enforcement against activity deemed illegal. Beijing had already declared territorial-sea baselines around the shoal in November 2024, after the Philippines passed its Maritime Zones Act. Chinese state media describe round-the-clock uninterrupted patrols, with formations drilling boarding and seizure, blocking of intruding vessels and forcible towing, conducting fisheries enforcement and legal-awareness work with fishing boats, and adding drone reconnaissance; Chinese commentary calls this a shift from reactive expulsion to proactive control. AMTI, using AIS data, reports that concerted coast-guard presence at the shoal in 2026 exceeds anything it has observed in the South China Sea since it began tracking in 2019. The Philippine military logged 26 Chinese navy and coast guard vessels across four features in both 12/1-7 and 12/8-14, ten of them at Scarborough."
+          },
+          "implication": {
+            "zh": "佔據日本身不產生權利，但它產生「可被歸檔的行政行為」——而行政行為才是後續法律與政治主張的原料。最值得記住的是發布主體：四個共同發布單位裡有一個是中國海警局，也就是執法機關同時是規則的共同作者，這讓每一次登臨、驅離與拖離都自動落在一份自己參與訂定的國內法文本裡。對你跟各國決策者對談時，這是比「又來了幾艘船」有用得多的一層：真正在累積的不是船，是卷宗。",
+            "en": "Occupancy-days generate no rights by themselves, but they generate filed administrative acts — and administrative acts are the raw material of later legal and political claims. The detail worth remembering is who issued the measures: one of the four co-issuers is the China Coast Guard itself, so the enforcement agency is a co-author of the rule, and every boarding, expulsion and tow now lands inside a domestic legal text the enforcer helped write. In conversation with policymakers this is a far more useful layer than another ship count: what is accumulating is not hulls but case files."
+          },
+          "counterpoint": {
+            "zh": "法律上這條最可能是空的。UNCLOS下的海洋權利源自法律資格而非有效控制，持續在場與行政措施不會自動生出權利；2016年仲裁庭已一致認定黃岩島為「岩礁」，不享有EEZ與大陸棚。美國國務院LIS-143對歷史性權利的三要件——主張權威、持續行使、他國默認——第三項明確不成立：菲律賓逐次提出外交抗議、美國公開譴責、12月Pulse Asia民調76%菲律賓民眾選美國為協防夥伴，默認的反面證據相當充分。換句話說，北京累積的行政紀錄在國際法庭上可能一文不值，真正有效的只是政治與事實層面的既成化——而把這兩者混為一談，正是本篇最容易犯的錯。",
+            "en": "Legally this may be empty. Maritime entitlement under UNCLOS flows from legal title rather than effective control, and continuous presence plus administrative measures do not automatically generate rights; a unanimous tribunal found in 2016 that Scarborough is a rock with no EEZ or continental shelf. The third limb of the US State Department's LIS-143 test for historic rights — acquiescence by other states — plainly fails: the Philippines protests each incident, Washington condemns publicly, and a December Pulse Asia poll has 76% of Filipinos naming the United States as their preferred partner at sea. Beijing's accumulating paperwork may be worth nothing before a tribunal, and what actually works is only the political and factual fait accompli — conflating the two is the easiest mistake this piece could make."
+          },
+          "source": "USNI News、China Daily 與美軍印太司令部法律要點轉述中國國務院與四部門文件；AMTI AIS 分析；菲律賓武裝部隊每週通報",
+          "url": "https://news.usni.org/2025/09/15/philippines-rejects-chinese-scarborough-shoal-nature-reserve-claim",
+          "terms": [
+            "CCG",
+            "Scarborough Shoal",
+            "UNCLOS",
+            "Effectivités",
+            "Acquiescence",
+            "AMTI",
+            "EEZ",
+            "AIS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "三個首都用三種事件型計數，對手生產的是佔據日——而量測這件事的AIS，開關在被量測方手上",
+            "en": "Three capitals counting three kinds of event, an adversary manufacturing occupancy-days — and the AIS that measures it is switched on and off by the measured party"
+          },
+          "summary": {
+            "zh": "把本期四條證據併起來看，骨架是同一個。台北每日公布的是軍機架次（事件），東京年度統計的主力欄位是侵入領海次數（事件），馬尼拉的通報格式是「某週、某幾個地物、幾艘」（事件），而三地同時發生的實質變化都是在場時間：台灣東側每月輪替、東沙貼著24浬、釣魚台鄰接區357天、黃岩島24小時不間斷。更尖銳的是量測層本身：AMTI對黃岩島、Windward對東沙的判斷都建立在AIS上，而AIS是船方自願廣播的訊號，可隨時關閉；換言之，被量測方同時掌握著量測系統的輸入端。三個首都用的指標形狀不一致、口徑不互通，而唯一跨場景可比的那個資料源，恰好是對手可以操控的那個。",
+            "en": "Put the four pieces of evidence together and the skeleton is identical. Taipei publishes aircraft sorties daily (events), Tokyo's headline annual column is territorial-sea intrusions (events), Manila reports so many hulls at these features this week (events) — while the substantive change in all three places is time on station: monthly rotation east of Taiwan, patrols hugging 24 miles at Pratas, 357 contiguous-zone days at the Senkakus, round-the-clock presence at Scarborough. Sharper still is the measurement layer itself: AMTI at Scarborough and Windward at Pratas both build on AIS, a signal vessels broadcast voluntarily and can switch off at will. The measured party controls the input to the measurement system. Three capitals use indicator shapes that do not reconcile, and the one data source comparable across all of them is precisely the one the adversary can manipulate."
+          },
+          "implication": {
+            "zh": "對你的兩份工作這是同一套方法論。做威脅獵捕時，你早就知道「告警數下降」不等於「入侵減少」，正確的替代指標是停留時間、持久化存取與資料來源完整性；這一期的地緣材料顯示海上發生的是一模一樣的事，而且更關鍵的是：你會把AIS缺口本身當成訊號而不是缺值，這正是provenance思維在地緣資料上的直接應用——量測鏈的可信度要和量測結果分開評估。做台股部位時可操作的修正有兩步：第一，不要用單一事件計數（架次、衝突新聞則數）當台海風險因子，改建「船日」序列，也就是各距離帶（12浬／24浬／鄰接區／東側巡區）內的在場船天數；第二，把AIS的中斷時段獨立成一個欄位，因為在這套框架下，資料不見的時候往往正是事情發生的時候。",
+            "en": "For both of your jobs this is one methodology. In threat hunting you already know that fewer alerts does not mean fewer intrusions, and that the right substitutes are dwell time, persistence and source completeness; the geopolitical material here shows the same thing happening at sea — and, more importantly, you would treat an AIS gap as signal rather than as a missing value, which is provenance thinking applied directly to geopolitical data: the trustworthiness of the measurement chain has to be assessed separately from the measurement. For a Taiwan equity book the actionable correction has two steps. First, stop using a single event count — sorties, or the number of conflict headlines — as the Taiwan risk factor, and build a ship-day series instead: vessel-days on station within each distance band (12 miles, 24 miles, contiguous zone, the eastern patrol box). Second, make AIS outages their own column, because in this framework the moment the data disappears is usually the moment something is happening."
+          },
+          "counterpoint": {
+            "zh": "佔據日未必比事件更有預測力，而這才是本條最該被挑戰的地方。真正的開戰前兆很可能仍然是事件型的——動員、禁航公告、演習代號、保險市場的反應——而佔據日是一條緩慢、平滑、幾乎不會轉折的序列，它能描述現狀卻未必能預測轉折。更糟的是，船日序列極易被天氣、東北季風與維修週期污染：釣魚台那次335天的連續紀錄就是因為海象不佳才中斷，與政策意圖無關。如果把佔據日直接當成風險因子，很可能只是把雜訊換了一個比較聰明的名字，並且在最需要預警的那一刻仍然沉默。",
+            "en": "Occupancy-days may not predict better than events, and that is where this item most deserves challenge. The real precursors to war are probably still event-shaped — mobilisation, navigation warnings, named exercises, the reaction of insurance markets — while occupancy-days form a slow, smooth series that almost never inflects: good at describing a status quo, not necessarily at predicting a break in it. Worse, ship-day series are easily contaminated by weather, the northeast monsoon and maintenance cycles: the 335-day Senkaku run ended because of rough seas, not policy. Treating occupancy as a risk factor may just be renaming noise more cleverly, and it may still be silent at the exact moment a warning is needed."
+          },
+          "source": "本站整合：台灣國防部與海巡署公開計數、日本海上保安廳年度統計、菲律賓武裝部隊每週通報、AMTI 與 Windward 的 AIS 分析",
+          "url": "https://amti.csis.org/occupational-risk-chinese-presence-surges-at-scarborough-shoal/",
+          "terms": [
+            "AIS",
+            "CCG",
+            "CGA",
+            "AFP",
+            "AMTI",
+            "Gray Zone",
+            "provenance graph"
+          ]
+        }
+      ]
+    }
+  ],
+  "narrative": {
+    "zh": "**上期推演校準**\n\n12/21週報的六條指標七天內無一到期（2/16的A:6豁免遊說、3/31的經濟部通道與第一件晶背供電個案許可、6/30的A16授權語言、第二個架構型ECCN、EDA開關再上交換清單）。只有一條擦到邊：《出口管制現代化法案》兩院無異議通過卻躺在總統桌上不簽，川普自承顧慮壓低晶片股價，這讓「閥門可交易」的機率略升但不構成驗證。該校準的是本站七天前的另一句：12/20報告寫「台海周邊解放軍架次維持在低檔」，把台海與南海讀成一冷一熱。這錯在比結論更上游的地方——我拿軍機架次當台海施壓的代理變數。2026年架次確實腰斬，但同期台灣記錄到的中國公務船創歷史新高。台海沒有降溫，是我的溫度計只有一根水銀柱。\n\n**問題是什麼**\n\n灰色地帶施壓的計量單位正在改變。過去二十年這類行為的產出是「事件」：一次越過中線、一次進入領海、一次水砲。事件可計數、會上新聞、能被抗議，各國預警體系與所有把地緣風險放進模型的人用的都是事件型指標。對手現在生產的卻是「佔據日」——持續、低強度、不觸發任何計數門檻的在場。這不是強度下降，是產品換了，而結果不是低估，是反向讀數：指標下降，控制加深。\n\n**機制怎麼運作**\n\n四步。一、找出每一條會觸發計數的界線，停在外側：東沙的12浬會產生抗議、新聞與第三國表態，24浬不會。二、把在場變成排班表，持續佔據的邊際成本就趨近於零，而換班本身不是事件。三、在佔據之上疊行政文件——自然保護區、管理辦法、領海基線、漁業執法——把每次出海轉成可歸檔的行政紀錄，爭議從主權爭端改寫成國內環境與漁政管理。四、讓對手的量測系統替你保密，因為它量不到。目標函數：最大化佔據，約束條件是可計數事件趨近於零。\n\n**證據**\n\n台海：1/1至12/27共機2,700架次，較2025年同期5,236架次降約48%，日均15.1掉到7.5，同期共艦目擊只降約7%；台灣海巡署記錄的中國公務船2026年7月卻達244艘次、單月歷史新高，2025年7月僅58。東沙：兩年內37次海警巡邏進入24浬限制水域，進入12浬者為零。釣魚台：中國海警2025年在鄰接區出現357天、連續第四年創紀錄，侵入領海卻從2024年的39次降到27次。黃岩島：國務院2025年9月批准國家級自然保護區，8/1由自然資源部、國家林草局、中國海警局與海南省政府四方聯合發布16條管理辦法——執法機關本身是規則的共同作者。\n\n**各方自己怎麼說**\n\n北京：海警稱「常態化不間斷巡航」「依法處置非法侵權船隻」，中方分析自述為「從反應式驅離到主動式管控」；要的不是嚇阻，是一份份可歸檔的管轄紀錄。台北：海巡署判讀對方要「建立東部海域常態化存在的新常態」，已在東沙加派百噸級巡防艇，但官方每日公布的主力數字仍是架次，自己的主指標正在失準。馬尼拉：菲律賓武裝部隊用「某週、某幾個地物、幾艘」計數，每次事件最大化公開，剛好與北京的最小化事件相反。東京：8/4定案的《2026防衛白皮書》新增釣魚台海警壓力專章，明寫海警前沿部署可在灰色地帶形成對台封鎖。華府：12/5水砲事件後的譴責用「海上人命安全」而非主權語言，顯示美方也還沒有處理佔據型施壓的詞彙。彼此最在意：北京在意馬尼拉把事件國際化的速度，馬尼拉在意華府承諾是否延伸到非武力事件，東京在意釣魚台模式會不會外推到先島群島，台北在意東側輪替是不是封鎖的後勤彩排，華府在意哪一次水砲會變成條約義務的觸發點。\n\n**未來 3–6 個月的推演與觀察指標**\n\n主判斷：事件型指標續降、佔據型指標續升，背離擴大。一、1/31前：日本海上保安廳的2026年釣魚台統計，鄰接區日數是否第五度創紀錄而侵入領海次數再降。二、1/31前：台灣的2026全年公務船統計是否與架次並列發布，若並列代表官方端指標改版已發生。三、3/31前：東沙是否出現第一次進入12浬，這是本篇最乾淨的否證點。四、3/31前：台灣東側兩艘/月的輪替是否續航、是否首見萬噸級大型艦。五、6/30前：黃岩島是否出現第二份行政文件，或保護區模式被複製到第二個地物。六、6/30前：是否有任何一方官方改以「船日」而非「艘次」發布統計。\n\n**我可能錯在哪**\n\n一、本期WebFetch實質不可用（amti.csis.org、thediplomat.com等在本容器DNS解析失敗），所有數字都來自搜尋引擎對二手來源的摘要，一手文件一頁都沒親眼讀到，請全部當待查核。二、最可能的錯是因果倒置：架次下降的主因可能是解放軍高層整肅，公務船上升可能只是海警擴編，我把兩條獨立曲線讀成一個策略；檢驗很乾脆——若2027年架次回升而公務船不降，本篇核心就垮了。三、海巡署的244、國防部的165、CSIS的713出自不同機關不同口徑，我當成同一條趨勢用。四、東沙的「零」建立在AIS上，而AIS可以關閉，零可能只是沒看見。五、模式配適：10/12寫修復排程、12/22寫空窗期、本期寫不可計數性，連續三次同一形狀，通常代表我在挑證據。六、法律面我可能高估行政紀錄的價值——UNCLOS的海洋權利源自法律資格而非有效控制，2016年仲裁已認定黃岩島是無EEZ的岩礁。",
+    "en": "**Calibrating the last forecast**\n\nNone of the 12/21 weekly's six indicators came due in seven days (A:6 exemption lobbying by 2/16; Taiwan's MOEA fast lane and a first backside-power licence by 3/31; A16 licence language, a second architecture-level ECCN and the EDA valve returning to a trade list by 6/30). One grazed the edge: the Export Controls Modernization Act, passed unanimously by both chambers, sits unsigned while Trump says he worries it depresses chip-stock prices — that nudges up the prior on \"the valve is tradable\" without verifying it. What needs correcting is something this site wrote seven days ago. The 12/20 brief said PLA sorties around Taiwan were \"holding at low levels\" and read the Strait as cool while the South China Sea heated up. That is wrong upstream of the conclusion: I used sorties as the proxy for pressure on Taiwan. Sorties did halve in 2026 — and over the same months Chinese government-vessel counts logged by Taiwan hit all-time highs. The Strait did not cool. My thermometer had one column of mercury.\n\n**What the problem is**\n\nThe unit of account in gray-zone coercion is changing. For twenty years the output was the event: a median-line crossing, a territorial-sea entry, a water cannon. Events are countable, they make news, a foreign ministry can protest them — and every warning system, and everyone who puts geopolitical risk into a model, runs on event-shaped indicators. What the other side now manufactures is occupancy-days: continuous, low-intensity presence that trips no counting threshold. Not de-escalation, a different product — and the result is not understatement but a reversed reading: the indicator falls while control deepens.\n\n**How the mechanism works**\n\nFour steps. Find every line that triggers a count and park outside it: twelve miles at Pratas produces a protest, a headline and third-country statements, twenty-four produces none. Turn presence into a duty roster, and the marginal cost of staying approaches zero while no handover is an event. Stack administrative paper on the occupancy — nature reserve, management measures, baselines, fisheries enforcement — so each sortie becomes a filed record and the dispute is rewritten from sovereignty quarrel into domestic environmental administration. Then let the adversary's measurement system keep the secret, because it cannot see this. The objective function: maximise occupancy subject to countable events approaching zero.\n\n**The evidence**\n\nTaiwan: 2,700 PLA aircraft sorties from 1/1 to 12/27, about 48% below the 5,236 of the same 2025 window, 15.1 a day down to 7.5, while naval sightings fell only about 7% — yet Taiwan's Coast Guard Administration logged 244 Chinese government vessels in July 2026, an all-time monthly record, against 58 in July 2025. Pratas: 37 coast-guard patrols inside the 24-mile restricted waters over two years, zero inside 12. Senkakus: Chinese cutters in the contiguous zone on 357 days of 2025, a fourth consecutive record, while territorial-sea intrusions fell from 39 in 2024 to 27. Scarborough: a State Council national nature reserve approved in September 2025, then sixteen articles of management measures on 8/1, co-issued by the Ministry of Natural Resources, the forestry administration, the China Coast Guard and Hainan province — the enforcer is a co-author of the rule.\n\n**How each side tells it**\n\nBeijing: \"normalised, uninterrupted patrols,\" \"handling infringing vessels in accordance with law,\" and in its own commentary a shift from reactive expulsion to proactive control. The product is not fear but a filing cabinet of jurisdictional records. Taipei: the Coast Guard reads an attempt to establish a \"new normal\" of permanent presence east of the island and has added a 100-tonne cutter at Pratas — yet the figure published daily is still sorties, so its own primary indicator is going blind. Manila counts the opposite way, reporting hulls per feature per week and publicising every incident to the maximum, the mirror image of Beijing's minimisation. Tokyo: Defense of Japan 2026, approved 8/4, adds a chapter on Senkaku coast-guard pressure and says forward-deployed cutters could impose a gray-zone blockade of Taiwan. Washington condemned the 12/5 water cannon in the language of safety of life at sea rather than sovereignty — it has no settled vocabulary for occupancy-type coercion either. What each most wants to know about the other: Beijing watches how fast Manila internationalises an incident; Manila whether American commitments extend to non-kinetic events; Tokyo whether the Senkaku template reaches the Sakishima islands; Taipei whether the eastern rotation is a logistics rehearsal for blockade; Washington which water cannon becomes a treaty trigger.\n\n**Projections and indicators, three to six months**\n\nBase case: event indicators keep falling, occupancy indicators keep rising, the divergence widens. By 1/31, whether Japan's 2026 Senkaku statistics show a fifth record year of contiguous-zone days alongside another drop in territorial-sea entries. By 1/31, whether Taiwan publishes full-year government-vessel totals beside sortie counts — that would mean the official indicator set has already been revised. By 3/31, whether a cutter enters 12 miles at Pratas, the cleanest falsification of this piece. By 3/31, whether the two-a-month rotation east of Taiwan holds and whether a 10,000-tonne class cutter appears. By 6/30, whether a second administrative instrument lands at Scarborough or the reserve template is copied to another feature. By 6/30, whether any government starts publishing ship-days rather than ship-counts.\n\n**Where I am most likely wrong**\n\nFirst: WebFetch was effectively unusable this week — amti.csis.org, thediplomat.com and others failed DNS resolution in this container — so every figure comes from search-engine summaries of secondary sources and I read no primary document. Second, the likeliest error is reversed causation: sorties may have fallen because of the purge of PLA leadership, and vessel counts risen simply because the coast guard is expanding — two independent curves read as one strategy. The test is clean: if sorties recover in 2027 without vessel counts falling, this collapses. Third, the CGA's 244, the MND's 165 and the CSIS figure of 713 come from different agencies on different definitions and I use them as one trend. Fourth, the Pratas zero rests on AIS, which can be switched off, so zero may mean unseen. Fifth, pattern-fitting: repair scheduling on 10/12, the disclosure gap on 12/22, uncountability today — three variations on \"the real battlefield is the measurement layer,\" which usually means I am selecting evidence. Sixth, I may overrate administrative records: entitlement under UNCLOS flows from legal title rather than effective control, and the 2016 award already found Scarborough to be a rock with no EEZ."
+  }
+}

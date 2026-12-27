@@ -5786,6 +5786,116 @@
       },
       "category": "military",
       "first_seen": "2026-12-26"
+    },
+    {
+      "term": "CCG",
+      "zh": "中國海警局",
+      "expansion": "China Coast Guard",
+      "def": {
+        "zh": "中國的海上執法機關，2018年起改隸武警部隊、受中央軍委指揮，2021年《海警法》授權其在中國主張管轄的海域使用武器。近年成為南海、東海與台灣周邊灰色地帶施壓的主要執行者，因為它的行動在法律上被歸類為執法而非軍事行動。",
+        "en": "China's maritime law-enforcement service. Placed under the People's Armed Police and thus the Central Military Commission in 2018, and empowered by the 2021 Coast Guard Law to use weapons in waters China claims. It is now the principal instrument of gray-zone pressure in the South China Sea, East China Sea and around Taiwan, precisely because its actions are legally framed as law enforcement rather than military operations."
+      },
+      "category": "military",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "PLAN",
+      "zh": "中國人民解放軍海軍",
+      "expansion": "People's Liberation Army Navy",
+      "def": {
+        "zh": "解放軍的海軍軍種。在台灣國防部每日公告中與「共機架次」並列為「共艦」計數，是衡量台海軍事活動的另一條序列；2026年其目擊數的下降幅度遠小於軍機架次。",
+        "en": "The naval service of the PLA. Taiwan's MND reports PLAN vessel sightings alongside aircraft sorties in its daily releases, making it a second series for measuring activity around Taiwan; in 2026 its decline was far shallower than the fall in air sorties."
+      },
+      "category": "military",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Pratas",
+      "zh": "東沙群島",
+      "expansion": "Pratas Islands (Dongsha)",
+      "def": {
+        "zh": "台灣實際控制的南海島群，位於高雄西南約240浬，由海巡署駐守。台灣主張其周邊12浬領海與24浬限制水域；2025至2026年中國海警巡邏反覆進入24浬但未進入12浬，使該處成為觀察灰色地帶界線操作最乾淨的樣本。",
+        "en": "A South China Sea atoll group administered by Taiwan, roughly 240 nautical miles southwest of Kaohsiung and garrisoned by its Coast Guard. Taiwan claims a 12-mile territorial sea and 24-mile restricted zone there; across 2025-26 Chinese coast-guard patrols repeatedly entered the 24-mile band but never the 12, making Pratas the cleanest available sample of gray-zone line management."
+      },
+      "category": "military",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Kinmen",
+      "zh": "金門",
+      "expansion": "Kinmen (Quemoy)",
+      "def": {
+        "zh": "台灣管轄、緊鄰中國廈門的外島群，距中國海岸僅數浬。台灣劃設禁止與限制水域而非一般領海，2024年翻船事件後中國海警開始常態進入該水域巡邏，形成與東沙類似的反覆在場模式。",
+        "en": "Taiwan-administered islands a few nautical miles off Xiamen on the Chinese coast. Taiwan designates prohibited and restricted waters there rather than an ordinary territorial sea; since the 2024 capsizing incident the China Coast Guard has patrolled inside them routinely, producing a recurring-presence pattern similar to Pratas."
+      },
+      "category": "military",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Senkaku",
+      "zh": "釣魚台列嶼",
+      "expansion": "Senkaku Islands (Diaoyu Dao)",
+      "def": {
+        "zh": "由日本實際管轄、中國與台灣均主張主權的東海島嶼。中國海警自2012年起持續在其鄰接區活動，2025年達357天、連續第四年創紀錄，是觀察「佔據型施壓」最長的一條時間序列。",
+        "en": "East China Sea islands administered by Japan and claimed by both China and Taiwan. China Coast Guard ships have operated in the contiguous zone continuously since 2012, reaching 357 days in 2025 for a fourth consecutive record — the longest available time series of occupancy-style pressure."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Contiguous Zone",
+      "zh": "鄰接區",
+      "expansion": "Contiguous Zone",
+      "def": {
+        "zh": "UNCLOS第33條規定的海域，自領海基線起算12至24浬。沿海國在此僅能行使海關、財政、移民與衛生事項的管制權，不享有領海主權。因為進入鄰接區在法律與政治上遠不如進入領海敏感，它成為持續在場而不觸發抗議的理想空間。",
+        "en": "The band from 12 to 24 nautical miles off the baselines, under UNCLOS Article 33, where a coastal state may enforce only customs, fiscal, immigration and sanitary rules and holds no territorial sovereignty. Because entering it is far less legally and politically sensitive than entering the territorial sea, it is the ideal space for sustained presence that triggers no protest."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Gray Zone",
+      "zh": "灰色地帶",
+      "expansion": "Gray Zone Operations",
+      "def": {
+        "zh": "刻意維持在武裝衝突門檻之下的強制行為，典型手段包括海警執法、海上民兵、法律戰與資訊作戰。其設計目的是讓對手難以援引自衛權或盟約義務，近年的演化方向是從可計數的單一事件轉向不可計數的持續在場。",
+        "en": "Coercion deliberately kept below the threshold of armed conflict — coast-guard enforcement, maritime militia, lawfare and information operations — designed so the target cannot easily invoke self-defence or alliance obligations. Its recent evolution runs from countable discrete incidents toward uncountable sustained presence."
+      },
+      "category": "military",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Effectivités",
+      "zh": "有效統治行為",
+      "expansion": "Effectivités (effective administration)",
+      "def": {
+        "zh": "國際法上指一國對爭議領土實際行使主權權能的行為，如立法、行政管理、執法與司法管轄。在領土爭端中可作為主權歸屬的證據，但UNCLOS下的海洋權利源自法律資格而非有效控制，因此海域爭端中其效力遠弱於陸地領土爭端。",
+        "en": "Acts by which a state actually exercises sovereign authority over disputed territory — legislation, administration, enforcement, adjudication. They can serve as evidence of title in territorial disputes, but maritime entitlements under UNCLOS flow from legal title rather than effective control, so their weight at sea is far weaker than on land."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Acquiescence",
+      "zh": "默認",
+      "expansion": "Acquiescence",
+      "def": {
+        "zh": "國際法上指一國在應當提出異議時保持沉默，因而被推定接受他國主張。它是歷史性權利主張的要件之一（美國國務院LIS-143列為第三項要件），也是爭端方必須逐次抗議的法律原因——抗議的功能不是阻止行動，是阻斷默認的成立。",
+        "en": "In international law, a state's silence where objection would be expected, taken as presumed acceptance of another's claim. It is one limb of a historic-rights claim — the third in the US State Department's LIS-143 test — and the legal reason disputants protest every incident: the protest does not stop the act, it blocks acquiescence from forming."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "term": "AMTI",
+      "zh": "亞洲海事透明倡議",
+      "expansion": "Asia Maritime Transparency Initiative",
+      "def": {
+        "zh": "美國智庫CSIS轄下的研究計畫，自2019年起以AIS船舶訊號與衛星影像長期追蹤南海各地物的船舶活動，是公開來源中少數能提供跨年度可比在場數據的機構；其方法學的根本限制在於AIS可由船方自行關閉。",
+        "en": "A research programme at CSIS that has tracked vessel activity at South China Sea features since 2019 using AIS signals and satellite imagery — one of the few open sources offering presence data comparable across years. Its methodological limit is fundamental: AIS can be switched off by the vessels being tracked."
+      },
+      "category": "geo",
+      "first_seen": "2026-12-28"
     }
   ]
 }

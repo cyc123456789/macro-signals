@@ -2,6 +2,15 @@
   "updated": "2026-12-28",
   "reports": [
     {
+      "file": "reports/2026-12-28-weekly.json",
+      "kind": "weekly",
+      "date": "2026-12-28",
+      "title": {
+        "zh": "船停在不會被計數的那條線外面：台海軍機架次掉48%、公務船卻創歷史新高，東沙37次巡邏沒有一次進12浬",
+        "en": "Parked just outside the line that gets counted: PLA sorties around Taiwan fell 48% while government-vessel counts hit all-time highs, and 37 patrols at Pratas never once crossed 12 nautical miles"
+      }
+    },
+    {
       "file": "reports/2026-12-28-brief.json",
       "kind": "brief",
       "date": "2026-12-28",
