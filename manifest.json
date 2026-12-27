@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "reports": [
+    {
+      "file": "reports/2026-12-28-brief.json",
+      "kind": "brief",
+      "date": "2026-12-28",
+      "title": {
+        "zh": "聖誕停火三段式結構的第一段12/26屆滿，俄軍一小時內以逾240架攻擊無人機、彈道與巡弋飛彈重擊基輔等五州能源網、烏克蘭總參謀部統計停火期間俄方已違規逾7,383次——12/18至12/26四份報告逐步收斂的「外交日曆是落後指標」判斷，本期拿到至今最直接的一次驗證，下一測試窗落在12/31-1/2；同一週，川普12/23仍拒絕鬆口是否簽署《出口管制現代化法案》，中國同日經Reuters獨家報導放出「法案成為法律即考慮稀土全面禁運」的報復警告，法定時鐘最晚跑到1/1、中國現行稀土暫緩措施本身則在1/10到期；商務部47個實體列入實體清單被Tom's Hardware等爆出未套用FDPR，輝達晶片全數台灣製造理論上不受管轄，BIS反駁另有先進運算FDPR覆蓋；胡塞12/27攻擊吉達一處電力變電站、沙特聯軍誓言「強力回應」；CISA 12/23再添Movable Type與Quantum CatDV共四項已遭利用漏洞，修補到列管相隔22天",
+        "en": "The First of Three Christmas-Truce Segments Lapses 12/26, and Russia Hits Kyiv and Energy Grids Across Five Oblasts Within the Hour With Over 240 Attack Drones Plus Ballistic and Cruise Missiles, as Ukraine's General Staff Counts More Than 7,383 Russian Violations During the Truce Itself — the 'Diplomatic Calendar Is a Lagging Indicator' Judgment Built Across Four Reports From 12/18 to 12/26 Gets Its Most Direct Confirmation Yet, With the Next Test Window at 12/31-1/2; the Same Week, Trump Still Won't Say on 12/23 Whether He'll Sign the Export Controls Modernization Act as China, in a Reuters Exclusive the Same Day, Floats Retaliation Weighing a Full Rare-Earth Export Ban Conditioned on the Bill Becoming Law, With the Statutory Clock Running to 1/1 at the Latest and China's Own Rare-Earth Suspension Expiring 1/10; Commerce's 47-Entity Listing Is Flagged by Tom's Hardware and Others for Skipping FDPR — Leaving Taiwan-Made Nvidia Chips Arguably Outside Its Reach, Which BIS Disputes, Citing a Separate Advanced Computing FDPR; Houthis Strike a Jeddah Power Substation 12/27 as the Saudi-Led Coalition Vows a 'Firm Response'; and CISA Adds Four More Exploited Flaws (Movable Type, Quantum CatDV) on 12/23, a 22-Day Gap From Patch to KEV Listing"
+      }
+    },
     {
       "file": "reports/2026-12-26-brief.json",
       "kind": "brief",
