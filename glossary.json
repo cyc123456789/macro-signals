@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5896,6 +5896,17 @@
       },
       "category": "geo",
       "first_seen": "2026-12-28"
+    },
+    {
+      "term": "Khamis Mushait",
+      "zh": "哈米斯穆謝特",
+      "expansion": "Khamis Mushait, Aseer Province, Saudi Arabia",
+      "def": {
+        "zh": "沙烏地阿拉伯西南部阿西爾省的城市，緊鄰King Khalid Air Base（哈立德國王空軍基地），是沙烏地空軍主要駐地之一，近期多次成為胡塞飛彈與無人機針對電力、雷達等軍事相關設施的攻擊目標。",
+        "en": "A city in southwestern Saudi Arabia's Aseer Province, adjacent to King Khalid Air Base, one of the Royal Saudi Air Force's main installations; repeatedly targeted in recent Houthi missile and drone strikes on power and radar infrastructure tied to the base."
+      },
+      "category": "military",
+      "first_seen": "2026-12-30"
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "reports": [
+    {
+      "file": "reports/2026-12-30-brief.json",
+      "kind": "brief",
+      "date": "2026-12-30",
+      "title": {
+        "zh": "川普12/27在Truth Social反轉決定不簽《出口管制現代化法案》、卻放任其1/1至1/2自動生效——12/26報告「可能不簽」的校正方向本期得到確認；同一天Axios獨家揭露白宮簡訊告知共和黨議員，這份法案會讓中國攻台「無可避免」，與12/28週報用PLA架次/公務船數據建立的台海施壓框架分屬兩種訊號層次；紅海戰線向沙國內陸擴散，葉門軍方12/26宣稱攻擊Khamis Mushait電力與雷達設施，同日利雅德攔截事件傳出2死24傷；北韓三中全會12/18-21定調2027年持續擴核，IAEA估庫存逼近100枚彈頭；荷蘭NCSC-NL與歐盟12/16將Trellix HX鑑識設備三項漏洞列為已遭利用、其中一項CVSS滿分10.0",
+        "en": "Trump Reverses on Truth Social (12/27), Declining to Sign the Export Controls Modernization Act Yet Letting It Lapse Into Law Around 1/1-1/2 — Confirming the 12/26 Report's 'Possible Non-Signature' Call; the Same Day, an Axios Exclusive Reveals a White House Text Telling GOP Lawmakers the Bill Makes a Chinese Attack on Taiwan 'Inevitable,' a Signal Layer Distinct From the 12/28 Weekly's Sortie/Vessel-Based Framework; the Red Sea Front Spreads Inland as Yemeni Forces Claim a 12/26 Strike on Khamis Mushait's Power and Radar Sites While the Same Day's Riyadh Interception Is Confirmed to Have Killed 2 and Injured 24; North Korea's 12/18-21 Plenary Sets a 2027 Course of Continued Nuclear Expansion as the IAEA Estimates a Stockpile Nearing 100 Warheads; and the Dutch NCSC-NL and EU List Three Trellix HX Forensics-Appliance Flaws as Actively Exploited on 12/16, One a Perfect CVSS 10.0"
+      }
+    },
     {
       "file": "reports/2026-12-28-weekly.json",
       "kind": "weekly",
