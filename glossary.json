@@ -5940,6 +5940,50 @@
       },
       "category": "cyber",
       "first_seen": "2027-01-02"
+    },
+    {
+      "term": "AOF",
+      "zh": "代理式攻擊框架",
+      "expansion": "Agentic Offensive Framework",
+      "def": {
+        "zh": "以大型語言模型代理為核心、可自行規劃並執行攻擊步驟的進攻性工具框架統稱，ARTEX、Cairn、PentAGI、HexStrike均屬此類；與傳統滲透測試工具的差別在於它能在沒有操作者逐步下令的情況下自行串接偵察、利用與橫向移動。CISA與FBI於2026年12月首度以政府名義正式列名這類框架實際用於攻擊聯邦機關與關鍵基礎設施，使工具本身而非僅操作者成為政策指定的潛在對象。",
+        "en": "Umbrella term for offensive tooling built around large-language-model agents that can plan and execute attack steps autonomously, including ARTEX, Cairn, PentAGI and HexStrike. What separates them from conventional penetration-testing tools is their ability to chain reconnaissance, exploitation and lateral movement without an operator issuing each step. In December 2026 CISA and the FBI named such frameworks officially for the first time as being used against federal agencies and critical infrastructure, making the tool itself, not only its operator, a candidate object of policy designation."
+      },
+      "category": "cyber",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "term": "Trellix HX",
+      "zh": "Trellix HX 端點鑑識與回應設備",
+      "expansion": "Trellix HX (formerly FireEye HX) Endpoint Forensics Appliance",
+      "def": {
+        "zh": "Trellix（原FireEye）的端點偵測、回應與鑑識平台，用於在事故調查中蒐集與保全端點證據、建立事件時間線。2026年12月遭揭露三項可遠端利用的高危漏洞、其中一項CVSS滿分10.0，荷蘭NCSC-NL與歐盟均於12/16列為已遭實際利用——這類設備一旦被攻破，受影響的不只是存取權，還包括事後歸因所依賴的證據本身的完整性。",
+        "en": "Trellix's (formerly FireEye's) endpoint detection, response and forensics platform, used to collect and preserve endpoint evidence and build incident timelines during investigations. In December 2026 three remotely exploitable high-severity flaws were disclosed, one at CVSS 10.0, and both NCSC-NL and the EU listed them as actively exploited on 12/16 — when an appliance of this class is compromised, what is lost is not only access but the integrity of the evidence on which subsequent attribution depends."
+      },
+      "category": "cyber",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "term": "F5 AI Guardrails",
+      "zh": "F5 AI 防護閘道",
+      "expansion": "F5 AI Guardrails",
+      "def": {
+        "zh": "F5推出的AI應用防護產品，用於在企業與大型語言模型之間過濾提示與回應、阻擋注入與資料外洩。2026年12月9日遭揭露存在已遭實際利用的伺服器端請求偽造漏洞CVE-2026-144435（CVSS v4.0 8.5），同日經CISA列入已知遭利用漏洞目錄，是「防護工具本身成為攻擊面」的代表案例。",
+        "en": "F5's AI application protection product, which filters prompts and responses between enterprises and large language models to block injection and data exfiltration. On 9 December 2026 it was found to carry an actively exploited server-side request forgery flaw, CVE-2026-144435 (CVSS v4.0 8.5), added to CISA's Known Exploited Vulnerabilities catalogue the same day — a representative case of a protective tool becoming the attack surface itself."
+      },
+      "category": "cyber",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "term": "Super Power Rail",
+      "zh": "超級電軌（台積電晶背供電技術）",
+      "expansion": "TSMC Super Power Rail (SPR)",
+      "def": {
+        "zh": "台積電自行開發的晶背供電網路（BSPDN）實作，將供電網移到晶圓背面以降低壓降並釋出正面佈線空間，預定首先用於A16製程節點。2026年12月15日生效的美國出口管制新規將晶背供電專用的EDA軟體（3D007）與相關技術與製程配方（3E005）納入管制，但被管制人是美國EDA供應商而非台積電：Super Power Rail本身是台灣開發的技術，成品晶片明文不在規則範圍內，在台量產不需美國許可。",
+        "en": "TSMC's in-house implementation of backside power delivery, moving the power network to the wafer's back side to reduce IR drop and free front-side routing, slated to debut on the A16 node. The US export rule effective 15 December 2026 brought EDA software specific to backside power delivery (3D007) and the associated technology and process recipes (3E005) under control, but the controlled parties are the US EDA vendors rather than TSMC: Super Power Rail is Taiwan-developed technology, finished chips are explicitly out of scope, and mass production in Taiwan requires no US licence."
+      },
+      "category": "tech",
+      "first_seen": "2027-01-02"
     }
   ]
 }

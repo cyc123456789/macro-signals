@@ -1,0 +1,274 @@
+{
+  "date": "2027-01-02",
+  "kind": "monthly",
+  "title": {
+    "zh": "十二月全局：共識改用減法生產，而量測儀器自己先倒了——當計數器握在被計數方手上，「沒有發生」和「沒有被計到」在你的資料裡長得一模一樣",
+    "en": "December in One Frame: Consensus Is Now Produced by Subtraction, and the Measuring Instruments Fell First — When the Counter Is Held by the Counted, 'Did Not Happen' and 'Was Not Counted' Look Identical in Your Data"
+  },
+  "focus": {
+    "zh": "12月推翻了上月報告「需要集體同意的層次在凍結」：多拉宣言靠排除南非產出文本、《出口管制現代化法案》以眾院331比0通過，卡住的反而是只需一人點頭的那一層；同月防守方自己的鑑識與防護設備成批進入CISA KEV，而台海架次、工業勒索、凍結金額、北韓彈頭四組數字都由被量測方決定怎麼計——本月該學的不是哪件事發生了，是你手上哪個數字量的根本不是你以為的那件事。",
+    "en": "December overturned last month's \"the layer requiring collective consent is frozen\": the Doral Declaration produced a text by excluding South Africa, the Export Controls Modernization Act cleared the House 331-0, and what actually stalled was the layer needing one man's signature. The same month, defenders' own forensic and protective appliances entered the CISA KEV catalogue in bulk, while Taiwan Strait sorties, industrial ransomware, frozen funds and North Korean warheads were all counted by the party being measured. The lesson is not which events occurred, but which of your numbers measures something other than what you think."
+  },
+  "sections": [
+    {
+      "id": "nexus",
+      "items": [
+        {
+          "severity": "critical",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "共識改用減法生產：多拉宣言靠排除南非、巴西不署名而成立，《出口管制現代化法案》以眾院331比0通過——12/2月報「需要集體同意的層次在凍結」這條判斷本期正式失效",
+            "en": "Consensus Is Now Produced by Subtraction: the Doral Declaration Succeeded by Excluding South Africa and Letting Brazil Abstain, While the Export Controls Modernization Act Cleared the House 331-0 — the 12/2 Monthly's \"Layer Requiring Collective Consent Is Frozen\" Is Hereby Void"
+          },
+          "summary": {
+            "zh": "12/15白宮發布多拉宣言：19個會員國加17個受邀國背書，僅巴西未署名、南非遭排除，中國簽了字——12/16報告預判的「2008年以來首次難產」在48小時內被推翻。同月《出口管制現代化法案》參院以無異議通過、眾院12/21以331比0通過，是全年最高強度的集體同意。真正卡住的是只需一人點頭的那一層：川普讓法案躺了至少五天，向華爾街日報自承顧慮壓低晶片股價，12/27在Truth Social宣布不簽署、但未否決，放任其1/1至1/2自動生效。",
+            "en": "On 12/15 the White House issued the Doral Declaration: nineteen member states plus seventeen invitees endorsed it, only Brazil withheld signature, South Africa was excluded, and China signed — overturning within 48 hours the 12/16 report's call of a \"first deadlock since 2008.\" The same month the Export Controls Modernization Act passed the Senate by unanimous consent and the House 331-0 on 12/21, the strongest collective consent of the year. What stalled was the layer needing one man's nod: Trump sat on the bill for at least five days, told the Wall Street Journal he worried about depressing chip stocks, and on 12/27 announced on Truth Social that he would not sign it — without vetoing, letting it lapse into law around 1/1-1/2."
+          },
+          "implication": {
+            "zh": "你必須把上月那條規則整個換掉。正確的讀法不是「單邊快、集體慢」，是「便宜的快、要付可見價格的慢」——而集體同意在兩種情況下最便宜：把反對者從名冊裡拿掉（多拉宣言），或把成本轉嫁給不投票的人（331比0約束的是行政部門，不是議員）。對你的實務意義：看到任何一份「一致通過」的文件，先問兩件事——這次的名冊跟上次一樣嗎？簽字的人承擔了什麼？若答案是「名冊改過」和「什麼都沒有」，那份文件的資訊量接近零，不該進你的風險模型。",
+            "en": "Replace last month's rule wholesale. The correct reading is not \"unilateral is fast, collective is slow\" but \"cheap is fast, visibly priced is slow\" — and collective consent is cheapest in two cases: remove the dissenters from the roster (Doral), or shift the cost onto people who do not vote (331-0 binds the executive, not the legislators). Practically: whenever you see a \"unanimous\" document, ask two things — is this the same roster as last time, and what did the signatories actually bear? If the answers are \"the roster changed\" and \"nothing,\" the document carries near-zero information and does not belong in your risk model."
+          },
+          "source": "白宮12/15發布之Doral Declaration全文；美國眾議院12/21表決紀錄（331比0，經Axios、CryptoBriefing轉述）；川普12/27 Truth Social貼文（經NBC News轉述）",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
+          "terms": [
+            "G20",
+            "Doral Declaration",
+            "Export Controls Modernization Act"
+          ]
+        },
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "「已經決定」與「看得見」之間的空窗期，是攻擊者與談判者共用的同一種資產：Cisco修補版本9月就存在卻12月才揭露，BIS平均審查62天，Movable Type從修補到列入KEV隔22天",
+            "en": "The Window Between \"Already Decided\" and \"Visible\" Is a Single Asset Shared by Attackers and Negotiators: Cisco's Patch Existed in September but Was Disclosed in December, BIS Review Averages 62 Days, Movable Type Took 22 Days From Patch to KEV"
+          },
+          "summary": {
+            "zh": "本月至少四組數字量到同一種空窗：Cisco ASA/FTD一個CVSS 10.0免驗證root漏洞已遭利用數月，而修補版本9月就存在、12月才公開揭露；CISA 12/23把Six Apart Movable Type列入KEV，距離12/1修補發布22天，是12月第三個獨立驗證的「已修補但未揭露」案例；BIS 2025年平均處理時間62天（2022年為37天），而美中貿易全國委員會調查中66%企業稱實際等待超過法定90天；捷克內政部12/15證實遭滲透17個月才發現。",
+            "en": "At least four sets of numbers this month measured the same window: a Cisco ASA/FTD unauthenticated root flaw at CVSS 10.0 had been exploited for months while its patch had existed since September and was disclosed only in December; CISA added Six Apart Movable Type to KEV on 12/23, 22 days after the 12/1 patch, December's third independently verified \"patched but undisclosed\" case; BIS averaged 62 days of processing in 2025 against 37 in 2022, with 66% of firms in a US-China Business Council survey reporting waits beyond the statutory 90 days; and the Czech Interior Ministry confirmed on 12/15 that it had been penetrated for seventeen months before detection."
+          },
+          "implication": {
+            "zh": "這是本月最可操作的一條，因為它給了一個可以直接量的變數：在你研究的任何體系裡，「決定做出」到「外界可見」的時間差有多長？這個差距就是對手的作業空間，而且它在兩個完全不相干的領域（漏洞揭露、出口許可）呈現同樣的量級——都是數十天到數個月。對資安研究：把這個延遲本身建成provenance graph上的一條屬性，而不是假設揭露時間等於事件時間，否則你整條時間線會系統性地往後平移數個月。對投資：任何「政策已定案」的消息，先假設市場已經消化了一部分，因為決定與公告之間永遠有人看得見。",
+            "en": "This is the month's most operational item because it hands you a directly measurable variable: in any system you study, how long is the gap between \"decision made\" and \"externally visible\"? That gap is the adversary's working space, and it shows the same order of magnitude across two wholly unrelated domains — vulnerability disclosure and export licensing — tens of days to several months. For security research: model that latency as an attribute on your provenance graph rather than assuming disclosure time equals event time, or your whole timeline shifts systematically months to the right. For investing: treat any \"policy is settled\" headline as partly priced in already, because somebody can always see the gap between decision and announcement."
+          },
+          "source": "本站分析，綜合Cisco安全公告與CISA KEV（ASA/FTD，經BleepingComputer轉述）、CISA KEV 12/23新增項目（經Security Affairs轉述）、BIS向國會年度報告與美中貿易全國委員會調查（經Legal 500轉述）、捷克總理Babis公開聲明（經路透轉述）",
+          "url": "https://www.legal500.com/intelligence/united-states/international-law/bis-fy2025-annual-report-signals-major-increase-in-export-enforcement",
+          "terms": [
+            "KEV",
+            "BIS",
+            "CISA"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "五個互不相關的領域，同一個毛病：計數器握在被計數方手上——東沙的零建立在可關閉的AIS上，Dragos的零建立在洩密網站，北韓的100枚彈頭來自IAEA而非平壤",
+            "en": "Five Unrelated Domains, One Defect: the Counter Is Held by the Counted — the Pratas Zero Rests on Switchable AIS, the Dragos Zero Rests on Leak Sites, and North Korea's 100 Warheads Come From the IAEA, Not Pyongyang"
+          },
+          "summary": {
+            "zh": "本月可以並排檢視五組數字，它們的共同點不是主題而是量測結構：東沙兩年37次海警巡邏進24浬、進12浬者為零，但這個零建立在AIS上，而AIS可由被量測方關閉；Dragos第三季1,266起工業勒索零起走到ICS Cyber Kill Chain第二階段，但母體是洩密網站與公開揭露，受害者最不想承認的恰是控制層被碰；Binance案凍結28.4億美元、九週返還2,782萬；北韓庫存逼近100枚彈頭的唯一公開數字來自IAEA署長，平壤未正面回應；薩達拘留設施55至57死至今只有衝突一方說得出來。",
+            "en": "Five sets of numbers can be placed side by side this month, sharing not a subject but a measurement structure. At Pratas, thirty-seven coast guard patrols entered the 24nm zone over two years and zero entered 12nm — but that zero rests on AIS, which the measured party can switch off. Dragos recorded 1,266 Q3 industrial ransomware cases with zero reaching ICS Cyber Kill Chain stage two — but the population is leak sites and voluntary disclosure, and control-layer compromise is exactly what victims least want to admit. The Binance case froze $2.84bn and returned $27.82m in nine weeks. The only public figure for North Korea's near-100 warheads comes from the IAEA Director General, with no response from Pyongyang. And the 55-to-57 deaths at the Saada detention facility remain attested by one side of the conflict alone."
+          },
+          "implication": {
+            "zh": "這條直接打到你的本業。在provenance graph上，「這條邊不存在」和「這條邊不可觀測」目前通常被編碼成同一個null，而本月五個案例說明這兩者在推論上完全不同：前者是證據，後者是對手的產出。具體該做的是把可觀測性變成圖上的一級屬性——每條邊除了有無，還要帶一個「誰控制這個觀測管道」的標記。這同時是一個還沒人做、但政策圈急需的研究題目，因為現在所有地緣風險模型都把官方統計當成母體量測。",
+            "en": "This lands directly on your own discipline. On a provenance graph, \"this edge does not exist\" and \"this edge is unobservable\" are usually encoded as the same null, yet this month's five cases show they are inferentially different: the first is evidence, the second is the adversary's product. The concrete move is to promote observability to a first-class attribute — every edge carries not only presence or absence but a marker for who controls the observation channel. It is also an unclaimed research topic that the policy world badly needs, because every geopolitical risk model currently treats official statistics as a measurement of the population."
+          },
+          "source": "本站整合：台灣國防部與海巡署公開計數、AMTI東沙AIS分析、Dragos《Industrial Ransomware Analysis Q3 2026》（經Industrial Cyber轉述）、Elliptic凍結時序（經FinanceFeeds轉述）、IAEA署長Grossi公開發言（經Al Jazeera轉述）",
+          "url": "https://amti.csis.org/occupational-risk-chinese-presence-surges-at-scarborough-shoal/",
+          "terms": [
+            "AIS",
+            "ICS Cyber Kill Chain",
+            "IAEA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "用來產生證據的東西先成為入口：Trellix HX鑑識／EDR設備、F5自家的AI Guardrails、Cisco Secure Email Gateway與ASA/FTD，12月整批進入已遭利用漏洞目錄，其中三項CVSS滿分10.0",
+            "en": "The Instruments That Generate Evidence Became the Entry Points: Trellix HX Forensics/EDR Appliances, F5's Own AI Guardrails, Cisco Secure Email Gateway and ASA/FTD All Entered the Known-Exploited Catalogue in December, Three of Them at CVSS 10.0"
+          },
+          "summary": {
+            "zh": "12月可列出一份完整的清單：Trellix HX鑑識／EDR設備三項可遠端利用的高危漏洞、其中一項CVSS 10.0，荷蘭NCSC-NL與歐盟12/16均列入已遭利用；F5自家AI防護產品AI Guardrails存在已遭利用的SSRF（CVE-2026-144435，CVSS v4.0 8.5），12/9經CISA同日列入KEV；Cisco Secure Email Gateway反垃圾郵件引擎免驗證即可取得root，12/9列入KEV，是9月以來第三個遭實際利用的SEG漏洞；Cisco ASA/FTD一個CVSS 10.0免驗證root的VPN漏洞已遭利用數月。12月單批KEV新增含F5、SAP、Fortinet等共22個已遭利用漏洞。",
+            "en": "December yields a complete list. Three remotely exploitable high-severity flaws in Trellix HX forensics/EDR appliances, one at CVSS 10.0, were listed as exploited by both NCSC-NL and the EU on 12/16. F5's own AI protection product, AI Guardrails, carried an exploited SSRF (CVE-2026-144435, CVSS v4.0 8.5) added to KEV by CISA on 12/9. The Cisco Secure Email Gateway anti-spam engine allowed unauthenticated root and entered KEV on 12/9, the third exploited SEG flaw since September. A Cisco ASA/FTD VPN flaw at CVSS 10.0 granting unauthenticated root had been exploited for months. One December KEV batch alone added 22 exploited flaws including F5, SAP and Fortinet."
+          },
+          "implication": {
+            "zh": "對威脅獵捕而言這是一個立即可動的獵捕假設類別，而且它比一般的「邊界設備漏洞」更嚴重：鑑識設備、EDR、郵件閘道與AI防護產品不只是入口，它們是你的證據來源。一旦它們被攻破，你的事件時間線、你的告警基準線、你用來做歸因的那些紀錄，全部變成對手可寫入的資料。實務動作：把環境裡所有「會寫入或匯出鑑識證據」的設備列成一張清單，對每一台問同一個問題——如果這台被攻破，我的provenance graph裡哪些邊會變成對手可控？Vectra 12/2記錄的希臘政府機構案例正是這種形態：操作者只靠一份過期的郵件伺服器匯出檔，就用裡面已失效的金鑰偽造管理員權限。",
+            "en": "For threat hunting this is an immediately actionable hypothesis class, and it is worse than ordinary edge-device exposure: forensics appliances, EDR, mail gateways and AI guardrails are not merely entry points, they are your evidence sources. Once compromised, your incident timelines, your alerting baselines and the very records you attribute from all become adversary-writable data. The concrete move: enumerate every device in your environment that writes or exports forensic evidence, and ask each the same question — if this box is owned, which edges in my provenance graph become adversary-controlled? The Greek government case Vectra documented on 12/2 is exactly this shape: the operator needed only an expired mail-server export, then forged administrator rights from already-invalid keys inside it."
+          },
+          "source": "CISA已知遭利用漏洞目錄（KEV）；荷蘭NCSC-NL 12/16公告；F5、Cisco、Trellix原廠安全公告（均經BleepingComputer、SecurityWeek、Cloud Security Alliance等轉述）",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+          "terms": [
+            "KEV",
+            "EDR",
+            "SSRF",
+            "CVSS",
+            "Trellix HX",
+            "F5 AI Guardrails"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "自主性不是單調推進，是雙峰分布：CISA與FBI 12月首度以政府名義列名ARTEX等代理式攻擊框架，但同月CloudSEK記錄的Rhysida分支把選目標與按加密鍵完整保留給人類",
+            "en": "Autonomy Is Not a Monotonic Advance but a Bimodal Distribution: CISA and the FBI Named ARTEX and Other Agentic Offensive Frameworks Officially for the First Time in December, While CloudSEK Documented a Rhysida Affiliate Reserving Target Selection and the Encryption Key Entirely for Humans"
+          },
+          "summary": {
+            "zh": "12/2月報設過一條否證條件：12/31前若出現第二份agentic作戰報告、歸因依據明確不是主控台外洩，主線二即嚴重削弱。12月的結果是兩邊都走：供給面明顯增加——CISA與FBI 12/1、12/5-6聯合通報首度以政府名義列名ARTEX、Cairn、PentAGI、HexStrike實際用於攻擊聯邦機關與關鍵基礎設施，Vectra 12/2揭露9月以來三起實戰案例，12/22另有美軍網戰司令部兩個內部網路遭入侵、疑用改造版ARTEX（單一來源、未證實）。但自主程度沒有單調上升：CloudSEK 11/29記錄的Rhysida分支用開源代理OpenCode做入侵偵察與跨案追蹤，決策層（選目標、訂交戰規則、按加密鍵）完全由人類保留，與GTIG 11/16記錄的全程無人介入案例站在光譜兩端。",
+            "en": "The 12/2 monthly set a falsifier: if a second agentic-operations report appeared before 12/31 whose attribution clearly did not rest on console exposure, thread two would be severely weakened. December went both ways. Supply rose sharply — joint CISA/FBI advisories on 12/1 and 12/5-6 named ARTEX, Cairn, PentAGI and HexStrike officially for the first time as frameworks used against federal agencies and critical infrastructure; Vectra disclosed three live cases since September on 12/2; and on 12/22 two internal US Cyber Command networks were reported breached via a modified ARTEX build (single source, unverified). But the degree of autonomy did not rise monotonically: the Rhysida affiliate CloudSEK documented on 11/29 used the open-source agent OpenCode for intrusion reconnaissance and cross-case tracking while reserving the entire decision layer — target selection, rules of engagement, pressing the encryption key — for humans, standing at the opposite end of the spectrum from the fully unattended GTIG case of 11/16."
+          },
+          "implication": {
+            "zh": "不要用單一維度描述對手的自主性，否則你的獵捕假設會集中在光譜的錯誤一端。正確的切法是分開量兩件事：代理在「偵察與橫向移動」的使用率（高且快速上升）與在「決策層」的使用率（低且沒有明顯上升）。這個區分對防守有直接後果——前者產生大量可偵測的自動化行為特徵，後者才改變歸因的性質。另外值得記的是，本月政府首度正式列名這些框架，代表工具本身正在變成被指定的對象；12/2月報設的那個2/28觀察點（OFAC或歐盟是否在指定公告中點名框架而非個人法人）現在更值得盯。",
+            "en": "Do not describe adversary autonomy on one axis, or your hunting hypotheses will cluster at the wrong end of the spectrum. Measure two things separately: agent use in reconnaissance and lateral movement (high and rising fast) versus agent use at the decision layer (low and not visibly rising). The distinction has direct defensive consequences — the former produces abundant detectable automation signatures, while only the latter changes the nature of attribution. Note too that governments named these frameworks officially for the first time this month, meaning the tools themselves are becoming designated objects; the 2/28 observation point set in the 12/2 monthly — whether OFAC or the EU names a framework rather than persons and entities in a designation notice — is now worth watching more closely."
+          },
+          "source": "CISA與FBI 12/1、12/5-6聯合通報（經Federal News Network、DarkReading轉述）；Vectra AI 12/2技術分析（原廠原文）；CloudSEK 11/29報告（經GBHackers轉述）；Google GTIG 11/16報告（原文查核）；NBC News 12/22報導（單一來源）",
+          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/",
+          "terms": [
+            "AOF",
+            "ARTEX",
+            "GTIG",
+            "OpenCode",
+            "Rhysida"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "items": [
+        {
+          "severity": "high",
+          "confidence": "likely",
+          "title": {
+            "zh": "台海的計量單位被換掉了：2026年共機架次年減48%，共艦只降7%，而海巡署記錄的中國公務船7月單月244艘次創歷史新高——東沙兩年37次巡邏進24浬、進12浬者為零",
+            "en": "The Taiwan Strait's Unit of Measurement Has Been Swapped: 2026 PLA Aircraft Sorties Fell 48% While Naval Sightings Fell Only 7%, and Taiwan's Coast Guard Logged a Record 244 Chinese Government Vessels in July Alone — at Pratas, Thirty-Seven Patrols Entered 24nm and Zero Entered 12nm"
+          },
+          "summary": {
+            "zh": "1/1至12/27台灣記錄共機2,700架次，較2025年同期5,236架次降約48%，日均從15.1掉到7.5；同期共艦目擊只降約7%，而海巡署記錄的中國公務船2026年7月達244艘次、單月歷史新高（2025年7月僅58）。東沙兩年內37次海警巡邏進入24浬限制水域，進入12浬領海者為零。釣魚台呈現同一個簽名：中國海警2025年在鄰接區出現357天、連續第四年創紀錄，侵入領海次數卻從39降到27。黃岩島則疊上行政層：國務院自然保護區加上自然資源部、國家林草局、中國海警局與海南省四方聯合發布的16條管理辦法——執法機關本身是規則的共同作者。",
+            "en": "From 1/1 to 12/27 Taiwan logged 2,700 PLA aircraft sorties against 5,236 in the same period of 2025, down about 48%, with the daily average falling from 15.1 to 7.5. Naval sightings fell only about 7% over the same window, while the Coast Guard Administration logged 244 Chinese government vessels in July 2026, an all-time monthly high against just 58 in July 2025. At Pratas, thirty-seven coast guard patrols entered the 24nm restricted waters over two years and zero entered the 12nm territorial sea. The Senkakus show the same signature: China Coast Guard presence in the contiguous zone spanned 357 days in 2025, a fourth consecutive record, while territorial-sea incursions fell from 39 to 27. Scarborough Shoal adds an administrative layer: a State Council nature reserve plus sixteen management measures jointly issued by the Ministry of Natural Resources, the Forestry and Grassland Administration, the China Coast Guard and Hainan province — the enforcement agency is a co-author of the rule."
+          },
+          "implication": {
+            "zh": "對做台股量化的人，這條直接影響你的地緣風險因子。如果你的模型（或你買的風險指標）用的是軍機架次，那你在2026年收到的是一個下降48%的訊號，而實際的在場強度創了歷史新高——你的因子方向是反的。具體動作：把台海風險因子從事件型計數改成在場型計數（公務船艘次、鄰接區日數、輪替班表），並且明確記錄每個數字的發布機關與口徑，因為海巡署的244、國防部的165、CSIS的713出自不同口徑，壓成一條趨勢線就會出錯。更一般的教訓是：對手的目標函數是最大化佔據、約束條件是可計數事件趨近於零，所以你所有的預警門檻都設在他刻意不去碰的那條線上。",
+            "en": "For anyone running quantitative Taiwan equity strategies this hits your geopolitical risk factor directly. If your model — or the risk index you buy — uses aircraft sorties, then 2026 delivered a signal down 48% while actual presence hit an all-time high: your factor has the wrong sign. The concrete move is to switch the Taiwan Strait risk factor from event counts to presence counts (vessel transits, contiguous-zone days, rotation schedules), and to record the issuing agency and definition behind every figure, because the Coast Guard's 244, the defence ministry's 165 and CSIS's 713 come from different definitions and collapse badly into one trend line. The general lesson: the adversary's objective function is to maximise occupation under the constraint that countable events approach zero, which means every alerting threshold you hold sits on the line he deliberately declines to cross."
+          },
+          "source": "台灣國防部每日公告經PLA Tracker彙整；台灣海巡署數字經CNN與Taipei Times轉述；日本海上保安廳年度統計經Stars and Stripes轉述；中國國務院與四部門文件經USNI News與China Daily轉述；AMTI東沙與黃岩島AIS分析",
+          "url": "https://pla-tracker.skyfaring.net/en/",
+          "terms": [
+            "ADIZ",
+            "AIS",
+            "PLA",
+            "UNCLOS"
+          ]
+        },
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "紅海升級階梯整月往上爬了三格：從機場與煉油廠到利雅德地標、再到吉達與吉贊的港口與配電網，而吉贊港一名菲籍工人之死是本輪首次雙方對死亡人數沒有分歧",
+            "en": "The Red Sea Escalation Ladder Climbed Three Rungs in One Month: From Airports and Refineries to Riyadh Landmarks, Then to Ports and Distribution Grids at Jeddah and Jazan — and a Filipino Worker's Death at Jazan Was the First Casualty Figure Both Sides Agree On"
+          },
+          "summary": {
+            "zh": "12月可以把階梯逐格排出來：12/3與12/6兩度擊中利雅德法賽利亞大廈、12/9命中Kingdom Tower，是本輪首次把目標從機場與煉油廠轉向京城地標；12/20無人機首次擊中吉達天然氣設施、同週再襲吉贊輸電站，12/27攻擊吉達變電站，戰線從能源設施擴大到配電網本身；12/26葉門軍方宣稱攻擊南部Khamis Mushait電力與雷達設施，同日遭攔截的巡弋飛彈碎片落入利雅德、沙國民防部門證實2死24傷。同月荷姆茲單日8艘油輪遇襲創開戰以來新高，丹麥籍油輪Lilac在曼德海峽南口遭不明拋射物擊沉。關鍵差異在歸因品質：12/20吉贊港務碼頭遇襲後，沙特能源部自行證實一名菲律賓籍工人死亡、2人受傷，是本輪紅海戰線首次不再只有單方宣稱。",
+            "en": "December lets you lay out the rungs one by one. Strikes hit Riyadh's Al Faisaliah Tower on 12/3 and 12/6 and the Kingdom Tower on 12/9, the first shift from airports and refineries to capital-city landmarks. A drone hit a Jeddah gas facility on 12/20, a Jazan transmission station the same week, and a Jeddah substation on 12/27, extending the front from energy facilities to the distribution grid itself. On 12/26 Yemen's military claimed strikes on power and radar installations at Khamis Mushait, while intercepted cruise-missile debris fell on Riyadh and Saudi civil defence confirmed two dead and 24 injured. The same month, eight tankers were struck in the Strait of Hormuz in a single day, a high for this conflict, and the Danish-flagged tanker Lilac was sunk by unidentified projectiles at the southern mouth of Bab el-Mandeb. The decisive difference is attribution quality: after the 12/20 strike on Jazan's port terminal, Saudi Arabia's energy ministry itself confirmed one Filipino worker killed and two wounded — the first Red Sea casualty not asserted by one side alone."
+          },
+          "implication": {
+            "zh": "兩點。第一，對投資與供應鏈：荷姆茲與曼德兩個咽喉點同週同步承壓，是本站10/26週報建立的戰爭險框架首次需要同時處理兩條分開的戰線，而且攻擊目標已經從出口端（煉油廠、油輪）移到沙國自己的內需配電網——這改變的不是運費，是沙國談判時的國內政治約束。第二，也是該學的方法論：本月紅海最有價值的資訊不是哪裡被打中，是吉贊那一起首度出現雙方無分歧的傷亡數字。對照12/11薩達拘留設施55至57死至今只有胡塞一方說得出來，你就得到一把現成的尺——當一方自己證實己方損失時，那個數字的可信度跳一級，而這種時刻在一整場衝突裡可能只出現幾次，值得單獨標記。",
+            "en": "Two points. First, for investing and supply chains: Hormuz and Bab el-Mandeb came under pressure in the same week, the first time the war-risk insurance framework built in the 10/26 weekly had to handle two separate fronts at once, and targeting has moved from the export side (refineries, tankers) to Saudi Arabia's own domestic distribution grid — which changes not freight rates but Riyadh's domestic political constraints at the negotiating table. Second, the methodological lesson: December's most valuable Red Sea information is not what was hit but that Jazan produced the first casualty figure both sides agree on. Set against the 12/11 Saada detention facility, where 55 to 57 deaths remain a Houthi-only claim, you get a ready-made yardstick — when a party confirms its own losses, that figure's credibility jumps a grade, and such moments may occur only a handful of times in an entire conflict and deserve to be marked separately."
+          },
+          "source": "沙烏地阿拉伯能源部公告（經Times of Israel、Arab News轉述）；沙特聯軍與胡塞軍方發言人聲明（經Al Jazeera、Arab News轉述）；UKMTO通報與路透（經gCaptain轉述）；Anadolu Agency與Shafaq News",
+          "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-one-killed-two-wounded-in-houthi-attack-on-jazan-port/",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "confirmed",
+          "title": {
+            "zh": "執行動作有了，覆蓋面有缺口：商務部12/22把47個實體（含Megaspeed印尼子公司）送進實體清單，卻未套用外國直接產品規則，而輝達晶片全數在台灣製造",
+            "en": "Enforcement Happened, Coverage Did Not: Commerce Added 47 Entities Including Megaspeed's Indonesian Subsidiary to the Entity List on 12/22 Without Applying the Foreign Direct Product Rule — While Every Nvidia Chip Is Made in Taiwan"
+          },
+          "summary": {
+            "zh": "Lutnick 12/17國會作證時證實Megaspeed至今未列入實體清單；隔天商務部即把47個實體（含Megaspeed印尼子公司）送進實體清單，聯邦公報12/22正式刊登（文件2026-26009）。這驗證了12/22報告「監督施壓逼不出具體行政動作」需要做有限度修正。但12/28報告記錄的缺口同樣具體：這批列名未套用FDPR，而輝達晶片全數在台灣製造——Tom's Hardware引述前官員指這是實質缺口，BIS則反駁稱另有先進運算FDPR覆蓋。同月紐約南區檢察官12/8公布Megaspeed網絡第二份起訴書，追加中國籍商人邵樹偉三項共謀罪名，涉案規模約25億美元。",
+            "en": "Testifying to Congress on 12/17, Lutnick confirmed Megaspeed had still not been added to the Entity List. The next day Commerce added 47 entities including Megaspeed's Indonesian subsidiary, formally published in the Federal Register on 12/22 (document 2026-26009). That requires a limited correction to the 12/22 report's judgment that oversight pressure cannot force concrete administrative action. But the gap the 12/28 report recorded is equally concrete: the listings did not apply the Foreign Direct Product Rule, and every Nvidia chip is fabricated in Taiwan — Tom's Hardware, citing a former official, called this a substantive loophole, while BIS countered that a separate advanced-computing FDPR covers it. The same month, on 12/8, the Southern District of New York unsealed a second Megaspeed indictment adding three conspiracy counts against Chinese businessman Shuwei \"Sam\" Shao in a roughly $2.5bn diversion case."
+          },
+          "implication": {
+            "zh": "這條給你一個判斷出口管制是否真的收緊的現成檢驗：看的不是列名數量，是有沒有套用FDPR。列名47個實體是可以在一天內完成、政治上便宜的動作；套用FDPR會把管轄權延伸到外國製造的產品，代價高得多，所以它才是真正的意圖指標。對投資的直接意義：在半導體與伺服器供應鏈持股上，「又列了多少實體」這種頭條對營收的預測力接近零，FDPR的適用範圍才有。這也接回本月主線一——便宜的動作快，要付可見價格的動作慢。",
+            "en": "This hands you a ready test for whether export controls have genuinely tightened: look not at the number of listings but at whether the Foreign Direct Product Rule was applied. Adding 47 entities can be done in a day and is politically cheap; applying FDPR extends jurisdiction to foreign-manufactured goods at a far higher cost, which is why it is the real indicator of intent. The direct investing implication: for semiconductor and server supply-chain holdings, headlines counting new listings have near-zero predictive power for revenue, while FDPR scope has real power. This also closes back onto thread one — the cheap action is fast, the visibly priced action is slow."
+          },
+          "source": "聯邦公報文件2026-26009（商務部實體清單增修，經SecurityWeek等轉述）；美國司法部紐約南區檢察署12/8新聞稿；參議院銀行委員會12/17聽證會（經Roll Call逐字稿轉述）；Tom's Hardware引述前官員Chris McGuire分析與BIS官方回應",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+          "terms": [
+            "FDPR",
+            "Megaspeed",
+            "BIS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "items": [
+        {
+          "severity": "medium",
+          "confidence": "likely",
+          "title": {
+            "zh": "管制落點上移到製程架構本身：12/15生效的晶背供電規則管的是Cadence與Synopsys，不是台積電——而台灣拿不到豁免的理由是會籍，不是信任評等",
+            "en": "Controls Moved Up to the Process Architecture Itself: the Backside Power Delivery Rule Effective 12/15 Controls Cadence and Synopsys, Not TSMC — and Taiwan's Exclusion From the Exemption Is About Membership, Not Trust"
+          },
+          "summary": {
+            "zh": "12/18報告寫這條規則「鎖住台積電的EDA授權」，12/21週報已修正：3D007管晶背供電專用的EDA軟體、3E005管開發與生產此類IC所需的技術（含製程配方），被管制人是美國EDA供應商（Synopsys 31%、Cadence 30%、Siemens EDA 13%，合計約74%）；規則未動FDPR，成品晶片明文不在範圍，台積電在台量產A16不需要美國許可。被卡的是客戶取得設計工具的節奏。豁免綁在Country Group A:5，台灣在A:6；經濟部12/17自己說出理由：非瓦聖納、非北約。約束不是否准而是時間——BIS 2025年平均處理62天（2022年37天）。反向證據在以色列：Intel自家以色列廠同樣落在A:6，部署18A與PowerVia需個案許可，轉往愛爾蘭卻可走STA。",
+            "en": "The 12/18 report said this rule \"locked up TSMC's EDA licences\"; the 12/21 weekly corrected it. ECCN 3D007 controls EDA software specific to backside power delivery and 3E005 the technology — including process recipes — required to develop or produce such ICs, so the controlled parties are US EDA vendors (Synopsys 31%, Cadence 30%, Siemens EDA 13%, about 74% combined). The rule did not touch FDPR, finished chips are explicitly out of scope, and TSMC needs no US licence to mass-produce A16 in Taiwan. What is constrained is the pace at which customers obtain design tools. The exemption is tied to Country Group A:5 and Taiwan sits in A:6; on 12/17 Taiwan's economics ministry stated the reason itself: not a Wassenaar participant, not NATO. The constraint is not denial but time — BIS averaged 62 days of processing in 2025 against 37 in 2022. The counter-evidence is Israeli: Intel's own Israeli fabs also sit in A:6 and need case-by-case licences to deploy 18A and PowerVia, while moving to Ireland qualifies for STA."
+          },
+          "implication": {
+            "zh": "對投資分類法的意義最直接：把持股分成「賣成品」與「賣流程、工具與IP」兩類，後者才是下一輪管制的落點。本月證明管制落點的移動路徑是2022年管設備、2023到2024年管晶片與頻寬、2025年管遠端存取與子公司、2026年管一個電晶體供電拓樸——被管的不再是你賣了什麼，是你會怎麼做。對台灣的結構性判斷：豁免綁在瓦聖納會籍上，而瓦聖納參加國包含俄羅斯、多數成員不承認中華民國，所以這不是可以靠信任累積解決的問題，爭取的只能是通道。給你一個可以直接拋出去的觀點：最先進節點的信任層級，目前由一個1996年為後冷戰常規武器管制而設、以主權國家會籍為門檻的機制決定。",
+            "en": "The clearest implication is for how you classify holdings: split them into \"sells finished goods\" and \"sells process, tools and IP,\" because the latter is where the next round of controls lands. This month confirms the trajectory — equipment in 2022, chips and bandwidth in 2023-24, remote access and subsidiaries in 2025, and in 2026 a transistor power-delivery topology. What is controlled is no longer what you sell but how you do it. The structural judgment for Taiwan: the exemption is tied to Wassenaar membership, and Wassenaar's participants include Russia while most members do not recognise the Republic of China, so this cannot be resolved by accumulating trust — only a channel can be negotiated. A line you can deploy directly: the trust tier for the most advanced nodes is currently decided by a body designed in 1996 for post-Cold War conventional arms control, gated on sovereign state membership."
+          },
+          "source": "Federal Register文件2026-25447（經Tom's Hardware、SemiWiki等二手分析轉述）；經濟部12/17說明（經中央社轉述）；BIS向國會年度報告（經Legal 500轉述）；TrendForce 2024年EDA市占數字",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+          "terms": [
+            "ECCN",
+            "BSPDN",
+            "Super Power Rail",
+            "Country Group A:5",
+            "Wassenaar Arrangement",
+            "STA",
+            "EAR"
+          ]
+        }
+      ]
+    }
+  ],
+  "narrative": {
+    "zh": "**上月推演校準**\n\n12/2月報留下12條指標，12月到期六條，只有一條拿得到資料——這比分數重要。\n\n對的是CNSA 2.0：NSA 12/2在ONCD與CISA同日宣告Anthropic論文「不構成直接威脅」那天，同步要求國安系統立即加速後量子遷移。不需要對手同意的時鐘照走。\n\n錯得最清楚的是G20。我把12/14-15設成「集體同意層在凍結」的量測點；12/16報告一度判斷聯合宣言可能是2008年以來首次難產，12/18多拉宣言就出爐：19個會員國加17個受邀國背書、僅巴西未署名、南非遭排除、中國簽字。方向錯了，而且錯得有用——共識不是靠收斂意見達成，是靠改名冊達成。\n\n問題設錯的是12/4中選會。我問「票能不能改變物理現實」，12月先回答更前面一題：票數得準不準——雲林縣長173票驗票與斗六市長同案都溯源到494號開票所，兩本名冊、三袋用餘票至今下落不明。\n\n其餘四條（BOD 26-04的已緩解對已修補比例、DAWG 536億、歐洲理事會450億歐元、三星與SK hynix中國廠許可）到期時一筆資料都沒有，而12/7週報當時就自承連12/17的議程都無法獨立確認。判斷失誤率不高，指標設計失誤率過半——這正好是本月的主題。\n\n**主線一：共識改用減法生產**\n\n多拉宣言產出文本，代價是南非被排除、巴西不署名：分母改了，分子自然到齊。《出口管制現代化法案》參院無異議、眾院331比0，是全年最強的集體同意，因為它約束的是行政部門而不是投票的人。卡住的反而是只需一人點頭那層——川普讓法案躺了至少五天，自承顧慮晶片股價，12/27宣布不簽、但不否決，放任它1/1至1/2自動生效。單邊層沒有比較快，只是比較便宜；一旦要付可見的價格，它比331比0還慢。\n\n**主線二：量測儀器自己先倒了**\n\n12月進入CISA KEV的已遭利用漏洞包括Trellix HX鑑識／EDR設備、F5自家的AI Guardrails，以及Cisco ASA/FTD一個CVSS 10.0、修補版本9月就存在卻12月才揭露的免驗證root漏洞。用來產生證據的東西先成為入口。再上一層：美軍網戰司令部兩個內部網路遭入侵、疑為改造版ARTEX（單一來源、未證實），捷克內政部被滲透17個月才發現，入口是警察體系一台工會伺服器。\n\n**主線三：計數器在被計數方手上**\n\n台海2026年共機2,700架次、年減48%，共艦只降7%，而海巡署記錄的中國公務船7月單月244艘次創歷史新高；東沙兩年37次巡邏進24浬、進12浬者為零。Dragos第三季1,266起工業勒索創新高，零起走到ICS Cyber Kill Chain第二階段——停機鍵是防守方自己按的。Binance案凍結28.4億美元、九週返還2,782萬。北韓逼近100枚彈頭這數字來自IAEA，不是平壤。同一個毛病：數字量到的不是你以為的那件事，而東沙那個零建立在AIS上，AIS可以關。\n\n**它們如何咬合**\n\n改名冊、關AIS、停在24浬外，是同一個動作的三個樓層：都對分母動手，不對分子動手。主線二解釋為什麼沒人能即時稽核——鑑識設備自己在KEV名單上、「已修補」到「已揭露」隔三個月、BIS平均審查62天，「已經決定」與「看得見」之間永遠有一段窗口，那就是名冊被改的時間。9/2月報說可歸責的人在消失，10/2月報說結案在消失，11/2月報說排隊不保證輪得到你，12/2月報說投票改不了東西；12月補上最後一塊：連「有沒有發生」都由對方決定怎麼計，所以在你的資料裡，「沒有發生」和「沒有被計到」長得一模一樣。\n\n**各方自己怎麼說，以及真正的重點**\n\n華府說法案傷害美中關係，不願被追問的是：兩院無異議通過的東西，總統不簽也不否決，等於把責任交給時鐘。北京說要「全面評估影響」，同時放話法案成為法律就考慮稀土全面禁運；它在意的不是這次拿不到什麼，是「製程架構可以被列管」被制度化。台北經濟部12/17自己說出豁免拿不到的理由：非瓦聖納、非北約——那是會籍問題不是信任問題，爭取的只能是通道。而白宮簡訊把出口管制包裝成「中國攻台無可避免」：台灣第一次不是政策的對象，是晶片之爭裡的論據。\n\n**未來 3–6 個月的分歧點與觀察指標**\n\n每條先過「我拿得到這個數字嗎」——上個月一半指標死在這關。1/2法案自動生效：看第一份BIS實施規則有沒有「境外遠端存取」的定義條文，沒有就是立法不等於執行。1/10第二次雙倒數：兩邊若不再同步，11月的同步就是巧合。1/18 GENIUS Act生效：看是否首度出現持照發行商拒絕執行某國命令。1/31前看台灣2026全年統計是否把公務船與架次並列發布，並列即代表官方承認溫度計換了。2/16前看EDA三巨頭或SIA是否公開主張把A:6納入豁免。3/31前東沙若首度進入12浬，就是主線三最乾淨的否證點。3/31前看DSCA有沒有就台灣147億美元第二包通知國會——那是解凍的執行證據，宣布不是。6/30前若出現第二個架構型ECCN，12/15就不是一次性措施而是新範式。",
+    "en": "**Calibrating Last Month's Forecasts**\n\nThe 12/2 monthly left twelve indicators. Six came due in December and only one produced any data at all — which matters more than the score.\n\nThe correct call was CNSA 2.0. On 12/2, the same day ONCD and CISA declared the Anthropic cryptography paper \"not a direct threat,\" NSA ordered national security systems to accelerate post-quantum migration immediately. A clock needing no adversary's consent keeps running.\n\nThe clearest error was the G20. I set 12/14-15 as the measuring point for \"the layer requiring collective consent is frozen.\" The 12/16 report briefly judged the communiqué might be the first deadlock since 2008 — then the Doral Declaration landed on 12/18: nineteen members plus seventeen invitees endorsing, only Brazil unsigned, South Africa excluded, China signing. Wrong direction, and usefully wrong: consensus was reached not by converging opinions but by editing the roster.\n\nThe mis-specified question was 12/4. I asked whether votes can move physical reality; December answered a prior one — whether votes are counted accurately. The 173-vote Yunlin recount and the Douliu mayoral case both trace to polling station 494, with two voter rolls and three bags of unused ballots still unaccounted for.\n\nThe remaining four (the mitigated-versus-patched ratio under BOD 26-04, the $53.6bn DAWG question, the €45bn European Council item, the Samsung and SK hynix China-fab licences) produced no data at all, and the 12/7 weekly had already conceded it could not independently confirm even the 12/17 agenda. My hit rate on judgments was decent; my failure rate on indicator design was above fifty percent. That is this month's theme.\n\n**Thread One: Consensus Is Now Produced by Subtraction**\n\nThe Doral Declaration produced a text at the price of excluding South Africa and letting Brazil abstain: change the denominator and the numerator falls into place. The Export Controls Modernization Act passed the Senate by unanimous consent and the House 331-0, the year's strongest collective consent, precisely because it binds the executive rather than the people voting. What stalled was the layer needing one man's nod — Trump sat on the bill for at least five days, conceded he worried about depressing chip stocks, and on 12/27 announced he would not sign without vetoing, letting it lapse into law around 1/1-1/2. The unilateral layer is not faster, only cheaper; once it carries a visible price it moves slower than 331-0.\n\n**Thread Two: The Measuring Instruments Fell First**\n\nDecember's additions to the CISA KEV catalogue included Trellix HX forensics/EDR appliances, F5's own AI Guardrails product, and a Cisco ASA/FTD flaw at CVSS 10.0 granting unauthenticated root, whose patch had existed since September but was disclosed only in December. The things that generate evidence became the entry points. One level up: two internal US Cyber Command networks were reported breached via a modified ARTEX build (single source, unverified), and the Czech Interior Ministry had been penetrated for seventeen months before discovery, through a police union server.\n\n**Thread Three: The Counter Is Held by the Counted**\n\nTaiwan logged 2,700 PLA aircraft sorties in 2026, down 48%, while naval sightings fell only 7% and the Coast Guard recorded 244 Chinese government vessels in July alone, an all-time monthly high. At Pratas, thirty-seven patrols entered the 24nm zone over two years; entries inside 12nm: zero. Dragos logged a record 1,266 industrial ransomware cases in Q3 with zero reaching stage two of the ICS Cyber Kill Chain — the defender pressed the stop button. The Binance case froze $2.84bn and returned $27.82m in nine weeks. North Korea's near-100 warheads come from the IAEA, not Pyongyang. The same defect throughout: the number measures something other than what you think, and the Pratas zero rests on AIS, which can be switched off.\n\n**How They Interlock**\n\nEditing the roster, switching off AIS, stopping outside 24nm: one move on three floors, each working the denominator rather than the numerator. Thread two explains why nobody can audit it in real time — the forensic appliance is itself on the KEV list, \"patched\" to \"disclosed\" runs three months, BIS review averages 62 days, and that window between \"decided\" and \"visible\" is when the roster gets edited. The 9/2 monthly said accountable persons were disappearing; 10/2 said case closure was disappearing; 11/2 said queuing guarantees nothing; 12/2 said voting changes nothing. December adds the last piece: even whether something happened is counted by the counterparty — so in your data, \"did not happen\" and \"was not counted\" look identical.\n\n**What Each Actor Says, and What Actually Matters**\n\nWashington says the bill damages US-China relations; the question it least wants is why a measure passed unanimously by both chambers was neither signed nor vetoed, handing the decision to a clock. Beijing says it will \"fully assess the impact\" while briefing that it would weigh a blanket rare-earth embargo once the bill becomes law; its real concern is not this round's losses but the institutionalisation of controlling a process architecture itself. Taipei's economics ministry stated the exemption's real obstacle on 12/17: not Wassenaar, not NATO — a membership problem, not a trust problem, so only a channel can be negotiated. And a White House text message recast export controls as making a Chinese attack on Taiwan \"inevitable\": for the first time Taiwan was not the object of the policy but an argument inside a chip fight.\n\n**Divergence Points and Indicators, Next 3-6 Months**\n\nEach must first pass \"can I actually obtain this number\" — half of last month's died there. 1/2, the Act lapses into law: check whether the first BIS implementing rule defines extraterritorial remote access; if not, legislation is not execution. 1/10, the second dual countdown: if the two sides no longer move together, November's synchrony was coincidence. 1/18, the GENIUS Act takes effect: watch for the first licensed issuer refusing a state's freeze order. By 1/31, watch whether Taiwan publishes 2026 government-vessel counts alongside sortie counts — publishing both means the official thermometer has been replaced. By 2/16, watch whether the EDA majors or SIA publicly argue for adding A:6 to the exemption. By 3/31, a first entry inside Pratas' 12nm line is thread three's cleanest falsifier. By 3/31, watch whether DSCA notifies Congress on Taiwan's second $14.7bn package — that is execution evidence of a thaw; an announcement is not. By 6/30, a second architecture-level ECCN would make 12/15 a new paradigm rather than a one-off."
+  },
+  "actions": [
+    {
+      "zh": "把「產生證據的設備」立成一個獨立的獵捕假設類別，本週就能開工：列出環境裡所有會寫入或匯出鑑識證據的系統（EDR主控台、鑑識設備、郵件閘道、SIEM轉發器、AI防護代理），對每一台寫一條假設——若它被攻破，我的provenance graph上哪些邊會變成對手可寫入？優先從本月進入KEV的那批形態下手（Trellix HX、F5 AI Guardrails、Cisco SEG／ASA），並把Vectra 12/2那起希臘政府案例當成推演範本：操作者只用一份過期的郵件伺服器匯出檔，就以其中已失效的金鑰偽造管理員權限讀取信箱。",
+      "en": "Make \"devices that generate evidence\" a standing hunting-hypothesis class, starting this week: enumerate every system in your environment that writes or exports forensic evidence (EDR consoles, forensics appliances, mail gateways, SIEM forwarders, AI guardrail proxies) and write one hypothesis per box — if this is owned, which edges in my provenance graph become adversary-writable? Prioritise the shapes that entered KEV this month (Trellix HX, F5 AI Guardrails, Cisco SEG and ASA), and use the Greek government case Vectra published on 12/2 as the walkthrough template: the operator needed only an expired mail-server export, then forged administrator access from already-invalid keys inside it."
+    },
+    {
+      "zh": "把「不可觀測」從null裡拆出來，做成你下一篇論文的題目：在provenance graph上，「這條邊不存在」與「這條邊不可觀測」目前通常編碼成同一個值，而本月給了五個現成案例說明兩者在推論上完全不同（東沙的零建立在可關閉的AIS、Dragos的零建立在洩密網站的揭露偏誤、北韓彈頭數只有IAEA給得出、薩達55至57死只有單方說法、Binance凍結28.4億對返還2,782萬）。最小可行示範：拿公開的ICS勒索資料集，替每條邊加一個「觀測管道由誰控制」的屬性，量出有多少比例的「沒有」其實是「沒看到」。把6/30前是否有任何官方改以「船日」而非「艘次」發布統計，當成這題還剩多少先發優勢的計時器。",
+      "en": "Split \"unobservable\" out of null and make it your next paper: on a provenance graph, \"this edge does not exist\" and \"this edge is unobservable\" are typically encoded identically, yet this month supplies five ready cases showing they are inferentially different (the Pratas zero rests on switchable AIS; the Dragos zero rests on leak-site disclosure bias; North Korea's warhead count exists only from the IAEA; Saada's 55-57 deaths are a one-sided claim; Binance froze $2.84bn and returned $27.82m). Minimum viable demonstration: take a public ICS ransomware dataset, attach a \"who controls the observation channel\" attribute to every edge, and measure what fraction of \"absent\" is actually \"unseen.\" Use whether any government starts publishing \"vessel-days\" instead of \"vessel-transits\" before 6/30 as the timer on how much first-mover advantage this topic still has."
+    },
+    {
+      "zh": "重新檢視持股的出口管制曝險，改用兩個新的分類軸。第一軸：這家公司賣的是成品，還是流程、工具與IP？12/15生效的規則管的是Cadence與Synopsys、不是台積電，下一輪落點在後者。第二軸：這次行政動作有沒有套用FDPR？12/22列名47個實體是一天內可完成的便宜動作，FDPR才是意圖指標——所以「又列了多少實體」這類頭條對營收預測力接近零。同時把台海地緣風險因子從事件型計數（軍機架次）換成在場型計數（公務船艘次、鄰接區日數），因為2026年架次降48%而公務船創歷史新高，用架次的模型這一年方向是反的。",
+      "en": "Re-examine your holdings' export-control exposure along two new axes. First: does this company sell finished goods, or process, tools and IP? The rule effective 12/15 controls Cadence and Synopsys rather than TSMC, and the next round lands on the latter. Second: did this administrative action apply the Foreign Direct Product Rule? Adding 47 entities on 12/22 is a cheap one-day move, while FDPR is the indicator of intent — which is why headlines counting new listings carry near-zero predictive power for revenue. At the same time, switch your Taiwan Strait geopolitical risk factor from event counts (aircraft sorties) to presence counts (government-vessel transits, contiguous-zone days), because sorties fell 48% in 2026 while vessels hit an all-time high, so any sortie-based model had the wrong sign all year."
+    },
+    {
+      "zh": "下次對談時直接拋出這個問題，它會在一句話內把房間裡的數字分成兩堆：「你這個數字是誰產生的，而他有沒有理由讓它變小？」配三個現成例子——台海軍機架次年減48%但公務船創歷史新高；Dragos 1,266起工業勒索零起碰到控制層，而那個零來自洩密網站；Binance凍結28.4億美元、九週返還2,782萬。然後補上殺傷力最大的那一句：如果對手的目標函數是最大化佔據、約束條件是讓可計數事件趨近於零，那你所有的預警門檻都設在他刻意不去碰的那條線上——在你的資料裡，「沒有發生」和「沒有被計到」長得一模一樣，而你至今沒有欄位可以分開它們。",
+      "en": "Open your next high-level conversation with this question; it sorts every number in the room into two piles in one sentence: \"Who produces this figure, and does he have a reason to make it smaller?\" Pair it with three ready examples — Taiwan Strait aircraft sorties down 48% year-on-year while government-vessel counts hit an all-time high; 1,266 industrial ransomware cases at Dragos with zero touching the control layer, where that zero comes from leak sites; Binance freezing $2.84bn and returning $27.82m in nine weeks. Then add the line that does the most damage: if the adversary's objective function is to maximise occupation under the constraint that countable events approach zero, then every alerting threshold you hold sits on the line he deliberately declines to cross — in your data, \"did not happen\" and \"was not counted\" look identical, and you still have no field that separates them."
+    }
+  ]
+}

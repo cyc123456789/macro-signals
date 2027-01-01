@@ -2,6 +2,15 @@
   "updated": "2027-01-02",
   "reports": [
     {
+      "file": "reports/2027-01-02-monthly.json",
+      "kind": "monthly",
+      "date": "2027-01-02",
+      "title": {
+        "zh": "十二月全局：共識改用減法生產，而量測儀器自己先倒了——當計數器握在被計數方手上，「沒有發生」和「沒有被計到」在你的資料裡長得一模一樣",
+        "en": "December in One Frame: Consensus Is Now Produced by Subtraction, and the Measuring Instruments Fell First — When the Counter Is Held by the Counted, 'Did Not Happen' and 'Was Not Counted' Look Identical in Your Data"
+      }
+    },
+    {
       "file": "reports/2027-01-02-brief.json",
       "kind": "brief",
       "date": "2027-01-02",
