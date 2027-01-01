@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "reports": [
+    {
+      "file": "reports/2027-01-02-brief.json",
+      "kind": "brief",
+      "date": "2027-01-02",
+      "title": {
+        "zh": "《出口管制現代化法案》1/1自動生效，川普全程不簽不否決，國台辦同日改口指責民進黨「出賣晶片業」而非宣布稀土反制；俄軍12/30在新年停火前夕以55枚飛彈、近350架無人機猛攻烏克蘭，烏方坦承愛國者攔截彈「接近見底」，「外交日曆是落後指標」第五度驗證；胡塞12/29一日宣稱四起攻擊、沙特聯軍隔天攔截兩枚巡弋飛彈；SonicWall SMA 1000管理介面CVSS 9.8漏洞PoC公開數小時內即遭鎖定；兩艘受制裁俄羅斯油輪在法羅群島外海海纜上方徘徊數日",
+        "en": "The Export Controls Modernization Act Becomes Law Automatically on 1/1 as Trump Neither Signs nor Vetoes It, While China's Taiwan Affairs Office Pivots the Same Day to Blaming the DPP for 'Betraying' Taiwan's Chip Industry Rather Than Announcing Rare-Earth Retaliation; Russia Pounds Ukraine With 55 Missiles and Nearly 350 Drones on the Eve of the New Year Truce (12/30), as Kyiv Admits Patriot Interceptor Stocks Are 'Nearly Empty' — a Fifth Confirmation of 'the Diplomatic Calendar Is a Lagging Indicator'; Houthis Claim Four Attacks in One Day (12/29) as the Saudi Coalition Intercepts Two Cruise Missiles the Next Day; a CVSS 9.8 Flaw in SonicWall's SMA 1000 Management Console Is Targeted Within Hours of Its PoC Going Public; and Two Sanctioned Russian Tankers Loiter for Days Over a Subsea Cable Off the Faroe Islands"
+      }
+    },
     {
       "file": "reports/2026-12-30-brief.json",
       "kind": "brief",

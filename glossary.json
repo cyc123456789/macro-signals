@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "terms": [
     {
       "term": "AsyncOS",
@@ -5907,6 +5907,39 @@
       },
       "category": "military",
       "first_seen": "2026-12-30"
+    },
+    {
+      "term": "Blackwell",
+      "zh": "Blackwell（輝達GPU架構世代代號）",
+      "expansion": "Nvidia Blackwell GPU architecture",
+      "def": {
+        "zh": "Nvidia於B100/B200之後主推的新一代AI加速器晶片架構世代代號，是2026年底《出口管制現代化法案》生效後「推定拒絕」管制層級鎖定的核心對象，與次一級、仍可申請個案許可的H200等舊世代產品形成管制層級上的分野。",
+        "en": "Nvidia's current generation of AI-accelerator GPU architecture (covering chips like the B200 and B300), and the specific target of the 'presumption of denial' control tier once the Export Controls Modernization Act took effect in late 2026/early 2027, distinguished from older, still case-by-case-licensable products like the H200."
+      },
+      "category": "tech",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "term": "Shadow Fleet",
+      "zh": "影子船隊",
+      "expansion": "Shadow Fleet",
+      "def": {
+        "zh": "泛指所有權結構不透明、規避西方制裁與保險規範運輸俄羅斯（或其他受制裁國家）石油及其他貨物的老舊油輪與貨輪船隊；這類船隻常關閉或偽造AIS訊號、頻繁更換船旗與登記地，也因此在海底電纜、港口等關鍵基礎設施附近的可疑活動，難以被沿岸國在國際水域合法登船查證。",
+        "en": "A loosely defined fleet of aging tankers and cargo vessels with opaque ownership that carry Russian (or other sanctioned states') oil and other cargo while evading Western sanctions and insurance rules; such vessels frequently switch off or spoof AIS signals and change flags and registries often, which is also why their suspicious activity near critical infrastructure such as subsea cables and ports is hard for coastal states to verify by boarding them in international waters."
+      },
+      "category": "geo",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "term": "NemesIIS",
+      "zh": "NemesIIS（惡意程式）",
+      "expansion": "NemesIIS malware",
+      "def": {
+        "zh": "資安研究者用來指稱一款鎖定SonicWall SMA 1000管理主控台CVE-2026-152654漏洞的攻擊工具／惡意程式，在漏洞概念驗證公開後數小時內即被觀測到鎖定暴露主機展開攻擊，是「漏洞公開到實際大規模利用間隔壓縮到數小時」這個模式的具體案例。",
+        "en": "A name security researchers use for malware/tooling observed targeting SonicWall SMA 1000 management-console devices via CVE-2026-152654, seen attacking exposed hosts within hours of the flaw's proof-of-concept going public — a concrete case of the pattern where the gap between disclosure and mass exploitation compresses to hours."
+      },
+      "category": "cyber",
+      "first_seen": "2027-01-02"
     }
   ]
 }
